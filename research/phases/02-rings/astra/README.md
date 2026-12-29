@@ -235,3 +235,15 @@ recognizes finite affine witness families and both legs with exact
 inverse. Removing the uniform bound can pass every finite panel.
 The next step separates weighted geometric spans even after summing
 their point witnesses. Tests passed 27 cases at 3a3ef6c.
+### RingModel.charts · geometric correspondences
+
+**P02.26–27 v1** · [Geometric spans and all-context separation](16-geometric-spans.md),
+proposed. Uses P02.20 at c08d73e, P02.24 at 9ee6b9d and P02.7–8 at
+f10cf81. Tensor pushout composes actual witnesses. At every finite test
+ring the point matrices give a faithful family, with an explicit bounded
+inverse and zero trace radical. For disjoint-union additivity restrict
+to nonzero local tests and connected basis apices. Field tests miss
+nilpotents. The programmed matrices require derived ancillary labels.
+At 9ee6b9d all 27 tests and the pinned complete workflow check passed.
+Read the updated instructions, front matter and handoff. Next address
+modules and arbitrary inverse systems of thickenings.
