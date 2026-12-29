@@ -334,3 +334,32 @@ up to that same reversal. Independent sign flips and inconsistent
 joint Gram entries fail. At 4b99037 the 27 tests and pinned workflow
 passed. Read P04's stronger pulse design at d2cf8d0 for comparison.
 Next derive explicit rounding and sample costs with finite precision.
+## Stop handoff · 2026-12-29 17:33 UTC
+
+**Owner stop received. No further research in this stretch.** All P02.1
+through P02.41 drafts are **Proposed, incomplete as a programme and
+unreviewed**. Last committed proof checkpoint
+d09506577144ba30f7255800ea02dc9addd34f28, [P02.41 ⟨1⟩3 and QED](24-orientation.md).
+The 27 repository tests and complete pinned workflow passed there.
+Those checks verify repository structure, not the mathematics.
+
+**Exact restart point if authorized.** The next intended note was finite
+precision. No proof or validation of the following scratch is claimed.
+Try first rounding pair probabilities to obtain overlap magnitudes, then
+the real fourth cycles on a known cosine grid using the additive
+exponent. For branches try normalized displacement transfer coefficients
+of P02.16 ⟨1⟩3, retaining a lower bound on average success. Test whether
+the large pure modulation entries alone suffice in ⟨1⟩4, including under
+a common orientation error. No error or repetition bound has been
+established in this directory.
+
+**Remaining gaps.** The wider associative and nonunital extension in
+the revised card has no proof here. Left and right actions, opposite
+rings and bimodule composition require a separate signature. Global
+optimality of arbitrary exchange-only synthesis is open here, distinct
+from the sharp calibrated and one-bank costs. P04.20 at d2cf8d0 was
+read as a lead only. The finite P01 displacement adapter, full P03
+overlap comparison, P04/P05 instrument join, P09 global and archimedean
+inputs and P10 descent comparison remain unsigned and unassembled.
+P02.39 covers only the indicated finite places and supplied controls.
+No different-model review has been obtained. No pushes.
