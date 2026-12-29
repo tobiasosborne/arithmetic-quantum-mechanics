@@ -124,3 +124,13 @@ route to the common interface is now under investigation.
 
 These are not yet imported by P01.2 or P01.3. Base change, span
 composition and the trace and spectral questions still follow.
+
+**P01.7 v1 · [Anonymous preparations](preparations.md#torsor-recognition-theorem).**
+Proposed local proof, no dependencies. Two- and three-copy exchange of
+unit rays suffice for the exact group and incidence tests under the
+Hilbert promise. No named motion port or outcome. Full projective
+recalibration group, scalar lift and all group transmissions.
+This supersedes the P01.7 candidate only.
+
+2026-12-29 17:08 UTC. Next check the intrinsic commutator centroid,
+especially splitting in characteristic two and the exact arrow fibre.
