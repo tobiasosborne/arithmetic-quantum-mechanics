@@ -208,3 +208,24 @@ generator to be a unit even when the multiplier algebra is not a field.
 The previous complete snapshot check at `ad6e86e` passed.
 Next assemble P09.4 and prove the identification with **all** places
 of the reconstructed field, including inseparable rational base changes.
+
+## 2026-12-29 · 17:06 UTC · Globality
+
+**P09.4 v1 · Proposed.** [Globality and actual diagonal](global.md#globality-theorem).
+Depends on P09.3 `676f43f` (specified elementary steps only),
+P09.6 `f687705`, P09.7 `a6851c8`, P09.8 `ad6e86e`
+and P09.9 `c813add`. A ring with Chart and no proper open ideal,
+a discrete cocompact response subgroup and irreducible scalar
+symmetry forces a global multiplier field, the unit scale and the full
+rational tensor ring with determinant product one. A perfect pairing
+is unnecessary here. P09.2–3 are one way to produce the subgroup.
+
+**Open refinement P09.10.** Sharp limiting Weyl peaks may be invisible
+on every countable probe list after an unknown rescaling. Try instead a
+continuous translation visibility with compact translation orbit and
+isolated maximum. An averaging sequence of normalised packets should
+provide it. Test for uniform convergence on compact sets before
+shrinking the packet width. This could preserve information erased by
+the pure pointwise limit. Also prove the final local factor theorem
+P09.11, arithmetic maps, construction of the controls, and the analytic
+adapters. The complete snapshot check at `c813add` passed.
