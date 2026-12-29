@@ -276,3 +276,19 @@ construction. Tate is still absent here. Independently checked
 from the P06 locator for a separate fullness theorem. Next prove that
 full finite-field access already realizes every Frobenius intertwiner
 and removes the extra copy register.
+
+## 17:21 UTC · Full finite-field comparison
+
+P08.14 at `e97587659decba50634c38d07164c77116d4f066`
+passed 27 tests and scoped links.
+[P08.15](fullness.md#p0815--fullness-and-a-stopping-certificate--v1--proposed)
+v1 is **Proposed**, using P08.10–14 and, only in ⟨1⟩2, the
+[separate source T](sources.md#jacobian-comparison-after-construction).
+This gives every complex Frobenius intertwiner, an intrinsic $2g$
+subspace of endomorphism fillings without extra copies, unitary stage
+comparisons and a terminating search using only Boolean relations
+and genus. Review centre and size, field of definition of connectors,
+and certificate enumeration. P08.2–14 retain their independent scope.
+Next document the exact joins, including the local function-field
+comparison, then attack higher-dimensional weights and families.
+No numerical RH input or pre-existing primitive space is being used.
