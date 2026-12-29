@@ -38,6 +38,7 @@ Each note specifies its hypotheses, references, failures and adapter.
 | --- | --- | --- | --- |
 | P06.1 | v1 · Null gluing, saturation and descent | none | [Descent and saturation](null.md#p061--descent-and-saturation). Positive state form only under its sign hypothesis. No geometric compiler yet. |
 | P06.2 | v1 · Finite dagger realization iff positivity and termination | none | [Column construction](columns.md#the-criterion). Additive only. Establish P and E on the intended category. |
+| P06.3 | v1 · Centralizer, sharp power-test kernel and completeness certificate | P06.2 at `2f44064` | [Central updates](detectors.md#central-updates). Finite certificate conditional on independent dimension and equality tests. |
 
 ## 2026-12-29 · 16:47 UTC
 
@@ -67,3 +68,17 @@ finite certificate of fullness that needs no closed trace evaluation.
 A possible zero test for a divisor interface uses its ratio on two generic
 fibres, avoiding a named point or point list. This route remains unproved.
 Local tests still absent. All notes await independent review.
+## 2026-12-29 · 16:53 UTC
+
+P06.2 committed as `2f44064`. Read [PROGRAMME](../../../PROGRAMME.md)
+at `9039a7b`. [Source T](sources.md#t--tate-on-isogeny-classes) pins
+two facts about *open* endomorphism algebras, the center and the total
+size of their simple columns. They may certify the existence of the
+P06.3 witness without supplying spectra or a model of cohomology. The
+first missing step is the bridge from the operational quotient to those
+algebras, including the trace per column. Need an independent sign proof.
+The ordinary RH results play no role in this finite-field argument.
+
+Next define the correspondence grammar, construct the normalized divisor
+category from two-fibre comparisons, and compare it with all closed tests.
+Still no project tests on last check.
