@@ -58,3 +58,27 @@ identify the result by local duality. Initial check of Milne, *Class
 Field Theory* v4.03, III §§1–2 and IV Example 4.2 confirms that orientation.
 Global support, torsors, mixtures, exact diagonal and adapter proofs
 remain. No test suite available at this checkpoint.
+
+## 2026-12-29 · 16:52 UTC · Interference
+
+P10.2 is pinned at `c0e520c`. Read the installed
+[programme](../../../PROGRAMME.md) (9039a7b). No RH input is used.
+
+- **P10.3 v1 · Proposed.** [Orbit interferometer](interference.md#p103--orbit-interferometer).
+  No dependencies. From finite groups and an independent calibrator of
+  order $n$ modulo coboundaries, a coherent control reads every valid
+  class by translations only. The reference is prepared before any
+  variable entry. Outside that subgroup the overlap vanishes.
+- **P10.4 v1 · Proposed.** [Refinement and phase reference](interference.md#p104--refinement-and-phase-reference).
+  Depends on P10.3 in the same revision. Regular codes and chosen lines
+  have separate coherent refinement maps. Confusing them loses support.
+  Unpointed line channels erase the phase.
+
+**Next.** Identify the arithmetic calibrator and local finite data in
+P10.1. Check the cohomology convention against the matrix-trivialization
+map, including the possible opposite algebra, before composing with
+global reciprocity. The orbit construction assumes copyable finite
+tables, coherent permutations and a fixed Fourier convention. Recovery
+from anonymous readings and a P01 adapter remain to be shown. No tests
+directory available yet. Review both operative assumptions and
+⟨1⟩2 of P10.3.
