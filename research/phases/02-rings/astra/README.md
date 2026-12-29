@@ -300,3 +300,14 @@ ramification groups for a specified action. Arbitrarily long identical
 prefixes occur in mixed and equal characteristic. At d675b41 all 27
 tests and the pinned workflow passed. Next realize the compact and
 locally compact Weyl words from finite controls.
+### RingModel.quotients · compact Hilbert adapter
+
+**P02.38 v1** · [Cylinder spaces, Weyl words and exact norm criterion](22-cylinders.md),
+proposed. Uses P02.2 at 158b519, P02.8 at f10cf81, P02.10 at
+0cfa29a, P02.33 at 91c8166 and P02.36 at e5e2bdf. Normalized
+quotient embeddings compose isometrically. Pullback on normalized
+cylinders is bounded exactly for an open additive image. Otherwise
+it is not closable, even for proper local field extensions on the
+integer rings. At e5e2bdf all 27 tests and the complete workflow
+passed. Next use compact windows to build the finite-place controls
+of P09 with the missing assumptions exposed.
