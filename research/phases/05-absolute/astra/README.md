@@ -231,3 +231,12 @@ scalar criterion for (I). Use the additive group completion on mixed
 colour terms, then disjoint splits of one colour. Homogeneous identities
 modulo sum of weights one require stabilization. Check that the stabilizer
 can always be a multiple of the unsplit coefficient.
+## 2026-12-29 17:18 UTC · All semiring linear operations
+
+| Claim and proof | Dependencies | Proposed output | Boundary |
+| --- | --- | --- | --- |
+| [P05.17 v1](partition-test.md#p0517--exact-finite-scalar-reduction) | P05.16 at 58fd863, P05.14 at c42f357. Failure adapter P05.15 at 8154aa7 | Finite scalar equations with existential additive stabilizers are equivalent to the full invariant-table tests. A capped semiring has extra pointwise Gram operations. | No general decision claim for arbitrary semiring presentations. |
+
+The full snapshot passed at 58fd863 with 27 unit tests. Next prove that
+every first failure of the permutation presentation occurs at a prime
+loss, then check the scalar criterion independently on small examples.
