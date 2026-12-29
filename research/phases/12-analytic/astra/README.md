@@ -110,3 +110,16 @@ flagged the Artin theorem. S1.T remains signed. The single-interval
 arithmetic overlap bound of S3.D may remove the reflection in P12.2
 without using a zero-location conclusion. P12.3 at `6ee8c2b` passed
 20 tests. Next prove the local stability principle and its converse.
+
+### 17:03 UTC · stability test
+
+- **P12.4 v1 · Proposed.** [Delay stability](stability.md), ⟨1⟩1–8.
+  Depends on P12.1 `598a78c`, P12.2 `7cc7d8b`, P12.3 `6ee8c2b`.
+  The least exponential band of one fixed local test measures the gain
+  norm. A one-sided test suffices with the stated real mean condition.
+  This gives an exact positivity obstruction also on finite disjoint
+  polar masks. Still need an independent arithmetic bound.
+
+S3–S4 at `88f0156` passed 26 tests. Next construct the real-time gluing
+from raw local pulses and prove the arithmetic bound comparison for
+labelled prime-power readings, starting with the scalar law.
