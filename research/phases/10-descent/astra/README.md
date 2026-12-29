@@ -461,3 +461,37 @@ globally correct candidate. Audit the local-to-global lattice equality
 in ⟨1⟩2 and the infinite-place volume and spanning bounds in ⟨1⟩4.
 A table list may overcount, so every retained algebra and action will
 need its own validity equations.
+
+## 2026-12-29 · 17:33 UTC · Owner stop handoff
+
+**STOPPED at the owner's instruction. P10 remains Open. All proofs
+and scratch are unreviewed.** Last completed proof is P10.22 at
+`b497bd9af2c8e24d68faa0a1552b1588c4f273dc`,
+[trace tables](trace-bound.md#p1022--bounded-trace-tables), through
+⟨1⟩6 and QED. Five local diagnostics, 27 repository tests, contract,
+link and complete workflow checks passed at that checkpoint. The
+strongest separation and exact closure family are P10.12 and P10.21
+at `696b717`. The scalar and coherent comparisons are P10.1
+at `b37419d` and P10.10–11 at `b88d53f`, `f62365b`.
+Independent review of every listed dependency and source is outstanding.
+
+**Unfinished scratch, no result claimed.** Next bridge from an actual
+finite torsor and a fixed adele to the discriminant bounds of P10.22.
+Over a separable rational base, try the exceptional places below the
+spread failures, the base discriminant and the function-field infinite
+place. Use the trace determinant on a scaled integral vector basis
+of the product of observed fibre algebras there. Need to justify the
+upper bound, prove zero exponent elsewhere and verify that the mixed
+trace lists enumerate every base embedding and valid torsor coaction.
+Then test candidate isomorphisms via the invariant algebra of the
+product of the two fibres under simultaneous translation. An idea for
+the matrix adapter is to seek a separable maximal element via a
+nonvanishing power-basis minor and discriminant, then use a primitive
+spectral idempotent over a splitting field. Neither adapter is proved.
+
+**First missing implication.** The trace enumeration still assumes
+bounds. It does not construct the full physical test from measured
+local fibres. Anonymous recovery, a complete point criterion beyond
+the finite tower, mixtures versus coherent states, the proper version
+of the separating family and the P01/P03/P09 to P11/P12 comparisons
+remain unfinished. No further work scheduled.
