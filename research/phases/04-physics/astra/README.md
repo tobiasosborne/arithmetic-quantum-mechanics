@@ -103,3 +103,7 @@ The [card](../README.md), [interface v1](../../../INTERFACES.md), [register](../
 ### P04.19 · Exchange writer
 
 **2026-12-29 17:28 UTC.** [Deterministic writing v1](writer.md#proof). With a second unbiased readout and visible feed-forward, one bank coherently copies a visible basis index to an anonymous physical register. A visible Hadamard measurement transfers its unknown state with a recorded sign frame. This realizes P04.18 blocks up to local frames, with full erasure performance. Depends on P04.5 `e70f9ff`, P04.12 `de35bd0` and P04.18 `f33f540`. [P02.8](../../02-rings/astra/05-process.md) `f10cf81` is credited for the related bank construction. Next implement a fixed-frame interface in both directions with exact heralded weights.
+
+### P04.20 · Near-deterministic exact-success compiler
+
+**2026-12-29 17:30 UTC.** [Partial swap pulses v1](pulses.md#proof). Exchange access and finite visible controls convert an unknown state both ways in a fixed frame, with exact success probability $\cos^{2T(q-1)}(\pi/(2T))$ per transfer. Every specified finite instrument compiles including failures. Sharp balanced-sign cost within the named pulse class. Depends on P04.19 `55043f6` and P04.12 `de35bd0`. Next test an inferred section followed by its retraction, then the thermodynamic code family and blind controls.
