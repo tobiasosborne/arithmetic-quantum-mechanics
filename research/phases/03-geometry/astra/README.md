@@ -238,3 +238,13 @@ argument for lifting specialisations under pure ring maps. The classical
 universal descent part is also in Mesablishvili, checked locally. Next
 use this to classify arbitrarily witnessed positive comparison circuits.
 17:18 UTC. No Artin approximation or completion-flatness hypothesis.
+
+**P03.13 · proposed.** [Affine ports and scalar tests](ports.md#proof)
+depends on P03.10–11 through `ee05ac6`, P03.1 `dee9d84`,
+01I1 and P03.4–5 for the projective conversion. Arbitrary affine
+rings and maps, including nilpotents. No topology assumed on an
+infinite dual. The finite qubit tester has one-sided error $(3/4)^L$
+for a false primitive equality after $L$ independent tests, conditional
+on calibration. P03.12 `3fec2be` passed the complete workflow and
+27 shared tests. Next treat hidden witnesses over these same gates and
+explain the exact output quotient. 17:21 UTC.
