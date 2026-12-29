@@ -221,7 +221,8 @@ The [validator](../scripts/check_contracts.py) reads the two
 provider IDs, versions, declared output types, import cycles, separation
 of the independent constructions, integration coverage, required card
 fields and local links. Use a phase ID, join name or full versioned
-ID with `--assumptions` to see direct and additional transitive imports.
+ID with `--assumptions` to see direct and additional transitive imports
+and the fields used along each phase-to-phase path.
 All displayed inputs are conditional. Check the actual claim ledger,
 source and [register](README.md) for proof dependencies and review.
 The validator does not infer a theorem from prose, inspect remote sources

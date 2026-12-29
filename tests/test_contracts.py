@@ -60,6 +60,13 @@ class ContractTests(unittest.TestCase):
         self.reject("P08.purity@1 : Pairing\n", "P13.transfer@1 : Transfer\n",
                     "independent of transfer")
 
+    def test_import_fields_match_producers(self):
+        fields = checker.projections(self.text, self.graph)
+        self.assertEqual(fields["P12", "P11.reciprocity@1"], "Matching.local")
+        for bad in ("Law.local", "Matching", "Matching."):
+            with self.subTest(bad=bad), self.assertRaisesRegex(ValueError, "projection"):
+                checker.projections(self.text.replace("Matching.local", bad), self.graph)
+
     def test_integration_record_drift(self):
         text = (ROOT / "research/contracts/joins.md").read_text(encoding="utf-8")
         for old, new in (("## J.cut@1", "## J.cut@2"), ("**PositiveComplex.**", "**Complex.**"),
@@ -96,4 +103,5 @@ class ContractTests(unittest.TestCase):
         )
         self.assertIn("P12.analytic@1", result.stdout)
         self.assertRegex(result.stdout, r"Additional .*P02.rings@1.*P03.geometry@1")
+        self.assertIn("P09 uses RingModel.quotients from P02.rings@1", result.stdout)
         self.assertNotIn("P13.transfer", result.stdout)

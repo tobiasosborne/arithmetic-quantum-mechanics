@@ -163,6 +163,22 @@ def check_joins(text, graph):
         raise ValueError(f"missing integration records {sorted(needed)}")
 
 
+def projections(source, graph):
+    """Resolve each conditional phase import to one documented output field."""
+    expected = {(c.owner, dep): kind for c in graph.values() if c.owner in PHASES
+                for dep, kind in c.imports.items()}
+    fields = {}
+    row = rf"^\| (P\d\d) \| `({PORT})` · `({TYPE})\.([a-z]\w*)` \| [^|]+ \|$"
+    for phase, dep, kind, field in re.findall(row, source, re.M):
+        key = phase, dep
+        if expected.get(key) != kind or key in fields:
+            raise ValueError(f"{phase} incompatible or repeated projection of {dep}")
+        fields[key] = f"{kind}.{field}"
+    if missing := expected.keys() - fields.keys():
+        raise ValueError(f"missing input projections {sorted(missing)}")
+    return fields
+
+
 def check(root=ROOT):
     root = root.resolve()
     research = root / "research"
@@ -177,6 +193,7 @@ def check(root=ROOT):
     docs = {p: p.read_text(encoding="utf-8") for p in [*files, *cards.values()]}
     graph = parse_contracts(docs[interface])
     closure = assumptions(graph)
+    projections(docs[interface], graph)
     check_joins(docs[joins], graph)
     definitions = set(re.findall(r"^\| (D\.\w+) \|", docs[interface], re.M))
     for file, text in docs.items():
@@ -217,6 +234,13 @@ def main():
         print(f"{key} conditional imports")
         print("Direct     ", ", ".join(sorted(direct)) or "none")
         print("Additional ", ", ".join(sorted(closure[key] - direct)) or "none")
+        source = (ROOT / "research/INTERFACES.md").read_text(encoding="utf-8")
+        fields = projections(source, graph)
+        for node in sorted(closure[key] | {key}):
+            phase = graph[node].owner
+            if phase in PHASES:
+                for dep in graph[node].imports:
+                    print(f"  {phase} uses {fields[phase, dep]} from {dep}")
     return 0
 
 
