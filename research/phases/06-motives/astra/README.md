@@ -44,6 +44,7 @@ Each note specifies its hypotheses, references, failures and adapter.
 | P06.5 | v1 · Intrinsic closing and finite projective interference | P06.4 at `0b3cf7c`, source C | [Closing theorem](closing.md#closing-theorem). Two ordered limits for proper schemes. Projective exact compiler, normalization explicit. |
 | P06.6 | v1 · Signed comparison equals the degree of the leading support intersection | P06.5 at `500a657`, sources C and K | [Leading support](leading.md#leading-support-theorem). Closed words, smooth proper including excess intersections. |
 | P06.7 | v1 · All-context quotient equals the covariant numerical category | P06.6 at `8653fff`, C, K, I | [Correspondence theorem](numerical.md#correspondence-theorem). Signed rigid category on G charts, all shifts. No positive realization asserted. |
+| P06.8 | v1 · Finite field descent, equivariant updates and all signed geometric traces | P06.7 at `7182838`, I, F, A | [Field and update theorem](frobenius.md#field-and-update-theorem). Extension preserves nullity. Full-wire unchanged-label positive transpose obstructed. |
 
 ## 2026-12-29 · 16:47 UTC
 
@@ -157,3 +158,19 @@ Next prove the change-of-field test against new complements and the
 normalized Frobenius law on all correspondences. Then specialize to
 curves for positivity, dimension and the Tate comparison. The input
 calculus remains stronger than a single anonymous set of preparations.
+
+## 2026-12-29 · 17:08 UTC
+
+P06.7 at `7182838` passed 27 tests. P06.8 derives arithmetic
+Frobenius conjugation on all new arrows, with the coefficient action
+spelled out, and the geometric trace for every extension. This
+conclusion is still a categorical trace. A positive unchanged-label
+transpose over the full wire fails even for the fixed sector.
+[Source F](sources.md#f--regular-local-rings-and-frobenius) records the
+local regularity and Frobenius checks.
+
+Next remove the two universal sectors without trace queries, prove the
+sign and nondegeneracy on normalized divisors, and compare the resulting
+open category with Jacobian maps. The independent physical comparison
+remains to be built. Review the direction of conjugation and the residue
+degree multiplier before reusing the tower law.

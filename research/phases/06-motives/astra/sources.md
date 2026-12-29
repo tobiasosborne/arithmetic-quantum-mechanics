@@ -179,3 +179,21 @@ componentwise in pure dimension.
   pp. 22–23, for P06.8. For algebraic extension of the field and finite
   type schemes, Chow groups are the colimit over finite extensions and
   the kernel of base change is torsion.
+## F · Regular local rings and Frobenius
+
+The Stacks Project at the revisions and digests of A and C.
+[Algebra, Lemmas 106.2–3](https://stacks.math.columbia.edu/tag/00NP),
+p. 253. A regular local ring is a domain and Cohen–Macaulay.
+Read these statements for smooth scheme intersections in P06.7
+⟨1⟩5 / ⟨2⟩1 and P06.8. [Varieties, Lemmas 36.5–6](https://stacks.math.columbia.edu/tag/0CCA),
+pp. 70–71, [36.8](https://stacks.math.columbia.edu/tag/0CCD), p. 71,
+[36.10 and Remark 36.11](https://stacks.math.columbia.edu/tag/0CCF),
+pp. 71–72. Read the formulas for functoriality, finiteness, the degree
+$p^{\dim Z}$ on a geometrically reduced variety and iteration to the
+relative $p^a$-power. In P06.8 the finite fields are perfect. The proof
+below also computes the function-field degree directly.
+[Algebra, Theorem 34.1](https://stacks.math.columbia.edu/tag/00FV),
+p. 68, same PDF as A. Read both parts. Maximal residue fields of
+finite type algebras over a field are finite extensions and their
+closed points detect the radical. Used in P06.8 ⟨1⟩10 on a nonempty
+finite type chart.
