@@ -59,3 +59,7 @@ The [card](../README.md), [interface v1](../../../INTERFACES.md), [register](../
 ### P04.9 · Falsifiable joint prediction
 
 **2026-12-29 17:05 UTC.** [Even-to-odd test v1](withheld.md#proof). Even displacements force all permutation slopes on Boolean rings of rank $r\ge3$. At even $r\ge4$ an orthogonal unital additive quantum competitor passes every supplied calibration and gives definite failure versus certainty on a withheld return. Exact calibration complexity including the parity restriction, robust implementation, complete orthogonal fibre. Depends on P04.3 `da86c98`, P04.5 `e70f9ff`, P04.6 `ceae3c1`, P04.7 `8db8f05`, P04.8 `5b2b203`. Next identify the geometric descent object of a based loop, and optimize noisy discrimination on connected systems.
+
+### P04.10 · Connected curve distinction
+
+**2026-12-29 17:06 UTC.** [Frobenius descent v1](descent.md#proof). Every recovered loop gives a finite split-after-extension algebra with its maps and scalar squares, and an orientation line twisting a *fixed* cubic over a supplied odd field. At dimension four, $7$ versus $1$ points over $\mathbb F_3$ separate arbitrarily long rings with all bounded regions matched. The calibration field and cubic are choices prior to the world. Depends on P04.7 `8db8f05`, P04.8 `5b2b203`, P04.9 `11bde10` for traversal only. Next prove tight sample and depth costs for these rings.
