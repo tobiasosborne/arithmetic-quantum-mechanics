@@ -32,3 +32,29 @@ and counterexamples here as they become available.
 **Next.** Read the live brief, proposal and workflow. Identify exactly
 which local duality and cochain computations are needed for P10.1. No
 proof, test or review yet. Commit the ledger before extended reading.
+
+## 2026-12-29 · 16:50 UTC · Coefficients
+
+Opened 16:45 UTC at `0545759`. Read the live [register](../../../README.md),
+[brief](../../../BRIEF.md), [interfaces](../../../INTERFACES.md) v1
+(3306a7d), [card](../README.md) (391a6a8), Lamport guide, sibling
+workflow read-only and proposal §§01–03, 09–12, 14. Programme overview
+and tests still pending installation. P09.adelic@1 is the named conditional
+port. Only the specific operational and geometric hypotheses in each
+claim may be used. No reviewed dependency yet.
+
+**P10.2 v1 · Proposed.** [Faithful finite reduction](precision.md#p102--faithful-finite-reduction),
+no dependencies. Over *every* nonarchimedean local field, even at wild
+primes, reducing a finite relative multiplicative 2-cocycle to a finite
+module preserves its class injectively. The trace correction in step
+⟨1⟩3 requires relative depth greater than twice the pole bound of a
+trace-one element. Exact local arithmetic and nonzero digits are still
+supplied. There is no claim that every reduced cocycle lifts.
+
+**P10.1 · Open.** Next use a regular permutation representation of the
+finite cochain group on a coherent sum of coboundary cosets. Calibrate
+by a carry cochain on an unramified extension using Frobenius, then
+identify the result by local duality. Initial check of Milne, *Class
+Field Theory* v4.03, III §§1–2 and IV Example 4.2 confirms that orientation.
+Global support, torsors, mixtures, exact diagonal and adapter proofs
+remain. No test suite available at this checkpoint.
