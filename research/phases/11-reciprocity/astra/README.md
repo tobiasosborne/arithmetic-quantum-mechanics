@@ -64,6 +64,7 @@ Next write P11.2. Phase card and common tests pending at this checkpoint.
 | P11.1 | Opening goal above, all ranks and both constructions | P03 and P09 fields as hypotheses for arithmetic reconstruction | Open |
 | P11.2 | [Trace inverse v1](trace.md#p112--trace-inverse-v1--proposed), ⟨1⟩1–7. All marked word traces determine exactly the semisimplification, its full multiplicity group and invariant contractions | none | Proposed. Trace access and topology still to supply |
 | P11.3 | [Finite-image boundary v1](positivity.md#p113--the-finite-image-boundary-v1--proposed), ⟨1⟩1–8. Profinite transport, any rank, any single coefficient embedding | P11.2 at `1efb873` | Proposed. Full loop inverse-adjoint convention only |
+| P11.4 | [Orthogonal fibre v1](orientation.md#p114--exact-orthogonal-fibre-v1--proposed), ⟨1⟩1–6. Orientation ambiguity and minimal linked arity on finite images | P11.2 at `1efb873` | Proposed. Assumes fixed oriented orthogonal fusion |
 
 **16:49 UTC.** P11.2 also gives a failure test for fractional multiplicities,
 a lost extension and a two-loop diagnostic. Root tests absent at inspection.
@@ -78,3 +79,13 @@ gives normalized cups with all tensor links. Check in review especially
 P11.3 ⟨1⟩2 / ⟨2⟩2 and ⟨1⟩4, where no topology on the complex embedding
 is available. Tests absent, whitespace checked. Next audit exact classical
 hypotheses and define independent inverse constructions at every level.
+
+**16:56 UTC.** P11.3 committed at `0fc1f4b`. P11.4 gives the exact
+one-or-two lift of semisimple standard traces to $SO_{2r}$ and separates
+the two by a linked alternating contraction. Next realize unbounded
+minimal arity on unramified covers. New lead from Gaitsgory, V. Lafforgue
+and Raskin, arXiv:2612.29494v1, `1.1 and 2.5–2.6. For the zero orbit
+the graded piece embeds, which might turn a finite elliptic collision
+into a cusp-space obstruction. Need characteristic restrictions, component
+coverage and the exact excursion action before using this. No theorem
+from that lead imported yet.
