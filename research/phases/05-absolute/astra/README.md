@@ -112,3 +112,13 @@ obligation is the full fibre of dilations and its universal property.
 Check whether the cyclic $S_r$-span of the coefficient columns gives the
 minimum environment multiplicities, and whether allowing projection
 sectors makes the minimum intrinsic.
+## 2026-12-29 16:56 UTC · All dilation gauges
+
+| Claim and proof | Dependencies | Proposed output | Boundary |
+| --- | --- | --- | --- |
+| [P05.6 v1](environment.md#p056--dilation-fibre-and-minimal-projection-sector) | P05.3–5 at fa9e531, 3199bfc, e471c4f | Exact fibre of equivariant embeddings into regular modules, common enlargement and minimal projection environment. | Uniform across dimensions, no assertion of pointwise minimality. |
+
+All 11 shared tests passed at e471c4f. The next proof should turn the
+common enlargement into a universal mapping property with an explicit
+target category and transformations. Include trace constraints, coherent
+conditioning and causal completion. No review yet.
