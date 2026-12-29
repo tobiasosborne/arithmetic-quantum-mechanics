@@ -194,3 +194,17 @@ equivalence. Its proof supplies a bounded finite free model after choices.
 No strict equivariant inverse or interchange of inverse limits with tensor
 is claimed. Next show that the geometric crossings induce the graded
 signs and pass the comparison through the actual divisor scheme.
+## 2026-12-29 17:14 UTC · Crossings and coherent merges
+
+P07.9 landed at `50c162b` after 27 shared tests and 11 local link checks.
+The geometric comparison now uses a natural integral operation calculation.
+
+| ID | Version and scope | Depends | Proof and status | Remaining obligation |
+| --- | --- | --- | --- | --- |
+| P07.10 | v1, cosimplicial operations in all arities and coarsening diagrams, equivariant averaging where factorials invert | P07.9, P07.6, P07.7, gap argument of P07.5 | [Natural product homotopies](crossings.md#p0710--natural-product-homotopies), Proposed | Apply the invariant comparison to the whole cut law. |
+
+All ordered products give the same comparison up to natural homotopy.
+The unsigned crossing on geometric factors induces the signed exchange.
+The argument supplies higher merge homotopies by a separate calculation
+and does not require the separation test. Next assemble the geometric
+and tensor diagrams degreewise, retaining each support label on closure.
