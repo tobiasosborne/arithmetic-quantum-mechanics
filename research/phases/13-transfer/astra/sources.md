@@ -1,0 +1,102 @@
+# Source and scope ledger for P11, P12 and P13
+
+First pass 2026-12-29 16:44 UTC. Proposed audit, pending independent review.
+The names in bold are input labels, not new results. Here U is the open strip
+0 < Re s < 1 and C is its critical line Re s = 1/2. All quantification over
+zeros below concerns the specified L-function. Use signed **orders** of
+meromorphic germs for Artin, never point values at poles.
+
+## A. Independently checked Lean statements
+
+A = [openai/math, family 384, scope and paper pointer, lines 3–21][scope],
+commit 0a7d702ba75db81ba09de7600adeefcd637588c1, [Lean 4.34.1][atc],
+[Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612][aman].
+Paths below start in lean/. Solution namespace prefix OAI.NumberTheory.
+The two challenge files declare targets with placeholders. These are specifications.
+For the actual proofs use [ExtendedRiemannHypothesis/Main.lean, lines 1–47][main]
+and [FormalConjectures.lean, lines 18–265][fc] under OAI/NumberTheory/.
+
+| Port | Checked target, all variables universal unless shown | Specification and proof lines |
+| --- | --- | --- |
+| **A.R** | ExtendedRiemannHypothesis.riemannHypothesis, Mathlib RiemannHypothesis. If ζ(s)=0, s≠1 and s≠−2(n+1) for every natural n, then s∈C. | [ERH 50–59][erh], Main 24–25 |
+| **A.D** | GRH.generalized_riemann_hypothesis for q∈ℕ nonzero and primitive complex χ mod q. An L-zero outside the indicated integers lies on C. Exclusions for q=1 are negative even integers, otherwise negative odds for odd χ and nonpositive evens for even χ. | [ERH 73–85][erh], FormalConjectures 179–208 |
+| **A.K** | ERH.extended_riemann_hypothesis, any number field K in Type*. For **each** Z holomorphic off 1 agreeing with the ideal Dirichlet series on Re s>1, every zero in U lies on C. Do not evaluate the bare Mathlib series on U. | [ERH 91–112][erh], FormalConjectures 217–262 |
+| **A.H** | ExtendedRiemannHypothesis.exists_heckeLFunction, K in Type, continuous finite-order idèle character trivial on principal idèles. There are denominators D and, for every finite omission S, a meromorphic L as below, holomorphic throughout U with no zeros in U outside C. | [HA 12–70][ha], Main 30–34 |
+| **A.T** | ExtendedRiemannHypothesis.exists_artinLFunction for finite Galois F/K of number fields, finite-dimensional complex representation ρ of Gal(F/K), underlying types in Type. Same quantifier order for D,S,L. In U outside C the continuation is analytic and nonzero. **Zeros and poles on C are allowed.** | [HA 74–109][ha], Main 38–45 |
+
+**A.K+** is an additional internal declaration, outside the five comparison
+targets. Main 16–21 proves existence in Type of an entire g nonzero at 1
+agreeing with (s−1)ζ_K(s) on Re s>1 with all U-zeros on C. Its inputs
+are primeTarget, hasDigitPrimes, arithmeticBound and gainLowerBound via
+critical_line_of_comparison. Main applies this theorem for A.R, A.H and A.T.
+FormalConjectures 245–262 uses a field copy in ℂ and analytic uniqueness for
+A.K. A.K alone is universal over continuations and does not assert existence.
+
+In [HA 20–29][ha] IsLFunction requires global meromorphic normal form,
+the unordered product of inverse denominators off S and nonvanishing for
+Re s>1. RegularOffCriticalLine concerns just U outside C. The Hecke
+denominator is 1 at ramified primes, otherwise 1−χ(π_v)(Nv)^(−s) using
+the single-place idèle, for **every** uniformizer. Artin takes the determinant
+of 1−(Nv)^(−s)ρ(Frob_w) on inertia invariants, for **every** w above v
+and arithmetic Frobenius lift. Both include existence of the requisite choices.
+Neither challenge provides an explicit formula, a zero count, gamma factors,
+a quantum norm, or a zero-free boundary theorem at Re s=1 for these families.
+
+**Trust.** Andrew V. Sutherland's [verification record, 12 and 24 December][mit]
+and the [axiom log][ax] report only propext, Classical.choice and Quot.sound
+for the five targets. The record distinguishes the challenge from its
+solution, per-module kernel and lean4lean replay, exports compared with
+separately built challenges, and the isolated-machine repeat with matching
+exports. Bundled lean4lean could not read the older export format. Its
+per-module pass is separate. This audit inspected declarations, definitions
+and published checks. We did not rebuild the development. Those checks do
+not verify a prose interpretation or P13.
+
+## B. Community Lean route for all Dirichlet characters
+
+B = [leanprover-community/riemann-hypothesis, provenance, lines 18–51][br],
+commit cd181234705059a5719c24808d66945e79a23cab, [Lean 4.38.0-rc2][btc],
+[Mathlib 3b556f815b813d7d43e156c4ffc2c07abb413ce0][bman].
+[Main 4–26][bm] imports New.Main. [Statements 3–20][bs] expands the types.
+
+- **B.R** riemannHypothesis and riemannZeta_eq_zero_re give A.R's conclusion.
+- **B.D** LFunction_ne_zero_of_half_lt_re says for **every** nonzero natural
+  modulus and complex Dirichlet character, Re s>1/2 and (χ≠1 or s≠1)
+  imply L(χ,s)≠0. LFunction_eq_zero_re places every zero in U on C.
+  LFunction_eq_zero_re_of_isPrimitive specializes the latter. It does not
+  add a conclusion on Re s=0 for imprimitive characters.
+
+[Comparator configuration 1–18][bc] specifies these five target names, the
+three axioms and nanoda. Configuration is not proof of a successful run
+at this revision. A's checks do not check B. B identifies the readable
+edition and earlier original as distinct sources. The [Clay update of
+23 December, paragraphs 2–3 and closing paragraphs][clay] gives institutional
+context only. No prize decision or proof of a wider statement is imported.
+
+## Consumption rule v1
+
+P11 can use the arithmetic Frobenius and local denominators with the stated
+input, leaving construction of the character or representation, matching
+with modification and coherence to be proved. P12 can use a line-supported
+**positive** open-strip zero divisor for R, D, K, H given the specified
+analytic functions, and only a **signed** one for T. Completion, exclusion
+of extraneous zeros, explicit formula normalization, sufficient summability
+and the construction from local inputs are separate steps. No conclusion
+for general automorphic or motivic L-functions is implicit.
+
+[scope]: https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/384.md#L3-L21
+[atc]: https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/lean-toolchain#L1
+[aman]: https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/lake-manifest.json#L4-L9
+[erh]: https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/ExtendedRiemannHypothesis.lean#L50-L112
+[ha]: https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/HeckeArtin.lean#L12-L109
+[main]: https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Main.lean#L1-L47
+[fc]: https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ExtendedRiemannHypothesis/FormalConjectures.lean#L18-L265
+[mit]: https://math.mit.edu/~drew/erh/index.html
+[ax]: https://math.mit.edu/~drew/erh/logs/axioms.log
+[br]: https://github.com/leanprover-community/riemann-hypothesis/blob/cd181234705059a5719c24808d66945e79a23cab/README.md#L18-L51
+[btc]: https://github.com/leanprover-community/riemann-hypothesis/blob/cd181234705059a5719c24808d66945e79a23cab/lean-toolchain#L1
+[bman]: https://github.com/leanprover-community/riemann-hypothesis/blob/cd181234705059a5719c24808d66945e79a23cab/lake-manifest.json#L24-L29
+[bs]: https://github.com/leanprover-community/riemann-hypothesis/blob/cd181234705059a5719c24808d66945e79a23cab/src/Statements.lean#L3-L20
+[bm]: https://github.com/leanprover-community/riemann-hypothesis/blob/cd181234705059a5719c24808d66945e79a23cab/src/Main.lean#L4-L26
+[bc]: https://github.com/leanprover-community/riemann-hypothesis/blob/cd181234705059a5719c24808d66945e79a23cab/comparator.json#L1-L18
+[clay]: https://www.claymath.org/news/millennium-prize-problems-update-2/

@@ -23,3 +23,9 @@ statements and formal pins first for P11/P12. No claimed source theorem is
 imported yet. Check the programme and live repository contracts. Then prove
 the transfer and its limits, identify independent routes, run checks, and
 record a resumable handoff. No broader GRH or holomorphy assumption is implicit.
+
+## Live handoff
+
+2026-12-29 16:46 UTC. [Theorem-level source ledger v1](sources.md) available
+for P11 and P12. A.T localizes a signed divisor and supplies no positivity.
+Next trace the actual proof mechanisms and construct the local comparisons.
