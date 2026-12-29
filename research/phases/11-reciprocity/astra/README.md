@@ -76,6 +76,7 @@ Next write P11.2. Phase card and common tests pending at this checkpoint.
 | P11.13 | [Linear lattice transform v1](satake.md#p1113--linear-lattice-transform-v1--proposed), ⟨1⟩1–8. All nonarchimedean places and ranks, normalized constant term derived from flags | P11.10 at `297a524` | Proposed. Before global quotient. Does not assume dual group |
 | P11.14 | [Fusion and trace words v1](fusion.md#p1114--linear-fusion-and-the-trace-word-compiler-v1--proposed), ⟨1⟩1–8. Recover $GL(V)$ from opened flag cells with exchange and duality, all rational probes and contractions | P11.13 at `bd8fcf5` and P11.2 at `1efb873` | Proposed. The open vocabulary is a supplied resource, separate from counts |
 | P11.15 | [Transport inverse v1](transport.md#p1115--common-transport-and-coefficient-towers-v1--proposed), ⟨1⟩1–9. Finite-fibre recognition, full coefficient towers, common word access | S in that note, P11.2 at `1efb873` for scalar inverse | Proposed. Actual cover arrows, common finite restrictions and module readout supplied |
+| P11.16 | [Bounded powers v1](frobenius.md#p1116--bounded-frobenius-powers-v1--proposed), ⟨1⟩1–5. Uniform word addressing and finite common quotient for bounded rank and wild depth | P11.15 at `c9be96c`, EK Proposition 5.2 in note | Proposed. No general enumeration cost asserted |
 
 **16:49 UTC.** P11.2 also gives a failure test for fractional multiplicities,
 a lost extension and a two-loop diagnostic. Root tests absent at inspection.
@@ -197,3 +198,13 @@ addressing. This is a finite alphabet permutation experiment followed
 by extraction of modular coefficients, distinct from a complex trace
 of permutations. Next construct the map from the independent Hecke
 action to those same marked words and control which limits it needs.
+
+**17:27 UTC.** P11.15 at `c9be96c`. A Möbius combination of
+permutation representations on cyclic subgroups reduces bounded
+Frobenius-power addressing to Deligne's finite trace criterion. It
+also bounds the complete finite quotient needed at a fixed size and
+ramification break. Next test finite image by comparing an Adams power
+at one large auxiliary prime to a Galois conjugate of the same packet.
+Use an auxiliary prime exceeding the degree bound plus one to exclude
+torsion at that prime. This avoids computing a common multiple of every
+possible element order.
