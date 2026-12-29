@@ -197,3 +197,17 @@ both indices are infinite, even after finite masks. P13.17 at 97f98c0
 passed 27 tests and the workflow check. Next use this obstruction to
 classify the proposed tensor-pair Gram and exhibit an actual
 three-field failure of inclusion–exclusion.
+
+### Tensor-pair obstruction
+
+2026-12-29 17:23 UTC. **P13.19–21 v1** [Completion, equal-degree
+rigidity and the tensor-pair Gram](fusion.md). Uses D §2.1 for analytic
+completion and growth, S.T via P13.4 for sign (or the distinct P13.9
+estimate route), P13.10–13, P13.16 and P13.18. Equal-degree finite-image
+objects have strip order domination up to finitely many exceptions
+exactly when their inductions to the rationals are isomorphic. Fusion
+cannot itself be the Gram on a family unless all nonzero characters are
+proportional. A two-probe real combination already has infinite sign
+defects. P13.18 at 76eb2e4 passed 27 tests and the snapshot checks.
+Next prove the arithmetic inclusion–exclusion failure and construct the
+positive replacement from endpoint readings.
