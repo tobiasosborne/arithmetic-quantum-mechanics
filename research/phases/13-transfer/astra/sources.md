@@ -79,7 +79,7 @@ P11 can use the arithmetic Frobenius and local denominators with the stated
 input, leaving construction of the character or representation, matching
 with modification and coherence to be proved. P12 can use a line-supported
 **positive** open-strip zero divisor for R, D, K, H given the specified
-analytic functions, and only a **signed** one for T. Completion, exclusion
+analytic functions, and only a **signed** one for A.T alone. Completion, exclusion
 of extraneous zeros, explicit formula normalization, sufficient summability
 and the construction from local inputs are separate steps. No conclusion
 for general automorphic or motivic L-functions is implicit.
@@ -155,3 +155,80 @@ in [the mechanism trace](mechanisms.md). These are source checks only.
 [cs]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Statements.lean#L1-L16
 [cv]: https://math.mit.edu/~drew/shortgrh/
 [ah]: https://math.mit.edu/~drew/erh/logs/challenge-files.sha256
+
+## S. A separate verified strengthening for Artin
+
+**Scope update 2026-12-29 16:57 UTC for P11 and P12.** The restriction to
+signed orders in A.T is essential when using A alone. **S.T supplies the
+missing holomorphy** for actual finite Galois representations. Keep both
+routes, since the transfer also applies to virtual inputs.
+
+S = Luke Sernau's shorter rewriting of the Alpöge–Anonymous–Claude
+results, [lsernau/abc-lean][srepo] commit
+6b1a33c1a32933e35fb9584b09ac00f74f4eea16 (18 December 2026),
+[Lean 4.36.0][stc], [Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842][sml].
+Use [Statements.lean lines 598–703][sst], [Challenge 63–76][sch],
+[Check 280–338][sck] and [comparator.json 52–61, 293–297][scm].
+The exported target names are Statements followed by the name below
+and the suffix .proof.
+
+| Port | Statement | Solution |
+| --- | --- | --- |
+| **S.T** | artin_holomorphy_riemannHypothesis (667–675), exists_isArtinEulerFactor (678–682). Every finite Galois extension L/K of number fields, finite-dimensional complex representation ρ on V (K,L,V in Type). For **any** permitted Euler factors, the full Euler product on Re s>1 equals $f(s)/(s-1)^r$ with $r=\dim V^{\mathrm{Gal}(L/K)}$, $f$ entire, and every zero of $f$ of **positive real part** on C. Thus $f(1)\ne0$. | [Theorems/Artin 49–67][sat], [Holomorphy 37–71][sho] |
+| **S.I** | artin_holomorphy (653–659). The nontrivial irreducible case gives an entire continuation of the full product. | [Theorems/Artin 26–41][sat] |
+| **S.K** | extendedRiemannHypothesis_entire (627–630). For each number field K in Type the pole-removed ideal zeta series extends to an entire function with every positive-real-part zero on C. | [Theorems/Riemann 57–61][sri] |
+| **S.Q** | dedekind_conjecture (687–691), brauer_conjecture (698–703). Entire continuation of $\zeta_K/\zeta_k$ for every number field extension and of $\zeta_{KM}\zeta_{K\cap M}/(\zeta_K\zeta_M)$ for subfields in a common characteristic-zero field with the indicated number field instances. | [Theorems/Artin 72–91][sat] |
+
+[Definitions/NumberField/ArtinLFunction 22–37][sde] requires existence
+of a prime Q over v and an **arithmetic** Frobenius σ there, and takes
+$\det(1-zF)$ for the restriction of ρ(σ) to inertia invariants. The
+argument is $z=(Nv)^{-s}$. [EulerFactor 24–46][seu] checks existence
+and identifies the product. [Positivity 296–327][spo] uses a twisted
+prime inequality and an averaged response detecting a line order.
+S.T concerns the Euler product over all finite places,
+with no choice of omissions in its signature. It gives no gamma completion,
+count estimate, interpolation theorem or claim about Re s≤0.
+
+**Checks.** [Sutherland's 20 December record][sv] reports successful
+verification of 287 targets with only propext, Quot.sound and
+Classical.choice. Challenge and solution were obtained on separate
+machines and compared, including whole-environment replay. I read the
+linked signatures and proof entries, and computed SHA-256 on all four
+of Challenge.lean, Statements.lean, comparator.json and
+src/Definitions/NumberField/ArtinLFunction.lean at S. They match
+[the independent challenge manifest][smf]. No local Lean replay.
+The earlier [12 December project-zeros record][sv0] also reports
+checks of ArtinHolomorphyProved. Its [statement, lines 27–60][so0]
+quantifies over nonzero nontrivial irreducibles, supplying entire
+continuation, without the full S.T conclusion. I use S directly.
+
+**Separate paper D.** OpenAI, [*Artin holomorphy and positive
+interpolation*][dp], 25 December 2026, repository revision
+0364b3e06d1c3b91010358658966a9ae79491f15,
+PDF SHA-256 3e1c369c635ffd3428b690c7afb231ba6f17d754a9d49a4ccdcbccd12d303d99.
+Theorem 1.1 p. 1 uses the **completed** L-function and both endpoint
+factors. Theorem 1.3 p. 2 interpolates real compact smooth tests on
+$\mathbb R\times G$ for finite Galois extensions of ℚ by nonnegative
+smooth functions on a prescribed half-line with a prescribed positive
+exponential decay rate, including derivatives at zeros through order
+$m-1$. Neither theorem is a target identified in the A or S comparator
+files. Treat D as mathematical exposition and a separate paper input.
+
+[srepo]: https://github.com/lsernau/abc-lean/tree/6b1a33c1a32933e35fb9584b09ac00f74f4eea16
+[stc]: https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/lean-toolchain#L1
+[sml]: https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/lake-manifest.json#L6-L11
+[sst]: https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/Statements.lean#L598-L703
+[sch]: https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/Challenge.lean#L63-L76
+[sck]: https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/Check.lean#L280-L338
+[scm]: https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/comparator.json#L52-L297
+[sat]: https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/src/Theorems/Artin.lean#L26-L91
+[sho]: https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/src/New/Zeta/Artin/Holomorphy.lean#L37-L71
+[sri]: https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/src/Theorems/Riemann.lean#L57-L61
+[sde]: https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/src/Definitions/NumberField/ArtinLFunction.lean#L22-L37
+[seu]: https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/src/Lib/LFunction/Artin/EulerFactor.lean#L24-L46
+[spo]: https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/src/New/Zeta/Artin/Positivity.lean#L296-L327
+[sv]: https://math.mit.edu/~drew/abc-lean/
+[smf]: https://math.mit.edu/~drew/abc-lean/logs/check/abc-challenge-files.sha256
+[sv0]: https://math.mit.edu/~drew/alpoge-anon-claude/project-zeros/
+[so0]: https://math.mit.edu/~drew/alpoge-anon-claude/project-zeros/logs/ArtinHolomorphy.lean
+[dp]: https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Artin-holomorphy-and-positive-interpolation-December-25-2026/paper.pdf

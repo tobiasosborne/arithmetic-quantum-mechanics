@@ -68,3 +68,13 @@ Either endpoint constraint on both inputs suffices to remove both
 products. The proposed port retains both constraints. No imported physical
 law. 2026-12-29 16:54 UTC. Initial four unit tests passed. Next prove
 the general local distribution with corrections and functorial comparisons.
+
+### Stronger Artin source now available
+
+2026-12-29 16:58 UTC. [S.T, S.K and S.Q](sources.md#s-a-separate-verified-strengthening-for-artin)
+are separate checked inputs at Sernau's 6b1a33c1. The pole-cleared Artin
+product for every actual finite Galois representation is entire with
+positive-real-part zeros on the critical line. A.T alone cannot give this.
+Paper D supplies additional analytic and interpolation results. Next
+pin the bridge to A's conventions, exploit S's actual positivity argument
+and give the wider family extension. P13.3 committed at 324ab3b.
