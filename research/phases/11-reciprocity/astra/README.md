@@ -66,6 +66,7 @@ Next write P11.2. Phase card and common tests pending at this checkpoint.
 | P11.3 | [Finite-image boundary v1](positivity.md#p113--the-finite-image-boundary-v1--proposed), ⟨1⟩1–8. Profinite transport, any rank, any single coefficient embedding | P11.2 at `1efb873` | Proposed. Full loop inverse-adjoint convention only |
 | P11.4 | [Orthogonal fibre v1](orientation.md#p114--exact-orthogonal-fibre-v1--proposed), ⟨1⟩1–6. Orientation ambiguity and minimal linked arity on finite images | P11.2 at `1efb873` | Proposed. Assumes fixed oriented orthogonal fusion |
 | P11.5 | [Unbounded arity v1](arity.md#p115--unbounded-arity-on-elliptic-finite-images-v1--proposed), ⟨1⟩1–6. On quotients $(\mathbb Z/4)^d\rtimes C_2$ a sharp $d+1$-leg interference threshold | P11.4 at `4716ee1` | Proposed. Marked transport, fixed orientation, rank grows |
+| P11.6 | [Unramified tower v1](covers.md#p116--a-uniform-tower-of-unramified-examples-v1--proposed), ⟨1⟩1–6. Genuine geometric quotients for every threshold, conjugate on every decomposition group | P11.5 at `fd4b3e1` | Proposed. No assertion here of cusp occurrence |
 
 **16:49 UTC.** P11.2 also gives a failure test for fractional multiplicities,
 a lost extension and a two-loop diagnostic. Root tests absent at inspection.
@@ -97,3 +98,11 @@ bound. The proof uses every nonzero parity covector and one extra plane,
 so the full centralizer is finite and oriented. Next realize the needed
 quotients geometrically with no bad places. Card link refresh `6b7dee4`
 does not change the target.
+
+**16:59 UTC.** P11.5 at `fd4b3e1` passed 20 tests and the complete
+workflow checker. P11.6 uses a double cover, $d$ independent fourth roots
+and one additional base curve killing all inertia without decreasing the
+group. Geometric connectedness was checked after extending constants.
+Review the simultaneous use of the extra branch and the double-cover
+involution. Next pin the exact hypothesis needed for cusp occurrence,
+then return to all-rank constructive Hecke inversion.
