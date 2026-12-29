@@ -173,3 +173,22 @@ Next remove the assumption of an entire return in the finite image
 case by deriving the missing sign and then constructing the apparatus
 directly from the finite and infinite pulses. Also need full transfer
 and the function-field bridge.
+
+### 17:14 UTC · relative measurements
+
+- **P12.8 v1 · Proposed.** [Relative rays](relative.md), ⟨1⟩1–8.
+  Depends on P12.1 `598a78c`, P12.2 `7cc7d8b`, P12.3 `6ee8c2b`,
+  P12.4 `ff281c5`, P12.7 `9604624` only for its extended application.
+  For two prepared entire returns with a meromorphic quotient and
+  reflected right symbol, two ray experiments give the Jordan parts
+  of the order measure. They cancel common factors before area
+  integration. A third arm can introduce spurious mass. Positivity
+  on any finite invariant mask is equivalent to no unmasked negative
+  mass and no unmasked gain. The sign of actual Artin inputs is next.
+
+P12.7 passed 27 tests and the complete workflow check at `9604624`.
+Use the newly named projections GlobalField.measures and Matching.local
+in the current [interfaces](../../../INTERFACES.md) at `c5b5d92`.
+Our marked inputs directly instantiate them. The controller also
+uses Gaussian and complex amplitude access, copy variation and the
+arithmetic overlap bound beyond those names.
