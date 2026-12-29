@@ -326,3 +326,19 @@ and the distinction between coefficient and scheme action on jets.
 Next supply the exact P12.13 tail certificate and mapping-torus
 comparison, including arbitrary finite monodromy and the effect of
 successive extensions.
+
+## 17:30 UTC · J.norm@1 with a finite place-side bound
+
+P08.17 at `d3a76e3d0e5bcc3086a10765b2538e8bc278b6ac`
+passed 27 tests and scoped links.
+[P08.18](periodic.md#p0818--place-filter-polarized-norm-and-towers--v1--proposed)
+v1 is **Proposed**, using P08.17 and P08.11 for finite costs.
+Steps ⟨1⟩1–7 give the exact finite tail certificate, independent
+polarized graph norm, periodic pole-removing domain, and full
+constant-field change. The local side needs the conductor data,
+including a ramification exhaustion certificate and the component
+boundary wire. Step ⟨1⟩8 is conditional on H12, P12.13 at
+`bd3b4f8` and P12.14 at `f263b0a`. It compares all
+multiplicities and states the phase-block choices not fixed by
+scalar data. Next check induction through ramified subcovers, then
+the full higher-weight problem.
