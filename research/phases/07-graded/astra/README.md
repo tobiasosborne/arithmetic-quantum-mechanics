@@ -240,3 +240,21 @@ lift dictionary and top cycle representatives use no rational base point.
 The norm calculation identifies the middle-sector maps of finite legs.
 Next check the support-labelled local closure, then compare the covariant
 convention with P06 and the independent P08 law.
+## 2026-12-29 17:22 UTC · The support distinction
+
+P07.12 landed at `59a8ec1`. Twenty-seven shared tests and 14 scoped
+link checks passed. The [V2 source check](sources.md#v2--the-local-class-itself)
+pins the actual trace class for the next argument.
+
+| ID | Version and scope | Depends | Proof and status | Remaining obligation |
+| --- | --- | --- | --- | --- |
+| P07.13 | v1, finite lift relation and support subspaces in every degree over every extension | P07.6, P07.8, P07.11–12, E6, W §1.4 | [Support vectors](labels.md#p0713--support-vectors-and-their-cancellations), Proposed | Geometric localization of the class. |
+
+Each fixed multiset has $n!$ twisted lifts even on collision strata.
+The equal-support relation contracts explicitly and retains the labelled
+functions. The open differential on a curve pairs every nonzero vector
+of that finite support span with a degree-one boundary. This rules out
+one tempting identification while explaining which two spaces the next
+comparison must connect. The P06 ledger now supplies a proposed
+covariant Jacobian comparison. Its forward graph convention must be
+matched with the P07 pullback, including the direction of the dual.

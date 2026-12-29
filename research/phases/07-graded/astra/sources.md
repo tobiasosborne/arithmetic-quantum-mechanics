@@ -188,3 +188,17 @@ Kummer sequence and its connecting maps when the exponent is invertible
 on the scheme. Used with $\ell^m$ on the geometric curve. Line bundles
 and the roots-of-unity sort are used for identification and cycle
 witnesses after the constant-coefficient construction.
+### V2 · The local class itself
+
+Same Varshavsky v2 PDF as [V](#v--local-terms-for-twisted-crossings),
+checked locally on 29 December 2026. §§1.2.1–3, pp. 8–9,
+especially equations (1.2)–(1.4), place the trace class in degree zero
+of the dualizing complex of the fixed scheme and define each term by
+restriction and integration. The point case is scalar trace.
+Proposition 1.2.5 and Corollary 1.2.6, p. 10, give compatibility with
+proper pushforward and summation for proper correspondences. Theorem
+2.1.3, p. 17, and the proof of Theorem 2.3.2(c), p. 21, compare each
+component separately to its restricted stalk calculation when the
+contraction test holds. The boundary convention is Definition 1.5.1,
+p. 14. We use a finite reduced fixed scheme for the permutation
+application so that each component really is a point.
