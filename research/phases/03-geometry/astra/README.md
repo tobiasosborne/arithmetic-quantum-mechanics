@@ -315,3 +315,36 @@ over the nine-element field gives a noneffective datum. All arrow and
 twist fibres included. Next remove the stable-open hypothesis for
 polarized projective data using high sections on the actual overlaps.
 17:31 UTC.
+
+## Stop handoff · 2026-12-29 17:33 UTC
+
+**Stopped by owner. Incomplete and unreviewed.** No acceptance claimed.
+Last written step is P03.18, [scheme descent](object-descent.md),
+main proof step 7 and obstruction step 3 at `0d10209`. The affine
+object argument is P03.17 `93fe3cd`. The finite-probe comparison is
+P03.12–15 through `d98e4d4`. The broader atlas argument is
+P03.16 `e8816e9`. All are proposals pending signed different-model
+review. Last pre-stop shared discovery passed 27 tests.
+
+**Exact restart point.** P03.19 has no written proof. I was checking
+whether an equivariant relatively ample line suffices to descend
+projective families under the pure refinements of P03.12. Missing first
+implication is a single compatible high-degree section algebra across
+the two and threefold overlaps, even for nonflat maps. Scratch idea:
+present on a finite disjoint affine cover, compare high sections with
+the homogeneous algebra before and after each of those finitely many
+Noetherian changes using 0AG7 and 01N2, keeping degree zero the base
+ring. Try P03.17 on that graded datum, then recover the line separately.
+For a finite locally free cover the further lead was the norm of the
+other pullback of a line along the first projection of the action
+groupoid. Need to check its cocycle, ampleness and global projectivity.
+Local Stacks source leads at the revision in [sources](sources.md)
+include 0BD0, 0BD2, 01VT, 01WC, 01W6 and 07ZK. No result or application
+of those leads is asserted. Do not equate local projectivity with
+projectivity.
+
+**Outstanding.** No pencil theorem or blind 27/125 replay has been
+completed. Ramification, twist classification, resource bounds beyond
+the explicit local tests, and the precise adapters to P01, P02, P04,
+P06, P07 and P11 remain unfinished. No work outside the assigned scope.
+Local primary source copies are excluded from commits.
