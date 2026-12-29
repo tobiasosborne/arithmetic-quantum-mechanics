@@ -54,3 +54,10 @@ proof P01.1 is at `28371cc`. Tests directory has appeared. Next
 establish an experimental atlas criterion without named open sets or a map
 oracle, prove its effectiveness and derive P01.2 and P01.3. All local claims
 remain proposed pending signed different-model review.
+
+2026-12-29 16:56 UTC. P01.4 and P01.5 committed at `3dbe37e`.
+The shared discovery command passed 11 tests. Checked the primary geometry
+text locally and pinned [G0–G5](sources.md#g--geometry-conventions) for
+the algebraic dictionary, gluing and products. A new caveat for descent
+is that coherent scalar equality need not be local. The next proof must
+glue control assignments first and evaluate joint readings on them.
