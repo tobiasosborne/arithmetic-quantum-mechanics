@@ -210,3 +210,13 @@ two obstruction to uniform positive realizations. A swap functional
 has alternating off-diagonal entries in its process matrix but the orbit
 projection of a uniform Gram factorization must add those two entries.
 After that, test noncancellative coefficients and effective descent.
+## 2026-12-29 17:13 UTC · Positivity over all involutive fields
+
+| Claim and proof | Dependencies | Proposed output | Boundary |
+| --- | --- | --- | --- |
+| [P05.15 v1](gram.md#p0515--uniform-gram-criterion-and-complete-field-dichotomy) | P05.14 at c42f357, P05.4 indices at 3199bfc | Orbit Gram test for any semiring. Pointwise complete Gram positivity agrees with a uniform dilation on all fields except exactly characteristic two with trivial involution. Full obstruction and a two-outcome witness there. | Algebraic Gram convention. No real probability assigned to finite fields. |
+
+Tests and workflow passed at c42f357. Next understand noncancellative
+base operations. Then prove effective descent for amplitudes, processes,
+projection sectors and all compatible coefficient changes, distinguishing
+pointwise positivity from descent of a witness.
