@@ -96,6 +96,12 @@ and next decisions in the handoff.
 
 ## Shared checkout
 
+Run `python3 -B -m unittest discover -s tests` before committing and
+`python3 -B scripts/check_workflow.py --complete` after committing. See
+[the snapshot commands](README.md#check-one-revision) for concurrent work.
+For an overview edit rebuild and check the committed HTML edition with
+`python3 -B notes/render.py` and `python3 -B notes/render.py --check`.
+
 Inspect `git status --short --branch` and recent commits first. Assume any
 unassigned change belongs to another writer. Run the relevant local checks,
 then commit small coherent changes frequently on shared main. Hold the

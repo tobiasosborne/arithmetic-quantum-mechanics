@@ -9,3 +9,5 @@ __pycache__/
 /.local/
 /.scratch/
 /build/
+/research/phases/*/astra/.read-local/
+/research/phases/*/astra/.sources/

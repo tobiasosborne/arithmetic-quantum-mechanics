@@ -49,6 +49,45 @@ Start with your assigned ledger, make source checks reproducible and commit
 small changes to explicit owned files under the [shared lock](AGENTS.md#shared-checkout).
 The records coordinator maintains the handoff and register.
 
+## Check one revision
+
+Use Python 3.12 with the standard library and Git. Local commits also use
+`flock`. No Python packages are needed for these workflow checks. From the
+repository root run
+
+```sh
+python3 -B scripts/check_workflow.py --complete --index
+python3 -B -m unittest discover -s tests
+```
+
+[The workflow check](scripts/check_workflow.py) exports one local commit
+(default `HEAD`). It verifies the immutable archive tree ID, target and
+theorem tables, conditional imports, review records, internal links and
+offline edition. `--index` lists the local IDs mentioned by each ledger.
+It cannot distinguish a proposed proof from a gap or verify a signature.
+The [contract checker](scripts/check_contracts.py) also checks the thirteen
+typed exports and seven joins. Inspect the assumptions of a single target
+with `python3 -B scripts/check_contracts.py --assumptions P12`.
+
+Use `--revision REV` to pin a commit. For an already exported directory use
+`--snapshot DIR`, which checks its contents without Git history or archive
+identity. Omit `--complete` during initial setup to report outstanding
+programme files separately. The unit suite includes local checks on the
+checkout. To test a single committed revision while others are writing, run
+
+```sh
+(
+  set -eu
+  revision=$(git rev-parse HEAD)
+  tree=$(mktemp -d)
+  trap 'rm -rf -- "$tree"' EXIT
+  git archive "$revision" -- . ':(exclude)archive' | tar -x -C "$tree"
+  python3 -B scripts/check_workflow.py --revision "$revision" --complete
+  cd "$tree"
+  python3 -B -m unittest discover -s tests
+)
+```
+
 The committed HTML guide needs no network access. To rebuild it from the
 [Markdown source](notes/overview.md), use Python 3 and `fmd` on the command
 path. The [renderer](notes/render.py) was tested with `fmd 0.4.2`.

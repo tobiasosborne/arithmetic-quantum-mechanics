@@ -108,7 +108,9 @@ proof file and section, restate the exact claim, and report findings by
 complete step path. List the hypotheses checked, source checks, unresolved
 points, changes since any previous verdict and the exact repairs rechecked.
 Include the following metadata with literal field names. Replace the angle
-brackets, including those around the chosen verdict.
+brackets, including those around the chosen verdict. For an accepted
+claim, copy the exact **Scope** and **Depends on** text into the register
+row. The checker compares both fields verbatim.
 
 ```text
 - Claim ID · <Pnn.k>
