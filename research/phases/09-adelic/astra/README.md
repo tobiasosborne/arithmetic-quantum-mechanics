@@ -319,3 +319,15 @@ scaling is squared. The next step is P09.13, tensor splitting and
 integral tails including the purely inseparable part over a global
 field. P09.11 will then identify every factor of the globality theorem
 and its ramification tests.
+
+## 2026-12-29 · 17:17 UTC · Every field embedding
+
+**P09.13 v1 · Proposed.** [Scalar extension](extension.md#statement)
+uses P09.12 at `e941c55`. The tensor splitting and adelic integral
+tails hold for all global field embeddings, including positive
+characteristic without a supplied separating parameter. The purely
+inseparable part is totally ramified at every place, despite the
+finite exceptional set for a global integral basis. Completion and
+the tower maps are canonical. Next join this arithmetic proof to
+P09.4 at `c021705`, reconstruct the canonical primitive idempotents
+and exact local towers, and prove the converse field comparison.
