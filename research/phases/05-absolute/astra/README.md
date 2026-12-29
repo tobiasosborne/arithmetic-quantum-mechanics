@@ -240,3 +240,13 @@ can always be a multiple of the unsplit coefficient.
 The full snapshot passed at 58fd863 with 27 unit tests. Next prove that
 every first failure of the permutation presentation occurs at a prime
 loss, then check the scalar criterion independently on small examples.
+## 2026-12-29 17:19 UTC · First exceptional loss
+
+| Claim and proof | Dependencies | Proposed output | Boundary |
+| --- | --- | --- | --- |
+| [P05.18 v1](prime-loss.md#p0518--first-exceptional-loss-is-prime-with-sharp-examples) | P05.16–17 at 58fd863, 2412d77 | Exact additive prime criterion for failure of permutation sums at any arity. Least exceptional loss is prime and every prime occurs. | Linear state families, all stages. |
+
+Shared suite and workflow pass at 2412d77. Next build exact local
+diagnostics of the principal blocks, Gram obstruction, Bell laws and
+semiring exceptions. Then attack effective descent and the missing
+physical inputs. No proof is reviewed.
