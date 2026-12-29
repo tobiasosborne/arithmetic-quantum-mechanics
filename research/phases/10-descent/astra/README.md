@@ -122,3 +122,23 @@ geometric provenance test. Next prove restriction and transfer, then
 reconstruct the Iskovskikh sign. Étale compatibility, stronger probes,
 measurement inversion and exact versus probabilistic realization
 remain open. No interfaces have been changed.
+
+## 2026-12-29 · 16:59 UTC · Field changes
+
+P10.1 pinned at `b37419d`. The committed snapshot passed
+20 unit tests, the 13-card contract check, local links and the complete
+workflow validator. **P10.6 v1 · Proposed.**
+[Restriction and transfer](transfer.md#p106--restriction-and-transfer-on-evaluations).
+Depends on P10.1 there, Q2 (b5859b1) and the localized source records
+T1–2. Proved on field classes and finite-support evaluated families,
+including inseparable extensions. Restriction repeats the local degree.
+Transfer multiplies readings over the places above one place. Both
+commute with localization. Review especially the coset calculation
+in ⟨1⟩2 and power isomorphism in ⟨1⟩3. This does not transfer arbitrary
+points or define a pushforward on arbitrary geometric sheaves.
+
+**Next.** Reconstruct the surface benchmark, testing the ordered
+comparison even at a wild place. Obtain a genuine hierarchy of
+simultaneous finite étale witnesses and noncommuting probes. P09.3 at
+676f43f now offers a candidate lattice mechanism. Use its specified
+field and operational hypotheses conditionally in the converse.
