@@ -225,3 +225,19 @@ intertwiners and multiplicities with a genuine open object and
 supply the finite-field suspension. The independent proof still
 uses a substantial arithmetic inequality, analytically supplied
 continuation facts and a marked coherent control law.
+
+### 17:21 UTC · additive open inverse
+
+- **P12.11 v1 · Proposed.** [Open functor and its full fibre](functor.md),
+  ⟨1⟩1–7. P12.1 `598a78c`, P12.3 `6ee8c2b`, P12.9 `4553217`,
+  P12.10 `304124a` with its arithmetic inputs only for that application.
+  Full square traces determine all time multiplicities and exclude
+  continuous spectators. A contravariant linear dagger functor
+  preserves simple-copy intertwiners and is unique up to the stated
+  time unitaries. Scalar invariance cannot supply the open arrow
+  action. The tensor unit rules out ordinary strong tensor transfer.
+
+P12.10 passed 27 tests and the complete workflow check at `304124a`.
+Next compare the normalized induce/restrict operations with arithmetic
+place changes, then construct the constant-field clock. P13.12–14
+provide independent choices to compare, not physical inputs.
