@@ -55,3 +55,7 @@ The [card](../README.md), [interface v1](../../../INTERFACES.md), [register](../
 ### P04.8 · Joint arithmetic tests
 
 **2026-12-29 17:02 UTC.** [Boolean linked tests v1](marks.md#proof). For arbitrary connected diagrams of invertible Boolean packets, integer common fixed counts on primitive idempotents classify all transports. Exact finite extremum for the number of linked constraints. Arbitrarily long degree-four systems at dimension 64 with all single-walk cycle types identical yet a two-leg probability $1/3$ versus $0$. Depends on P04.6 `ceae3c1` and P04.7 `8db8f05`. The latter checkpoint passed 25 tests. Next bind fixed counts to arithmetic descent and a physically withheld observable.
+
+### P04.9 · Falsifiable joint prediction
+
+**2026-12-29 17:05 UTC.** [Even-to-odd test v1](withheld.md#proof). Even displacements force all permutation slopes on Boolean rings of rank $r\ge3$. At even $r\ge4$ an orthogonal unital additive quantum competitor passes every supplied calibration and gives definite failure versus certainty on a withheld return. Exact calibration complexity including the parity restriction, robust implementation, complete orthogonal fibre. Depends on P04.3 `da86c98`, P04.5 `e70f9ff`, P04.6 `ceae3c1`, P04.7 `8db8f05`, P04.8 `5b2b203`. Next identify the geometric descent object of a based loop, and optimize noisy discrimination on connected systems.
