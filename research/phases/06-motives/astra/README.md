@@ -47,6 +47,7 @@ Each note specifies its hypotheses, references, failures and adapter.
 | P06.8 | v1 · Finite field descent, equivariant updates and all signed geometric traces | P06.7 at `7182838`, I, F, A | [Field and update theorem](frobenius.md#field-and-update-theorem). Extension preserves nullity. Full-wire unchanged-label positive transpose obstructed. |
 | P06.9 | v1 · Natural curve splitting, trace and transpose | P06.7 at `7182838`, P06.8 at `84bdb19`, D | [Splitting theorem](curve-split.md#splitting-theorem). Signed trace only until positivity and realization. |
 | P06.10 | v1 · Sign from growth of finite relation ranks and torsion equality criterion | P06.9 at `28928fb`, P06.6, P06.5, C, D, F, K | [Growth theorem](growth.md#growth-theorem). Positive trace on every normalized curve-pair space. Integrality still needed. |
+| P06.11 | v1 · Open symmetric vanishing, Hilbert dimension and all curve traces | P06.9 at `28928fb`, P06.10 at `f58c6f9`, P06.2, J | [Symmetric vanishing](symmetry.md#symmetric-vanishing-and-primitive-realization). Additive positive functor. Tate and tensor coherence separate. |
 
 ## 2026-12-29 · 16:47 UTC
 
@@ -200,3 +201,20 @@ only*, using actual vanishing of the top symmetric power. Need the
 Jacobian adapter including the polarization sign and Galois descent.
 Review finite-field finiteness in P06.10 step 6 and the order of the
 three limits in step 5. All these conclusions remain proposed.
+
+## 2026-12-29 · 17:16 UTC
+
+P06.10 at `f58c6f9` passed 27 tests. P06.11 yields a proposed
+arbitrary-curve additive realization with every multiplicity and power
+trace. Inclusion-exclusion over subsets of both tuples in step 4
+kills the whole symmetrizer beyond twice the genus. The Jacobian is
+used for this proof via [source J](sources.md#j--jacobian-and-polarization-verification).
+It is absent from the vertex rules. No Tate equality or root bound
+enters this stage.
+
+Next prove the covariant comparison on Hom, the transpose sign and
+descent. Keep the action on geometric divisor differences integral
+until after identifying maps. Tensoring the torsion points of a
+finite-field Jacobian with the rationals would destroy that test.
+Then use source T to certify full intertwiners and multiplicity one
+of each simple column.

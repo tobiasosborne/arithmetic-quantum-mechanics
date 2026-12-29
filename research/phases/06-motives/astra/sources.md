@@ -249,3 +249,67 @@ P06.9 uses the curve genus, degree and divisor descriptions. P06.10
 uses the line character and the vanishing statements, for smooth
 proper products and integral divisors in them. No surface index or
 purity theorem is imported.
+## J · Jacobian and polarization verification
+
+J. S. Milne, [Jacobian Varieties](https://www.jmilne.org/math/xnotes/JVs.pdf),
+original chapter VII of *Arithmetic Geometry* with author revisions of
+12 June 2021, SHA-256
+36c3f09c7462dbbd4ae1f8b81a02bd9ff84f03c5a346351d7d5d78fc3f173486.
+Pages use the author's PDF pagination. Read the indicated statements and
+arguments, checking the display signs visually on pp. 20, 23 and 24.
+
+* Theorems 1.1–2 and Lemma 1.3, pp. 2–3, Proposition 1.8 p. 5,
+  Proposition 2.1 pp. 5–6 and following paragraph p. 6. The Jacobian
+  of a complete nonsingular geometrically integral curve has dimension
+  $g$. With a rational point $P$, the pointed universal line
+  represents degree-zero families modulo base lines and the Abel map
+  sends $x$ to $[x-P]$. The paragraph after Theorem 1.1 also
+  records Galois descent for maps. The direction of descent for
+  quasi-projective varieties used in P06.12 is Proposition 1.8(a).
+* Proposition 6.1 and Corollary 6.3, pp. 19–20, for pointed positive
+  genus curves. A normalized line on $C\times D$ gives a map
+  $C\to J_D$, hence a homomorphism $J_C\to J_D$. In the inverse
+  construction the map applied to $C$ must be the Abel map followed
+  by that homomorphism. The last line of the printed proof of 6.3
+  has a reversed composition. We use Theorem 1.2 and Proposition 6.1
+  directly and check products locally.
+* Theorem 6.6 and preceding definitions p. 21, Lemma 6.8(b) p. 22,
+  Lemma 6.9 and Remark 6.10(b) p. 23 and Summary 6.11 p. 24.
+  For the principal polarization $\lambda$, put
+  $B=(1,\lambda)^*\mathcal P$ on $J\times J$, where the pair
+  means the product of identity with $\lambda$ and $\mathcal P$
+  is the Poincaré line. It equals
+  $m^*\mathcal O(\Theta)\otimes p_1^*\mathcal O(-\Theta)
+     \otimes p_2^*\mathcal O(-\Theta)$.
+  It is symmetric and trivial on both zero axes. For $j(x)=[x-P]$,
+  the normalized line of the diagonal is $(j\times j)^*B^{-1}$
+  and the universal line on $C\times J$ is
+  $(j\times1)^*B^{-1}$. The inverse here matters. Changing $P$
+  translates theta and leaves its polarization unchanged.
+* Theorem 8.1 and following paragraph pp. 27–28 discuss the relative
+  Jacobian and base change. Only the field case is used here, also
+  obtained directly by restricting Theorem 1.1 to schemes over the
+  extending field. No unexamined relative correspondence assertion
+  is imported.
+
+J. S. Milne, [Abelian Varieties](https://www.jmilne.org/math/xnotes/AVs.pdf),
+original chapter V, revision of 2 January 2022, SHA-256
+bffdf81c57c77420b5454b31270007989d12f332abea62424be15c424079fc7c.
+Read the following statements. Some proofs in this source are sketches.
+
+* Theorem 6.1 p. 8, the cube theorem for three complete pointed
+  varieties. A line trivial on the three coordinate faces through
+  the basepoints is trivial. Use on $J^3$ in P06.11, with the
+  neutral elements as basepoints. Theorem 7.1 p. 10 supplies
+  projectivity of abelian varieties.
+* §11 opening p. 17. For $a:A\to B$, the dual homomorphism satisfies
+  $(a\times1)^*\mathcal P_B=(1\times a^\vee)^*\mathcal P_A$
+  up to isomorphism of lines on $A\times B^\vee$. §17 opening p. 35
+  gives the Rosati convention used in P06.12. We do not import the
+  positivity theorem on that page.
+* Theorem 12.5 p. 21 states freeness and finite rank of Hom.
+  No Tate module is used in the construction. The stronger finite-field
+  assertions about centers and block sizes have their own source T.
+
+These are comparison inputs. None provides a state, projector, form,
+multiplicity or update to the grammar.
