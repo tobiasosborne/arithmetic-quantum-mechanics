@@ -71,6 +71,7 @@ Next write P11.2. Phase card and common tests pending at this checkpoint.
 | P11.8 | [Zero-orbit inverse v1](elliptic.md#p118--zero-orbit-inverse-and-its-finite-image-part-v1--proposed), ⟨1⟩1–7. Geometric cusp lines and faithful linear lifting fibre | P11.2, P11.3 and BMR, V, E, AR, F in `dad047c` | Proposed conditional. Full support F for existence. No PF identification assumed |
 | P11.9 | [Oriented correspondence v1](spherical-pair.md#p119--the-oriented-unramified-correspondence-v1--proposed), ⟨1⟩1–8. Exact V lines for the zero-orbit split even-rank SO sector and sharp all-rank obstruction | P11.4–8, BMR, V, E, AR and F for existence | Proposed conditional. Additional shtuka operators. No embedded-line equality via PF |
 | P11.10 | [Full-level compilation v1](modifications.md#p1110--full-level-compilation-v1--proposed), ⟨1⟩1–8. Locally compact weighted Hecke systems, base change and normalized branches | none | Proposed. Supplied group, subgroup, Haar and coherent refinement controls |
+| P11.11 | [All-level blindness v1](blindness.md#p1111--all-level-blindness-and-exact-replacement-v1--proposed), ⟨1⟩1–8. Exact one-wire algebra and indistinguishability for coherent controlled kernels at all levels | P11.10 at `297a524`, P11.9 at `086a822` for arithmetic only | Proposed. No noninvariant configuration markers or extra legs |
 
 **16:49 UTC.** P11.2 also gives a failure test for fractional multiplicities,
 a lost extension and a two-loop diagnostic. Root tests absent at inspection.
@@ -150,3 +151,12 @@ compact open levels and names the coherent-control cost. In particular
 the adjacency transpose needs the ratio of level volumes. Next derive
 the all-level symmetry obstruction and a full recognition test for
 the marked configuration tower.
+
+**17:12 UTC.** P11.10 at `297a524`. On repeated spherical blocks the
+whole multiplicity unitary group extends over all translated levels.
+Thus even arbitrary finite coherent control and copies do not replace
+linked operations in this vocabulary. The universal statement uses
+no arithmetic theorem. Its geometric example inherits F. Check
+⟨1⟩8 / ⟨2⟩2 for the explicit base curve and the exact excluded external
+state resources in P11.11. Next address the opposite regime, when
+configuration incidence and coherent phase calibration are exposed.
