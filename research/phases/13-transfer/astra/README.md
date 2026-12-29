@@ -175,3 +175,13 @@ compares exactly to the P12.1 conventions at 598a78c and P13.3 at
 P13.14–15 at 691c7a2 passed 27 tests and both workflow snapshots.
 Next isolate the degree and conductor of arbitrary signed products
 by short modulated tests and use them for arithmetic obstructions.
+
+### Short tests
+
+2026-12-29 17:19 UTC. **P13.17 v1** [Degree and conductor readout](short.md)
+uses P13.16 at d1e4ecc and P13.1–2 at e016f51. Short modulated tests
+give the signed degree and conductor with a controlled error after any
+finite evaluation masks. A negative leading term forces infinite negative
+index. P13.16 passed 27 tests and the workflow check. Next handle degree
+zero even if this first test is inconclusive by reflecting each individual
+Euler delay across the two boundary lines.
