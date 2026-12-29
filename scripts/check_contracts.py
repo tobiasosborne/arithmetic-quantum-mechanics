@@ -143,6 +143,24 @@ def check_card(card, contract, graph):
                   "Adapter", "Obstruction", "Composition"):
         if not re.search(rf"^\*\*{field}\.\*\* \S", card, re.M):
             raise ValueError(f"{phase} missing {field} field")
+    for field, kind in (("Inputs", contract.domain), ("Output", contract.output)):
+        if not re.search(rf"^\*\*{field}\.\*\* {kind}\b", card, re.M):
+            raise ValueError(f"{phase} {field} must describe {kind}")
+
+
+def check_joins(text, graph):
+    """Each gated join needs its own typed comparison and failure test."""
+    sections = re.split(r"^## ", text, flags=re.M)[1:]
+    needed = {name for name, c in graph.items() if c.owner in JOINS}
+    for section in sections:
+        name, _, body = section.partition("\n")
+        if name not in needed:
+            raise ValueError(f"unknown or duplicate integration record {name}")
+        needed.remove(name)
+        if not body.strip().startswith(f"**{graph[name].output}.** ") or "\n**Test.** " not in body:
+            raise ValueError(f"{name} incompatible output or missing integration test")
+    if needed:
+        raise ValueError(f"missing integration records {sorted(needed)}")
 
 
 def check(root=ROOT):
@@ -151,13 +169,15 @@ def check(root=ROOT):
     phases = research / "phases"
     interface = research / "INTERFACES.md"
     index = phases / "README.md"
-    files = [interface, index, research / "PROGRAMME.md", research / "BRIEF.md"]
+    joins = research / "contracts/joins.md"
+    files = [interface, index, joins, research / "PROGRAMME.md", research / "BRIEF.md"]
     cards = {p: phases / slug / "README.md" for p, slug in PHASES.items()}
     if set(phases.glob("[0-9][0-9]-*/README.md")) != set(cards.values()):
         raise ValueError("missing or unexpected phase card")
     docs = {p: p.read_text(encoding="utf-8") for p in [*files, *cards.values()]}
     graph = parse_contracts(docs[interface])
     closure = assumptions(graph)
+    check_joins(docs[joins], graph)
     definitions = set(re.findall(r"^\| (D\.\w+) \|", docs[interface], re.M))
     for file, text in docs.items():
         check_links(root, file, text)

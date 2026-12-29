@@ -60,6 +60,13 @@ class ContractTests(unittest.TestCase):
         self.reject("P08.purity@1 : Pairing\n", "P13.transfer@1 : Transfer\n",
                     "independent of transfer")
 
+    def test_integration_record_drift(self):
+        text = (ROOT / "research/contracts/joins.md").read_text(encoding="utf-8")
+        for old, new in (("## J.cut@1", "## J.cut@2"), ("**PositiveComplex.**", "**Complex.**"),
+                         ("**Test.**", "**Notes.**"), ("## J.programme@1", "## J.cut@1")):
+            with self.subTest(old=old), self.assertRaises(ValueError):
+                checker.check_joins(text.replace(old, new, 1), self.graph)
+
     def test_card_drift(self):
         card = (ROOT / "research/phases/06-motives/README.md").read_text(encoding="utf-8")
         contract = self.graph["P06.motives@1"]
@@ -67,6 +74,8 @@ class ContractTests(unittest.TestCase):
             ("P06.motives@1", "P06.motives@2", "incompatible Export"),
             ("CutLaw -> Motive", "Motive -> CutLaw", "incompatible Export"),
             ("P03.geometry@1 : Geometry", "P03.geometry@1 : Law", "incompatible Assume"),
+            ("**Inputs.** CutLaw", "**Inputs.** Law", "Inputs must describe CutLaw"),
+            ("**Output.** Motive", "**Output.** Complex", "Output must describe Motive"),
             ("J.cut@1", "J.space@1", "incompatible Later joins"),
             ("06-motives/astra/", "07-graded/astra/", "wrong card identity"),
             ("**Composition.**", "Composition", "missing Composition"),
