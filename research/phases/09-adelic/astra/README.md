@@ -152,3 +152,16 @@ a unit, prove globality and supply the operative ring and pairing tests.
 No classification theorem used. Next work on P09.6, the split into a
 real part and compact open rings. Test the open-ideal exclusion against
 a square-zero compact extension.
+
+## 2026-12-29 · 16:58 UTC · Intrinsic restricted product
+
+**P09.6 v1 · Proposed.** [Finite directions](blocks.md#statement).
+Uses the chart and open-ideal tests defined in P09.3 at `676f43f`,
+no theorem input. From the topological ring it recovers the real algebra
+and the complementary restricted product, using only the stabiliser of a
+compact open subgroup and primitive idempotents of its refinements.
+There is no assumed local product. A preliminary block can still contain
+several places. The comparison for changing the compact open subgroup is
+given on the assembled product. P09.3 at `676f43f` passed the 20 tests
+available at that revision. Next control a compact local ring and its
+constant fields, then split the action of a rational parameter.
