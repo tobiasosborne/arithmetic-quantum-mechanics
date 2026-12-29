@@ -180,3 +180,13 @@ Fourier sites as distinct hypotheses.
 Tests and workflow passed at f457a73. Next classify all control-preserving
 equivalences before and after splitting sectors, then prove a converse
 from naturality over the full coefficient site including scalar extensions.
+## 2026-12-29 17:07 UTC · Equivalence ambiguity
+
+| Claim and proof | Dependencies | Proposed output | Boundary |
+| --- | --- | --- | --- |
+| [P05.12 v1](equivalences.md#p0512--scalar-change-and-the-control-line-ambiguity) | P05.11 at 104c739. Mixed adapter P05.7–8 at 6cd81a7, 73177ed | Scalar isomorphism on free amplitudes. The entire ambiguity after projection completion is a unitary invertible control line. A real algebraic order-two example survives before base change. | Marked coherent and dagger structure. No unmarked mixed classification. |
+
+The full workflow passed at 104c739, 27 unit tests. Next prove the
+centre on pure and mixed theories and the scalar-extension converse over
+all involutive semirings. The nontrivial control line is also a test of
+the later descent construction.
