@@ -17,3 +17,11 @@ First approach is to distinguish observations in arbitrary ring-valued laborator
 ## State and handoff
 
 2026-12-29 16:43 UTC. Scope initialised. Next read shared instructions, interfaces, phase card and programme sources. Then publish a typed candidate interface, attack the no-smuggling test, prove or delimit each claim, and keep sources, gaps and diagnostics distinct. No sources checked and no validations run at this checkpoint.
+
+2026-12-29 16:45 UTC. Checkpoint 0 is commit `71023d7`. Read the standing
+brief and proposal chapters 01–18 from the prescribed temporary bundle.
+At this checkpoint the root instructions, shared interfaces, phase card,
+programme and tests are still being installed. [Draft interface](interface.md)
+names the control, closure, comparison, refinement and trace types. Next
+prove the local inverse and determine exactly which comparison law forces
+the obstruction. No cited external mathematical input yet.
