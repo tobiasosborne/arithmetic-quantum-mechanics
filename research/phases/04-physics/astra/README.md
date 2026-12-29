@@ -27,3 +27,7 @@ The [card](../README.md), [interface v1](../../../INTERFACES.md), [register](../
 | P04.1 | v1 · One flat complex $D$-register with reusable pure tokens. Exact word image, complete simultaneous match spaces, at most $D+1$ copies per cycle. | none | [Short loops](cycles.md#proof). No fresh-token or noisy inversion premise. |
 
 **2026-12-29 16:49 UTC.** Ledger milestones `2b37610`, `8e18f8a`. Next prove an arity bound via chains of monomial stabilizers and a matching order lower family. Then move to connected local registers. The [OBG and CST records](sources.md) identify exact source use. Shared tests were absent at first intake. The strong phase and coherent-recovery questions remain open.
+
+### P04.2 · Shared-register support bound
+
+**2026-12-29 16:51 UTC.** [Linear support bound v1](arity.md#proof). For marked maximal measurements, no global match is witnessed by at most $2D+\ell(S_D)$ labs, robust residual controlled on at most $(D^2-1)^2$. Direct proof uses no phase result. [CST](sources.md#cst) sharpens a factorial index estimate to a linear term. The optional cycle adapter depends on P04.1 at `a586a5f`. Open issues include varying role correspondence and optimal constants. Next construct extent and sampling lower bounds on a compatible family.
