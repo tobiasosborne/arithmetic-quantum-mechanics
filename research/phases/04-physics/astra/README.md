@@ -87,3 +87,7 @@ The [card](../README.md), [interface v1](../../../INTERFACES.md), [register](../
 ### P04.15 · Deterministic coherent compiler
 
 **2026-12-29 17:18 UTC.** [Tree circuit v1](encoder.md#proof). For all fixed finite transport groups on bounded-degree graphs, a chosen coherent section admits exact orbit encoding with clean ancillas, linear gate count and radius-order depth. Binary cycles attain the causal depth lower bound. Independent phase-blind sampling has constant depth. Depends on P04.7 `8db8f05`, P04.14 `09ca7a1`, P04.12 `de35bd0`, optionally P04.8 `5b2b203`. Next classify all translation orbits, derive the exact erasure masks and optimal local noise obstruction, and turn the two curve alternatives into a protected code.
+
+### P04.16 · Additive information law
+
+**2026-12-29 17:20 UTC.** [Subgroup support and entropy v1](additive-code.md#proof). For every finite abelian subgroup gauge, two explicit orders count detectable classes and coherent shifts on each mask. Their product equals the dimension of the compressed observable algebra and the exponential of reference mutual information. Depends on P04.14 `09ca7a1`, P04.12 `de35bd0` and P04.5 `e70f9ff`. P04.15 `2756838` passed its pinned workflow and 27 tests. Next prove the optimal recovery error from these orders, including correlated shift and phase noise.
