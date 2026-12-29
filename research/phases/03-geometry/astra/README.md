@@ -142,3 +142,14 @@ closed supports, for schemes of finite type over the integers. This
 separates regular arrows but adds nongeometric ones. The full workflow
 check at `b8a9a0a` passed with 26 shared tests. Next prove an exact
 bounded-comparison replacement and a smooth curve collision. 17:04 UTC.
+
+**P03.8 · proposed.** [Uniform comparison criterion](uniform.md#proof-of-interpolation)
+depends on P03.7 `8a71a82`, P03.5 `2186c8b`,
+P03.4 `4ab6030` and source records A–B. Every natural action on all
+finite local points of projective schemes over a finite type integer
+algebra fits a single additive test on each finite panel. It is geometric
+exactly with a uniform finite choice of possible couplings, equivalent
+to bounded degree alone for finite groups. Over the integers even degree
+one can fail without a coefficient bound. Current time 17:05 UTC.
+Next give a smooth projective curve collision, then recover the actual
+reading-preserving regular comparisons and the infinite-base apparatus.
