@@ -348,13 +348,13 @@ By E4, Lemma 9.1, the comparison via either projection is the canonical
 isomorphism on compactly supported cohomology: the coefficient map is
 the identity on the common open and extension by zero has zero stalk
 elsewhere. These are the maps of ⟨1⟩7, so both pullbacks are
-quasi-isomorphisms by ⟨1⟩4–5. The same closure construction in a triple
+quasi-isomorphisms by ⟨1⟩4–6. The same closure construction in a triple
 product dominates the pair comparisons. Its composites agree by ⟨1⟩7.
 
 **⟨1⟩QED.**
 
-**Proof.** Steps ⟨1⟩1–5 prove the differential, the resolution and the
-cohomological identifications. Steps ⟨1⟩7–7 give their arrow laws and
+**Proof.** Steps ⟨1⟩1–6 prove the differential, the resolution and the
+cohomological identifications. Steps ⟨1⟩7–8 give their arrow laws and
 compactification comparison.
 
 ## Boundaries and tests

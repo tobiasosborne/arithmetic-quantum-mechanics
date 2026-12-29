@@ -148,3 +148,19 @@ Finite-level products precede inverse limit and inversion of the prime.
 At the source commit 26 shared tests and scoped links passed. Next prove
 strict finite-quotient compatibility and handle the geometric tensor
 comparison without assuming that inverse limit commutes with tensor.
+## 2026-12-29 17:06 UTC · Finite interfaces
+
+P07.6 landed at `9b453e3`. This revision corrects three cross-reference
+ranges in its concluding steps after the coefficient comparison was
+inserted. The twenty-seven shared tests and scoped links passed at the
+earlier commit.
+
+| ID | Version and scope | Depends | Proof and status | Remaining obligation |
+| --- | --- | --- | --- | --- |
+| P07.7 | v1, finite weighted outgoing legs on pointed pairs | P07.6, E1–E2 external | [Transfer and composition](transfers.md#p077--weighted-transfer-and-composition), Proposed | Geometric and physical range of these correspondences. |
+
+A test on local sections classifies the allowed sheaf weights. Finite
+locally free maps give fibre lengths, with no division by a ramification
+index. The power square need not be cartesian. Bijection of geometric
+lift sets suffices for this comparison. Next use finite pushforward to
+identify the divisor chain spaces, including collision strata.
