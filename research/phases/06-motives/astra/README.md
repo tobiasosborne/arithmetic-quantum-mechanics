@@ -29,3 +29,26 @@ experiment and test its ability to detect multiplicity. Record the first
 missing implication if it cannot recover a primitive space. Recheck active
 files and run the test suite as it appears. This initial commit checks
 whitespace only. Work is confined to this directory.
+## Local register
+
+All proofs below are **Proposed** by GPT-6.3 Astra. No admitted dependency.
+Each note specifies its hypotheses, references, failures and adapter.
+
+| ID | Version and scope | Local premises | Proof and remaining boundary |
+| --- | --- | --- | --- |
+| P06.1 | v1 · Null gluing, saturation and descent | none | [Descent and saturation](null.md#p061--descent-and-saturation). Positive state form only under its sign hypothesis. No geometric compiler yet. |
+
+## 2026-12-29 · 16:47 UTC
+
+Initial ledger committed at 16:44 UTC as `168c0cf`. Read programme
+01, 02, 07–09, 14–15, standing brief, interface v1 `3306a7d`, root
+handoff, register, proof guide and sibling workflow read-only. P06.1
+distinguishes all-context nullity from the isolated reading and the
+isotropic cone. A proposed change of base must test *new* closings too.
+Tests and phase card were still pending at this check.
+
+Next attack the multiplicity problem. A cyclic space for a single update
+can miss whole copies. Test whether a positive trace on all open
+correspondences fixes a smaller realization than its regular module.
+Investigate deriving integrality from high symmetric powers of projected
+curves via a line bundle on two Jacobians. This is a lead only.
