@@ -229,3 +229,22 @@ shrinking the packet width. This could preserve information erased by
 the pure pointwise limit. Also prove the final local factor theorem
 P09.11, arithmetic maps, construction of the controls, and the analytic
 adapters. The complete snapshot check at `c813add` passed.
+
+## 2026-12-29 · 17:08 UTC · One continuous joint contrast
+
+**P09.10 v1 · Proposed.** [Continuous reading](visibility.md#one-translation-comparison).
+Depends on P09.4 at `c021705`. A single real positive definite
+translation contrast with compact translate orbit and isolated maximum
+has a discrete cocompact period group. Irreducible perfect-contrast
+dilations force the global field. The full contrast fibre is given
+on the compact quotient. A countable dense control set determines the
+reading. This proof uses neither joint purity nor a supplied diagonal.
+
+Next test whether the topology can itself be erased. On any nontrivial
+idempotent summand, a line of unit multiples meets the summand only
+at zero. Two complementary masked translation records should therefore
+separate all controls. A second-countable locally compact topology
+compatible with them ought to be unique by a compact-cover argument.
+The existence of a physical approximating family and the distinction
+between a pointwise and a locally uniform limit are still required.
+The 27 tests and complete snapshot check at `c021705` passed.
