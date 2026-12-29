@@ -68,9 +68,10 @@ Test the cancellation under two extensions and through a change of equation.
 
 ## Working agreement
 
-Read proposal pp. 2, 6–9 and 14 as leads. Follow the [brief](../../BRIEF.md) and
-[interfaces](../../INTERFACES.md). Begin now with explicit hypotheses.
-Write only in `research/phases/07-graded/astra/`. Commit its dated `README.md`
-ledger early, then each milestone. Number local claims from `P07.1`.
+Read [proposal pp. 2, 6–9 and 14](../../../proposal/Arithmetic-from-interference.pdf#page=2)
+as leads. Follow the [brief](../../BRIEF.md) and [interfaces](../../INTERFACES.md).
+Begin now with explicit hypotheses. Write only in
+`research/phases/07-graded/astra/`. Commit the dated [ledger](astra/README.md)
+early, then each milestone. Number local claims from `P07.1`.
 Examples alone cannot finish this phase. All claims await signed review
 by a different model.

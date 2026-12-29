@@ -62,9 +62,10 @@ duality, including the archimedean domains.
 
 ## Working agreement
 
-Read proposal pp. 2, 5, 10–13 and 18 as leads. Follow the [brief](../../BRIEF.md) and
-[interfaces](../../INTERFACES.md). Begin now with explicit hypotheses.
-Write only in `research/phases/09-adelic/astra/`. Commit its dated `README.md`
-ledger early, then each milestone. Number local claims from `P09.1`.
+Read [proposal pp. 2, 5, 10–13 and 18](../../../proposal/Arithmetic-from-interference.pdf#page=2)
+as leads. Follow the [brief](../../BRIEF.md) and [interfaces](../../INTERFACES.md).
+Begin now with explicit hypotheses. Write only in
+`research/phases/09-adelic/astra/`. Commit the dated [ledger](astra/README.md)
+early, then each milestone. Number local claims from `P09.1`.
 Examples alone cannot finish this phase. All claims await signed review
 by a different model.

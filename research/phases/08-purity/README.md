@@ -68,9 +68,10 @@ coalescing eigenvalues.
 
 ## Working agreement
 
-Read proposal pp. 7–9 and 13–14 as leads. Follow the [brief](../../BRIEF.md) and
-[interfaces](../../INTERFACES.md). Begin now with explicit hypotheses.
-Write only in `research/phases/08-purity/astra/`. Commit its dated `README.md`
-ledger early, then each milestone. Number local claims from `P08.1`.
+Read [proposal pp. 7–9 and 13–14](../../../proposal/Arithmetic-from-interference.pdf#page=7)
+as leads. Follow the [brief](../../BRIEF.md) and [interfaces](../../INTERFACES.md).
+Begin now with explicit hypotheses. Write only in
+`research/phases/08-purity/astra/`. Commit the dated [ledger](astra/README.md)
+early, then each milestone. Number local claims from `P08.1`.
 Examples alone cannot finish this phase. All claims await signed review
 by a different model.

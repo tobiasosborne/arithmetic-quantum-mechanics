@@ -45,7 +45,11 @@ any uniform gap through the thermodynamic limit.
 **First question.** Can unbounded distinguishing order persist under all
 local bounds with a uniform signal? Separate reusable outcomes from fresh
 samples. Test coherent alternatives on the full matrix of local observables,
-including every off-diagonal entry.
+including every off-diagonal entry. For code projector P and the declared
+error family test $P E^\dagger F P = c_{E,F}P$ for every pair of errors.
+Give the corresponding quantitative recovery requirement in the noisy case.
+Use the dimension-49 collision protocol and the anonymous fifth-ray test
+on p. 17 to distinguish copy cost from calibration and repetition cost.
 
 **Adapter.** Compile an inferred arithmetic map or obstruction into a
 local experiment with a noise budget, preserving access assumptions.
@@ -64,9 +68,10 @@ Propagate errors, locality radii, calibration and success costs explicitly.
 
 ## Working agreement
 
-Read proposal pp. 1–5, 14 and 16–18 as leads. Follow the [brief](../../BRIEF.md) and
-[interfaces](../../INTERFACES.md). Begin now with explicit hypotheses.
-Write only in `research/phases/04-physics/astra/`. Commit its dated `README.md`
-ledger early, then each milestone. Number local claims from `P04.1`.
+Read [proposal pp. 1–5, 14 and 16–18](../../../proposal/Arithmetic-from-interference.pdf#page=1)
+as leads. Follow the [brief](../../BRIEF.md) and [interfaces](../../INTERFACES.md).
+Begin now with explicit hypotheses. Write only in
+`research/phases/04-physics/astra/`. Commit the dated [ledger](astra/README.md)
+early, then each milestone. Number local claims from `P04.1`.
 Examples alone cannot finish this phase. All claims await signed review
 by a different model.

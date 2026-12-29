@@ -62,9 +62,10 @@ the local-to-global square, and compatibility of witnesses across levels.
 
 ## Working agreement
 
-Read proposal pp. 2, 10–12 and 14 as leads. Follow the [brief](../../BRIEF.md) and
-[interfaces](../../INTERFACES.md). Begin now with explicit hypotheses.
-Write only in `research/phases/10-descent/astra/`. Commit its dated `README.md`
-ledger early, then each milestone. Number local claims from `P10.1`.
+Read [proposal pp. 2, 10–12 and 14](../../../proposal/Arithmetic-from-interference.pdf#page=2)
+as leads. Follow the [brief](../../BRIEF.md) and [interfaces](../../INTERFACES.md).
+Begin now with explicit hypotheses. Write only in
+`research/phases/10-descent/astra/`. Commit the dated [ledger](astra/README.md)
+early, then each milestone. Number local claims from `P10.1`.
 Examples alone cannot finish this phase. All claims await signed review
 by a different model.

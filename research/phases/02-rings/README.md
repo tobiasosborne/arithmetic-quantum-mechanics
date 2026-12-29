@@ -17,6 +17,13 @@ products and local thickenings. Treat the zero ring or give its separate
 degenerate interface. Determine precisely which transfers can be built as
 physical processes and what they cost.
 
+**Wider target.** Push the inverse and the arrow calculus to arbitrary
+finite associative rings. Separate nonunital conventions and maps that
+do not preserve the unit. Track left and right modules, opposites and
+bimodule composition. If experiments distinguish only a Morita class,
+determine the smallest choice restoring the ring. Propose this extension
+separately so the commutative affine interface above keeps its meaning.
+
 **Inputs.** RingLaw is D.Law with D.View for finite settings, anonymous
 outcomes, reusable copies and calibrated or uncalibrated complex cycles.
 Declare exactly what is marked. Test the doubled additive register
@@ -59,9 +66,10 @@ commute with this comparison.
 
 ## Working agreement
 
-Read proposal pp. 2–5, 17–18 as leads. Follow the [brief](../../BRIEF.md) and
-[interfaces](../../INTERFACES.md). Begin now with explicit hypotheses.
-Write only in `research/phases/02-rings/astra/`. Commit its dated `README.md`
-ledger early, then each milestone. Number local claims from `P02.1`.
+Read [proposal pp. 2–5, 17–18](../../../proposal/Arithmetic-from-interference.pdf#page=2)
+as leads. Follow the [brief](../../BRIEF.md) and [interfaces](../../INTERFACES.md).
+Begin now with explicit hypotheses. Write only in
+`research/phases/02-rings/astra/`. Commit the dated [ledger](astra/README.md)
+early, then each milestone. Number local claims from `P02.1`.
 Examples alone cannot finish this phase. All claims await signed review
 by a different model.

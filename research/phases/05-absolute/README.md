@@ -44,7 +44,11 @@ universal identities.
 
 **First question.** Which descent axiom on supported preparations forces
 padding and coherent comparison? Does it select a unique theory when
-imposed at every size and after every extension of the control?
+imposed at every size and after every extension of the control? For the
+uncontrolled complex model on p. 6 test the exact prediction
+$\operatorname{Nat}(H^{\otimes m},H^{\otimes n})=0$ for $m\ne n$
+and $\mathbb C[S_n]$ for $m=n$. Determine what changes when controls
+or coherences between arities are allowed.
 
 **Adapter.** Supply D.Map gauge and refinement rules, a physical instrument
 for P04 and the symmetric and alternating operations for P07. State
@@ -62,9 +66,10 @@ overlap and a nontrivial composed instrument including its failure branch.
 
 ## Working agreement
 
-Read proposal pp. 2–4, 6, 8 and 14 as leads. Follow the [brief](../../BRIEF.md) and
-[interfaces](../../INTERFACES.md). Begin now with explicit hypotheses.
-Write only in `research/phases/05-absolute/astra/`. Commit its dated `README.md`
-ledger early, then each milestone. Number local claims from `P05.1`.
+Read [proposal pp. 2–4, 6, 8 and 14](../../../proposal/Arithmetic-from-interference.pdf#page=2)
+as leads. Follow the [brief](../../BRIEF.md) and [interfaces](../../INTERFACES.md).
+Begin now with explicit hypotheses. Write only in
+`research/phases/05-absolute/astra/`. Commit the dated [ledger](astra/README.md)
+early, then each milestone. Number local claims from `P05.1`.
 Examples alone cannot finish this phase. All claims await signed review
 by a different model.

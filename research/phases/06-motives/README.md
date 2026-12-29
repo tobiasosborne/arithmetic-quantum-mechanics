@@ -57,8 +57,10 @@ pairings and to the P11 transport action. None supplies the primitive cut.
 
 **Obstruction.** Repeated eigenvalues can hide independent responses.
 Test detector completeness on full endomorphism spaces and a nontrivial
-isogeny. If the trace quotient is too small, prove the exact kernel and
-construct a separating family or the strongest faithful quotient.
+isogeny. Test the finite-order update obstruction at trace −1 over
+the field of order three on p. 14. If the trace quotient is too small,
+prove the exact kernel and construct a separating family or the strongest
+faithful quotient.
 
 **Composition.** Compare convolution of two correspondences with gluing
 their interfaces, including units, duals, adjoints, tensor and scalar
@@ -66,9 +68,10 @@ extension. Test base extension followed by another extension on all maps.
 
 ## Working agreement
 
-Read proposal pp. 2, 5, 7–9 and 14 as leads. Follow the [brief](../../BRIEF.md) and
-[interfaces](../../INTERFACES.md). Begin now with explicit hypotheses.
-Write only in `research/phases/06-motives/astra/`. Commit its dated `README.md`
-ledger early, then each milestone. Number local claims from `P06.1`.
+Read [proposal pp. 2, 5, 7–9 and 14](../../../proposal/Arithmetic-from-interference.pdf#page=2)
+as leads. Follow the [brief](../../BRIEF.md) and [interfaces](../../INTERFACES.md).
+Begin now with explicit hypotheses. Write only in
+`research/phases/06-motives/astra/`. Commit the dated [ledger](astra/README.md)
+early, then each milestone. Number local claims from `P06.1`.
 Examples alone cannot finish this phase. All claims await signed review
 by a different model.
