@@ -17,8 +17,9 @@ nothing about existence, identification or compatibility.
 
 The [seven integration joins](INTERFACES.md#integration-schedule) are open
 comparisons. They connect space, physics, cuts, transport, the norm,
-transfer and the whole programme. A join must account for the maps,
-normalisations, losses and assumptions on both sides.
+transfer and the whole programme. The [comparison requirements](contracts/joins.md) specify the maps,
+normalisations, failure tests and assumptions on both sides. Before
+using a draft, check the [opening differences](INTERFACES.md#opening-adapters).
 
 Each card states the problem. Its linked Astra ledger is the local index of
 claims, proofs, references, failed approaches and unresolved joins.

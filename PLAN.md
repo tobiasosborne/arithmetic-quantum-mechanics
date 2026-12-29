@@ -29,7 +29,7 @@ The [contract graph](research/INTERFACES.md#contract-graph) gives each
 conditional input a version. No phase needs to wait for another to start.
 An unproved premise stays in the conclusion of any implication using it.
 The [seven joins](research/INTERFACES.md#integration-schedule) need their
-own adapters, proofs and reviews. Keep P06, P07 and P08 independent before
+own [comparison proofs and failure tests](research/contracts/joins.md). Keep P06, P07 and P08 independent before
 comparing their constructions. Keep the P12 construction independent of
 the conclusions P13 can import. The advisor guides integration.
 
@@ -69,9 +69,25 @@ These are external source pins, with no change to project review status.
   open-strip conclusion for all Dirichlet characters from the primitive
   statement. Keep the verification records for the two projects separate.
 
+- **S.T is a separate, stronger input.** See the
+  [P13 addition at `4ee6c4e`](research/phases/13-transfer/astra/sources.md#s-a-separate-verified-strengthening-for-artin)
+  and Sernau's [statements, lines 667–682](https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/Statements.lean#L667-L682)
+  and [proofs, lines 49–67](https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/src/Theorems/Artin.lean#L49-L67).
+  For an actual finite-dimensional complex representation of a finite
+  Galois group over number fields, the full Artin product, multiplied by
+  $(s-1)^r$ with $r$ the dimension of the invariant space, extends to an
+  entire function whose zeros in the right half-plane lie on the critical
+  line. P11 must match the [factor definition, lines 22–37](https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/src/Definitions/NumberField/ArtinLFunction.lean#L22-L37).
+  P12 must justify any finite omissions and completion separately. Retain
+  signed orders for virtual differences or conclusions based only on A.T.
+  S.T supplies no physical norm.
+
 The coordinator inspected the pinned theorem statements and
 [Sutherland's verification record for A, including the 24 December repeat](https://math.mit.edu/~drew/erh/index.html#rerun)
-in local copies. No Lean build was replayed here. The reported checks
+in local copies. For S.T the local statements and factor definition
+also matched the [published challenge hashes](https://math.mit.edu/~drew/abc-lean/logs/check/abc-challenge-files.sha256)
+from the [20 December verification record](https://math.mit.edu/~drew/abc-lean/).
+No Lean build was replayed here. The reported checks
 concern those formal statements. No general automorphic or motivic
 extension is imported.
 
