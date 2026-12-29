@@ -145,3 +145,17 @@ and tensor-product gluing. The remaining composition obligation is to
 descend from raw spans to the null quotient. Next prove the contraction
 identity on products with spectator curves and then the integer rank
 law by weighted Jacobian maps.
+
+## 17:04 UTC · Null ideal and cyclic contraction
+
+P08.7 at `212982ac12c6cd01b44c57b9b2aaac2127e5b9ec`
+passed 26 shared tests and scoped links.
+[P08.8](gluing.md#p088--contraction-and-the-positive-trace--v1--proposed)
+v1 is **Proposed**, using P08.7, P08.3, P08.5 and V3–4, CH1. The
+contraction in ⟨1⟩1 handles spectators and nonreduced fibre products.
+Steps ⟨1⟩2–4 evaluate every projected cyclic intersection by minus
+the trace of the composite. Steps ⟨1⟩5–7 prove ideal descent, both
+adjoint laws and $F_D X=(\sigma X)F_C$ on geometric arrows. No
+semisimplicity input. Check carefully the two uses of flat push-pull
+and the sign for a single cycle. Integer trace of minimal projections
+is the next unresolved implication.
