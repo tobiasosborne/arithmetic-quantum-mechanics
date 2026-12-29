@@ -178,3 +178,15 @@ roles and the rectangular array product. Handles may be infinite,
 but incidence and reuse are now explicit resources. No uniform state
 on an infinite alphabet. Next prove cancellation of the two and three
 copies with no local, Noetherian or freeness assumption. 17:10 UTC.
+
+**P03.11 · proposed.** [Coprime cancellation](coprime.md#proof) and finite
+adapter. Depends on P03.10 `7ca8ac4`, using P03.3 `0e33475`
+and P03.4 `4ab6030` for the applications. The two hidden matrix
+corners can be twisted by projective rank-one modules. Symmetry forces
+the two twists equal, and the second and third tensor powers being
+trivial forces both free. This works over every commutative scalar ring.
+Both apparatuses agree on the polarized geometric groupoid for finite
+projective presentations, after dividing out their respective kernels.
+17:11 UTC. Next realise comparison couplings on arbitrary address ports
+and obtain all affine schemes and their effective overlap descent.
+Retain finite blind, pencil and cost obligations.
