@@ -259,3 +259,20 @@ and the sign of the final Boolean bit. No bounded-degree enumeration
 is needed. Next compare effect on degree-zero divisors through finite
 flat gluing, then prove the full algebra result separately from
 purity.
+
+## 17:19 UTC · Jacobian comparison
+
+P08.13 at `795985a89e9437bc9ee5f38b55aa930517d0c098`
+passed 27 tests and scoped links.
+[P08.14](jacobian.md#p0814--covariant-comparison-and-determinant-degree--v1--proposed)
+v1 is **Proposed**, using P08.7–10, P08.13, V3–5, J1–4 and A1–2.
+Integral geometric spans give Jacobian maps with the correct orientation,
+rational descent and polarized adjoints. The determinant equals the
+degree on integral endomorphisms by the top, nonvanishing coefficient
+of the same weighted intersection formula. Review the finite-fibre
+calculation and inversion sign in ⟨1⟩6. This is a comparison after
+construction. Tate is still absent here. Independently checked
+[optional source T](sources.md#jacobian-comparison-after-construction)
+from the P06 locator for a separate fullness theorem. Next prove that
+full finite-field access already realizes every Frobenius intertwiner
+and removes the extra copy register.
