@@ -47,3 +47,7 @@ The [card](../README.md), [interface v1](../../../INTERFACES.md), [register](../
 ### P04.6 · Arithmetic gauges
 
 **2026-12-29 16:58 UTC.** [Regular packets v1](regular.md#proof). From a local anonymous loop catalogue infer every finite commutative unital ring, its regular module, and unital edge maps with precisely computed unit decoration. Depends on P04.5 `e70f9ff`. A missing unit factor can spoil simultaneous matching on a circuit. The loop catalogue is an extra measurement resource. Next classify cycle obstructions and their arithmetic section counts. The previous checkpoint passed 20 shared tests.
+
+### P04.7 · Exact obstruction and support
+
+**2026-12-29 17:00 UTC.** [Finite gauge theorem v1](obstruction.md#proof). For any finite site-group action reduction, exact support is a transversal number, bounded by one plus the sum of subgroup-chain lengths. For invertible gains keep joint based conjugacy, with a shortest-cycle formula in the abelian case. Every order on connected rings. Depends on none abstractly, on P04.5 `e70f9ff` and P04.6 `ceae3c1` for the measured interpretation. Next determine the exact number of linked loop constraints using the primitive idempotents of Boolean packets.
