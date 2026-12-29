@@ -228,3 +228,34 @@ extension. No saturation theorem is needed for containment. Next prove
 the numerical kernel by bounded-degree sections, then compare with
 Jacobians and test fullness using only post-construction external
 algebra results.
+
+## 17:15 UTC · Change of route for the null kernel
+
+P08.12 at `4e7d9c15edf4d9da4008f8f653b676ec4ba886be`
+passed 27 tests. **P08.13 in progress.** The bounded-degree section
+approach would at best first give torsion. A sharper argument is
+available. Choose a line $M$ of degree $g_D-1$ on $D$ with no
+cohomology, arranged so that its twist by a prescribed nontrivial
+degree-zero line acquires a section. A nontrivial fibre of a normalized
+correspondence then injects a vector into first cohomology on the
+surface. Vanishing at one anchor kills both outer degrees for every
+word, even after changing the first-factor twist. The empty code has
+dimension zero. A null filling should therefore have genuinely trivial
+normalized line. This would give Boolean relation tests with no
+probability comparisons. Need check the exact sequence and the
+all-fibres-to-global step.
+
+## 17:16 UTC · Exact null detection
+
+[P08.13](kernel.md#p0813--one-acyclic-twist-and-an-exact-boolean-test--v1--proposed)
+v1 is **Proposed**, using P08.3–4, CS1, V1–4, V6, C1, D1 and J1,
+with P08.8 and P08.11 only for the adapters. A single acyclic twist
+gives actual code dimension $-R^2/2$ over every word. Steps ⟨1⟩4–6
+prove that a null integral correspondence has **trivial** normalized
+line. A finite existence predicate now replaces the comparison of two
+probabilities in the selection algorithm. Check the initial choice
+of acyclic lines, the tower of fibre restrictions, J1 orientation
+and the sign of the final Boolean bit. No bounded-degree enumeration
+is needed. Next compare effect on degree-zero divisors through finite
+flat gluing, then prove the full algebra result separately from
+purity.
