@@ -65,3 +65,21 @@ one in this class. The inverse uses a finite convolution polynomial in each
 charge. Adjoints and physical realization have not been assumed. No shared
 test directory yet. Next derive a contraction on all positive occupancies of
 exact pairs, then determine the conditions for equivariance and positivity.
+## 2026-12-29 16:52 UTC · Actual partners
+
+P07.2 landed at `c71795d`. Read the programme and updated interfaces at
+`9039a7b`, in particular the request to retain divisor support labels.
+P06 and P08 have separate primitive and norm obligations. No output of
+either phase is used to prove cancellation.
+
+| ID | Version and scope | Depends | Proof and status | Remaining obligation |
+| --- | --- | --- | --- | --- |
+| P07.3 | v1, arbitrary cut law as in P07.2 with differential, optional Hilbert specialization | P07.2 | [All-charge contraction](contraction.md#p073--all-charge-contraction), Proposed | Geometric source and physical realization of the primitive complex. |
+
+The homotopy divides by the number of letters belonging to exact pairs.
+The canonical comparison holds for arbitrary arrows. A two-section test is
+necessary and sufficient for a simultaneous normalized primitive retract.
+A shear is a failure witness. Next separate strict natural representatives
+from equivalence in the presence of a commuting update. Check the amplitude
+and normalization costs of cuts and give the labelled divisor comparison.
+No shared tests installed at this stretch.
