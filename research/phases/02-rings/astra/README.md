@@ -216,3 +216,13 @@ in half trace distance with arbitrary reference. One simultaneous
 assignment attains it and is strictly functorial on all surjections.
 Tests passed 27 cases at c08d73e. Next build the two distinct
 correspondence calculi and identify their exact contextual kernels.
+### Additive and ring correspondences
+
+**P02.22–23 v1** · [Doubled incidence and witnessed spans](14-relations.md),
+proposed. Uses P02.2 at 158b519, P02.7–8 at f10cf81, P02.9 at
+5b308ec and P02.10–11 at 0cfa29a. The two middle multiplicities
+are a kernel intersection and a character extension index. The latter
+measures the obstruction to ordinary ring pullback in the doubled
+normalization. A strict alternative and a witness collision are given.
+Tests passed 27 cases at 7510ea9. Next prove faithfulness for spans
+of schemes using their action on every finite test device.
