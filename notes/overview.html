@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta name="source-sha256" content="43e32ab3872592de142b6f21edfd259bc1d1ff464a9c438876607ba32aeeaf20" />
+<meta name="source-sha256" content="2d51e9590ad916d968e64852443c051058807079b30fe27df48c03e71e2d2bb4" />
 <title>Arithmetic from interference</title>
 <style>
 :root {
@@ -79,12 +79,11 @@ footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--hair);
 state from each lab and return the copies in cyclic order. The observer
 has no shared names for the outcomes. Each lab can recalibrate its own
 equipment. What can anybody learn about the world they share?</p>
-<p>The <a href="../proposal/Arithmetic-from-interference.pdf#page=16">proposal</a> poses
-a puzzle. Two candidate worlds can agree on each group of three labs,
-yet require incompatible recalibrations when the fourth joins. The
-proposal's examples use the extra comparison to distinguish curves.
-Changing which laboratory roles are remembered can change the answer.
-These are exploratory examples. The general reconstruction problem is open.</p>
+<p>In the <a href="../proposal/Arithmetic-from-interference.pdf#page=16">proposal</a>,
+two worlds agree on every group of three labs. The recalibrations can
+conflict when the fourth joins. The extra comparison can tell two curves
+apart. The answer can depend on which lab roles the observer remembers.</p>
+<p>These examples are exploratory. The general reconstruction problem is open.</p>
 <blockquote>
 <p>Which arithmetic objects can an observer recover from the comparisons
 alone? In the other direction, which physical experiments does that
@@ -104,24 +103,22 @@ arithmetic allow?</p>
 Fix these rules before selecting the space to recover. Giving each
 device a button labelled by an arithmetic map would disclose the answer
 in the description of the experiment.</p>
-<p>Call the experiments over a space <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>X</mi></math> its probes <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>E</mi><mo>(</mo><mi>X</mi><mo>)</mo></math>. A map of spaces
-should let an observer pull a probe back along the map. This reverses
-the arrow.</p>
+<p>Write <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>E</mi><mo>(</mo><mi>X</mi><mo>)</mo></math> for the probes over a space <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>X</mi></math>. A map of spaces should
+pull probes back. The two arrows point in opposite directions.</p>
 <math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mi>X</mi><mo>⟶</mo><mi>Y</mi><mspace width="2em"></mspace><mi>E</mi><mo>(</mo><mi>Y</mi><mo>)</mo><mo>⟶</mo><mi>E</mi><mo>(</mo><mi>X</mi><mo>)</mo></math>
-<p>The difficult direction starts with a comparison of probes. When does it
-come from a map? Could several maps give the same comparison? A compelling
-answer would describe all the ambiguity and explain how two successive
-comparisons compose. <a href="../research/phases/01-foundations/README.md">P01</a>
-asks for that recognition principle. <a href="../research/phases/02-rings/README.md">P02</a>
-tests it on all finite rings, even those with nilpotents.
+<p>Now start with a comparison of probes. When does it come from a map?
+Could several maps give the same comparison? We want to describe all
+the ambiguity and explain how successive comparisons compose.</p>
+<p><a href="../research/phases/01-foundations/README.md">P01</a> asks for such a recognition
+test. <a href="../research/phases/02-rings/README.md">P02</a> tests it on all
+finite rings, even those with nilpotents.
 <a href="../research/phases/03-geometry/README.md">P03</a> asks what survives changes
 of equations, passage to covers and variation in families.</p>
 <h2 id="ask-what-a-laboratory-can-do">Ask what a laboratory can do</h2>
-<p>Suppose a proposed correspondence gives a linear map between experiments.
-Can the laboratory carry it out every time? If the operator must be scaled
-to describe a successful outcome, its scale determines how often that
-outcome occurs. Ignoring the scale may change the prediction for a
-composite operation.</p>
+<p>Suppose a correspondence gives a linear map. Can a lab implement it
+every time? The operator may need rescaling to describe one outcome.
+Its scale affects the success rate. Losing that information may
+change the prediction for a composite operation.</p>
 <p><a href="../research/phases/04-physics/README.md">P04</a> asks for measurable
 consequences, resource costs and limits on what local observers can see.
 <a href="../research/phases/05-absolute/README.md">P05</a> asks which operations make
@@ -139,14 +136,13 @@ difference has zero norm? Can it retain distinct modes even when they
 give the same reading? For a curve of genus <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>g</mi></math>, the ambition is to
 find the primitive space of dimension <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>2</mn><mi>g</mi></math> and the maps acting on it
 before using point counts to check the answer.</p>
-<p>Three groups of questions meet here. <a href="../research/phases/06-motives/README.md">P06</a>
-seeks the space and its correspondences.
-<a href="../research/phases/07-graded/README.md">P07</a> asks where the alternating
-signs in a graded trace come from.
+<p><a href="../research/phases/06-motives/README.md">P06</a> seeks this space and its
+correspondences. <a href="../research/phases/07-graded/README.md">P07</a> asks what
+produces the signs of a graded trace.
 <a href="../research/phases/08-purity/README.md">P08</a> seeks a positive pairing that
-explains the arithmetic constraint on the sizes of Frobenius eigenvalues.
-The three constructions must be compared on the open wires. Agreement
-after closing them could hide the missing modes.</p>
+explains the sizes of Frobenius eigenvalues.</p>
+<p>Compare the three constructions on the open wires. Agreement after
+closing them could hide the missing modes.</p>
 <h2 id="put-the-places-together">Put the places together</h2>
 <p>A collection of local descriptions still leaves a question about how
 they fit together. <a href="../research/phases/09-adelic/README.md">P09</a> seeks
@@ -159,19 +155,18 @@ ways of propagating probes. One uses transport through covers. The other
 modifies a configuration at selected places. The test is agreement for
 linked probes, including what happens when two operations are composed.</p>
 <h2 id="explain-a-positive-norm">Explain a positive norm</h2>
-<p>There are two routes to compare. <a href="../research/phases/12-analytic/README.md">P12</a>
-starts with local operations and asks for a norm that gives the arithmetic
-explicit formula, including the terms at infinity. Its definition cannot
-consult a list of zeros. <a href="../research/phases/13-transfer/README.md">P13</a>
-starts with precisely stated analytic results and asks what positivity,
-multiplicity and dynamics actually follow, and what transfers to other
-families. The <a href="../PLAN.md#2026-rh-results-supersede-the-original-framing">2026 source update</a>
+<p><a href="../research/phases/12-analytic/README.md">P12</a> starts with local operations.
+Can they produce the explicit formula as a squared norm, including the
+terms at infinity? The construction cannot consult a list of zeros.</p>
+<p><a href="../research/phases/13-transfer/README.md">P13</a> starts with known
+results. What positivity, dynamics and multiplicities follow? What carries
+over to other families? The <a href="../PLAN.md#2026-rh-results-supersede-the-original-framing">2026 source update</a>
 explains the change of objective since the proposal.</p>
 <p>If the two routes meet, they should agree on a common space of tests,
-with the same signs, weights and domains. <strong>All thirteen targets remain
-open.</strong> Use the <a href="../research/README.md">register</a> to distinguish proposed
-arguments from reviewed results and the <a href="../PLAN.md#current-handoff">handoff</a>
-to find the next decisive checks.</p>
+with the same signs, weights and domains.</p>
+<p><strong>All thirteen targets remain open.</strong></p>
+<p>See the <a href="../research/README.md">register</a>
+for proof status and the <a href="../PLAN.md#current-handoff">handoff</a> for the next steps.</p>
 <footer><a href="#start">Back to the beginning</a></footer>
 </main>
 </body>

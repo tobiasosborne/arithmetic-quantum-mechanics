@@ -147,8 +147,16 @@ def validate(source: str, document: str) -> None:
     digest = hashlib.sha256(source.encode()).hexdigest()
     if root.find(f'head/meta[@name="source-sha256"][@content="{digest}"]') is None:
         raise ValueError("overview source changed, run python3 notes/render.py")
-    if root.findtext("head/title") != source.splitlines()[0].removeprefix("# "):
+    if not source.startswith("# ") or root.findtext("head/title") != source.splitlines()[0][2:]:
         raise ValueError("overview title differs from its source")
+    headings = root.findall("body/main/h2")
+    if not headings or [node.text for node in headings] != re.findall(r"^## (.+)$", source, re.M):
+        raise ValueError("overview headings differ from the source")
+    menu = root.findall("body/main/nav/ol/li/a")
+    if [(node.text, node.get("href")) for node in menu] != [
+        (node.text, "#" + node.get("id", "")) for node in headings
+    ]:
+        raise ValueError("overview contents do not match the headings")
     ids = [node.get("id") for node in root.iter() if "id" in node.attrib]
     if len(set(ids)) != len(ids):
         raise ValueError("duplicate HTML anchor")
@@ -161,8 +169,10 @@ def validate(source: str, document: str) -> None:
     if re.search(r'<span\b[^>]*class="[^"]*\bmath\b', document):
         raise ValueError("unparsed formula")
     formulas = root.findall(".//{*}math")
-    if "$" in source and not formulas:
-        raise ValueError("missing MathML")
+    if "$" in "".join(root.find("body").itertext()):
+        raise ValueError("unparsed formula delimiter")
+    if len(formulas) != len(re.findall(r"\$\$.*?\$\$|\$[^$\n]+\$", source, re.S)):
+        raise ValueError("formula count differs from the source")
     for formula in formulas:
         if formula.find(".//{*}merror") is not None or not any(
             node.tag.rsplit("}", 1)[-1] in {"mi", "mn", "mo"} for node in formula.iter()
