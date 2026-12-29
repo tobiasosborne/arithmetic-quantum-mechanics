@@ -257,3 +257,14 @@ adds precisely derivations between split models. Tensor, scalar change
 and directed unions are explicit. Tests include a zero module and
 nonflat base change. At 71f64ed all 27 tests and the pinned workflow
 passed. Next treat nonsplit extensions and their entire lifting data.
+### Nonsplit extension data
+
+**P02.30–31 v1** · [Extension and lifting equations](18-extensions.md),
+proposed. Uses P02.28 at bc61f5a, P02.20 at c08d73e and P02.11 at
+0cfa29a. Includes all additive and multiplicative correction functions,
+their coordinate changes, the obstruction cokernel and all lifts in
+finite systems. The residue of the integers modulo four and split dual
+numbers share a kernel module but have different extension corrections.
+Repeated lift composition is tested in P02.31. At bc61f5a the 27 tests
+and complete workflow passed. Next take inverse systems without a
+common nilpotence exponent.
