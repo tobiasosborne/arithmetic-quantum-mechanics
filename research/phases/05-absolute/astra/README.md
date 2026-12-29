@@ -199,3 +199,14 @@ the later descent construction.
 The full snapshot passed at b541b03. Next prove the coefficient-site
 converse using formal scalar extension and split isometries, with a
 separate test of the boundary for noncancellative coefficients.
+## 2026-12-29 17:11 UTC · Coefficient-site converse
+
+| Claim and proof | Dependencies | Proposed output | Boundary |
+| --- | --- | --- | --- |
+| [P05.14 v1](base-change.md#p0514--converse-for-the-coefficient-site) | P05.11 definitions at 104c739, P05.4 indices at 3199bfc | Every involutive semiring yields exactly the absolute amplitudes after scalar-extension tests. For every additively cancellative base including all rings the linear state families are exactly simultaneous suffix orbits. Arbitrary scalar changes on presentations. | All stages, no finite-field-only test, no positivity inferred. |
+
+Shared suite and workflow pass at 1ea0fbb. Next attack the characteristic
+two obstruction to uniform positive realizations. A swap functional
+has alternating off-diagonal entries in its process matrix but the orbit
+projection of a uniform Gram factorization must add those two entries.
+After that, test noncancellative coefficients and effective descent.
