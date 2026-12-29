@@ -57,3 +57,14 @@ of an orthogonality identity separates every visible block without
 assuming interpolation. Scalar multiplicities collapse to rank one.
 Next give the Mellin adapter, arithmetic prime windows, and exact
 multiplicity-sensitive comparison maps. No tests directory yet.
+
+### Test adapter
+
+**P13.3 v1** [Mellin adapter and polarized ordinary zeta identity](mellin.md).
+Depends on P13.1–2 at e016f51 and explicitly on A.R and the Connes–Consani
+explicit formula for the positive application. It matches the P12 domain
+with Lebesgue dy in the correlation and multiplicative Haar in convolution.
+Either endpoint constraint on both inputs suffices to remove both
+products. The proposed port retains both constraints. No imported physical
+law. 2026-12-29 16:54 UTC. Initial four unit tests passed. Next prove
+the general local distribution with corrections and functorial comparisons.
