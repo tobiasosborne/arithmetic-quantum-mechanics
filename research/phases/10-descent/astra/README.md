@@ -190,3 +190,32 @@ use relative torsors for simultaneous Brauer-compatible lifts of all
 finite diagrams. Avoid assuming that a separately chosen twist at each
 stage is coherent or that a group quotient bound identifies the field
 of definition. Stronger diagonal and marginal criteria still to come.
+
+## 2026-12-29 · 17:09 UTC · Stronger separation route
+
+P10.8 pinned at `2ea9ba4`. New targets, all **Open**.
+
+- P10.9. Compare two local cocycles by the action of pairs in a
+  fibre product of semidirect groups on a common frame. A tensor of
+  several legs needs an idle reference leg to force equality of the
+  output frame and the input frame. Test the loss from separate
+  conjugacies by a Heisenberg group with a class-preserving outer
+  automorphism.
+- P10.10–11. Give a framed section theorem and its Brauer refinement
+  over both kinds of global field, retaining all local transporters,
+  stabilizers, maps and nested covers. The correction of a global
+  homomorphism on the field side uses Harari–Stix D4.
+- P10.12. Seek a uniform family escaping even solvable-cover tests.
+  Candidate: a free open in a doubled regular representation modulo a
+  perfect finite group $G$. Choose $G=D^r\rtimes A_r$ with $D$ perfect
+  containing a prescribed local finite group and let it act through
+  the diagonal in $D^r$. Pulling any central extension back to the
+  diagonal should give $r$ copies of its restriction to one factor,
+  hence zero if $|D|\mid r$. Need to prove this, the geometric Brauer
+  kernel comparison, realization of arbitrary local twists, and
+  invisibility on every solvable torsor. A tuple modified at one place
+  would then require a genuinely nonsolvable test. This is an attack
+  plan, not a result.
+
+The global phase reading alone cannot supply simultaneous witnesses.
+Next construct the linked tester before using arithmetic compactness.
