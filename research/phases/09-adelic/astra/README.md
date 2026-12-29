@@ -248,3 +248,28 @@ compatible with them ought to be unique by a compact-cover argument.
 The existence of a physical approximating family and the distinction
 between a pointwise and a locally uniform limit are still required.
 The 27 tests and complete snapshot check at `c021705` passed.
+
+## 2026-12-29 · 17:11 UTC · Local recognition strategy
+
+P09.10 committed at `7802db2`, 27 repository tests and complete
+snapshot check passed. A stronger candidate for P09.1 replaces a
+multiplication gate by two marked reversible operations normalising
+the translation family. Use the measured commutator bicharacter to
+test which abstract additive maps admit a transpose. The graph of
+such a map should be closed in any compatible topology. Take the
+commutant of the two normalisers there, and test that it is commutative
+and acts freely transitively by evaluation at some cyclic vector.
+The topology supporting the observed characters should be unique by
+compact covers, even without supplying the compact sets. A second
+route to uniqueness uses the joint contrast and two complementary
+idempotents on the recovered algebra.
+
+**Unproved forward direction.** On number fields choose a locally
+primitive scalar avoiding coincidences at each rational place. In
+characteristic $p$ use a generator of the residue field plus a
+uniformiser. A second local unit can separate blocks with the same
+residue polynomial. One scalar looks insufficient uniformly when too
+many degree-one places give identical contraction types. Keep the
+chosen operations and forgetting them as distinct comparison types.
+Check all these assertions without using a named list of places on
+the inverse side.
