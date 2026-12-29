@@ -150,3 +150,13 @@ permutations of basis vectors.
 [Pinned sources](sources.md) at 2688152. Next test the exchange Bell sector,
 then contrast comparison by every channel with the supported site. No
 hardware locality follows yet.
+## 2026-12-29 17:02 UTC · Sharp exchange Bell law
+
+| Claim and proof | Dependencies | Proposed output | Boundary |
+| --- | --- | --- | --- |
+| [P05.9 v1](bell.md#p059--logical-controls-and-sharp-three-copy-heralding) | P05.3–5 at fa9e531, 3199bfc, e471c4f and P05.8 at 73177ed | All logical matrix sizes. Verified proposed sign test. Joint logical reset increases success by four at CHSH $2\sqrt2$ and is optimal in the stated input class. | Independent carriers, fixed mixed input, three wires each, joint control before settings, no retained shared quantum control. |
+
+The full P05.8 snapshot passed with 26 tests. Next prove the comparison
+by all channels and the exact way in which its prediction differs.
+Check the sign and reset effects independently in small exact matrices
+after the general arguments. No signed review.
