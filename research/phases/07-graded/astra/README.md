@@ -131,3 +131,20 @@ and must specify the cost to P05 and `J.cut@1`. The proposed differential
 iterates germs. The first open implication is that such germs give
 comparison histories with all the stated maps. Test finite pushforward
 at the chain level and degree-zero support vectors before using any trace.
+## 2026-12-29 17:04 UTC · Incidence cochains
+
+Source log `847f0a0`. The [site record](site.md#input-and-gauges)
+specifies the new port. It needs all pointed refinements, arbitrary
+tables, a geometric promise and coefficient towers. No such input has
+been obtained from anonymous exchange.
+
+| ID | Version and scope | Depends | Proof and status | Remaining obligation |
+| --- | --- | --- | --- | --- |
+| P07.6 | v1, separated finite type over finite fields given the pointed site, contravariant compactification maps | E1–E4, E7 external | [Incidence resolution](site.md#p076--incidence-resolution), Proposed | Realize the site. Establish geometric tensor, finite quotient and support comparisons. |
+
+The construction uses no dimension, point list or root. The local
+contraction on stalks is distinct from the cancellation on global vectors.
+Finite-level products precede inverse limit and inversion of the prime.
+At the source commit 26 shared tests and scoped links passed. Next prove
+strict finite-quotient compatibility and handle the geometric tensor
+comparison without assuming that inverse limit commutes with tensor.
