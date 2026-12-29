@@ -171,3 +171,12 @@ the channel alternative. Next derive absolute coefficients from the
 free permutation category and test universal scalar extension on rings,
 semirings and field-only inputs. Return to the smaller alphabet and
 Fourier sites as distinct hypotheses.
+## 2026-12-29 17:06 UTC · Coefficient-free presentation
+
+| Claim and proof | Dependencies | Proposed output | Boundary |
+| --- | --- | --- | --- |
+| [P05.11 v1](universal.md#p0511--universal-pure-realization-on-objects-and-comparisons) | None for the theorem. Complex adapters P05.3 at fa9e531 and P05.7 at 6cd81a7 | The permutation groupoid represents a wire. Its additive involutive semiring completion represents a scalar homomorphism and a wire, with all transformations, projection completion and coherent change of coefficients. | Symmetric exchange and additive controls in the target. No arbitrary positive structure inferred. |
+
+Tests and workflow passed at f457a73. Next classify all control-preserving
+equivalences before and after splitting sectors, then prove a converse
+from naturality over the full coefficient site including scalar extensions.
