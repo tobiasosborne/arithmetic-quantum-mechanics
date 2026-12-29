@@ -77,6 +77,7 @@ Next write P11.2. Phase card and common tests pending at this checkpoint.
 | P11.14 | [Fusion and trace words v1](fusion.md#p1114--linear-fusion-and-the-trace-word-compiler-v1--proposed), ⟨1⟩1–8. Recover $GL(V)$ from opened flag cells with exchange and duality, all rational probes and contractions | P11.13 at `bd8fcf5` and P11.2 at `1efb873` | Proposed. The open vocabulary is a supplied resource, separate from counts |
 | P11.15 | [Transport inverse v1](transport.md#p1115--common-transport-and-coefficient-towers-v1--proposed), ⟨1⟩1–9. Finite-fibre recognition, full coefficient towers, common word access | S in that note, P11.2 at `1efb873` for scalar inverse | Proposed. Actual cover arrows, common finite restrictions and module readout supplied |
 | P11.16 | [Bounded powers v1](frobenius.md#p1116--bounded-frobenius-powers-v1--proposed), ⟨1⟩1–5. Uniform word addressing and finite common quotient for bounded rank and wild depth | P11.15 at `c9be96c`, EK Proposition 5.2 in note | Proposed. No general enumeration cost asserted |
+| P11.17 | [Finite torsion test v1](finite-image.md#p1117--finite-torsion-test-by-a-power-and-a-conjugate-v1--proposed), ⟨1⟩1–8. Exact bounded-degree test for full-loop positivity on pure semisimple systems, improved bound with companions | P11.16 at `ab97543`, P11.2–3 | Proposed. Needs degree, weight and upper inertia bounds. No finite precision claim |
 
 **16:49 UTC.** P11.2 also gives a failure test for fractional multiplicities,
 a lost extension and a two-loop diagnostic. Root tests absent at inspection.
@@ -208,3 +209,12 @@ at one large auxiliary prime to a Galois conjugate of the same packet.
 Use an auxiliary prime exceeding the degree bound plus one to exclude
 torsion at that prime. This avoids computing a common multiple of every
 possible element order.
+
+**17:29 UTC.** P11.16 at `ab97543`. P11.17 turns the condition on
+all loops into a finite good-place integrality test. With companions
+only one prime power operation of exponent $s>D+1$ is needed, using
+a prime $s$ and comparing positive tensor expressions before applying
+EK. Without companions the larger factorial bound remains. Review
+steps ⟨1⟩3–6 (one automorphism, formal power sums and semisimplification).
+Next apply the test to actual modification eigenspaces and sharpen
+the quantitative bound.
