@@ -195,3 +195,22 @@ in anonymous input. Review that distinction and the simultaneous
 choice over the geometric union. Next give a finite query method for
 relations, cumulative success accounting for unknown input columns,
 and a proof of the exact deficiency of graph-only probes.
+
+## 17:12 UTC · Finite control
+
+P08.10 at `cf1610d5e8fa98a0da1546a092db016095675399`
+passed 27 shared tests and scoped links.
+[P08.11](finite-control.md#p0811--finite-control-without-closed-time-traces--v1--proposed)
+v1 is **Proposed**, using P08.2–4 and P08.7–10. Null tests alone
+recover the finite generated table. The selected projection norms then
+determine integer flag sizes. No supplied roots or counts. For any
+fixed circuit the rescaled physical blocks converge in norm with
+the product of herald factors in ⟨1⟩7. These factors can vanish in
+the limit. The calculation does not make an arbitrary finite generating
+list complete for the geometric category. Review the error model
+for threshold tests, the shared vacuum in ⟨1⟩5 and the distinction
+between deterministic limiting operators and heralded finite blocks.
+Next classify graph-only deficiency through base changes, then test
+whether full finite-field span access removes the need for extra flags.
+The separate higher-weight direction is to examine Deligne's tensor
+amplification for an independent positive open implementation.
