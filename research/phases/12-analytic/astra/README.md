@@ -206,3 +206,22 @@ P12.8 at `abe3adb` passed 27 tests. Next prove that S3.D's raw prime
 lists give these readings with that cost, keeping the enlarged early
 intervals until localization. A premature replacement of their
 profiles need not have uniformly small error.
+
+### 17:18 UTC · full finite Galois label laws over the rationals
+
+- **P12.10 v1 · Proposed.** [From raw prime lists to physical signs](artin.md),
+  ⟨1⟩1–8. Depends on P12.1–3, P12.5–9 and transitively P12.4
+  (pins in the proof), **S3.D §2.1 and Lemma 2.1** for signed
+  continuation, growth and endpoint facts, and **Proposition 3.4**
+  for prime-only comparisons. No RH or Artin holomorphy conclusion
+  used. Retaining enlarged profiles until after the gain estimate
+  gives a uniform small list error. P12.9 at `4553217` then yields
+  the correct signs. P12.5 supplies the actual pulse, with the
+  conductor and polar orders recovered. Full complex tests, bad
+  places, marks and dynamics are included.
+
+P12.9 passed 27 tests. Next prove transfer for subfields,
+intertwiners and multiplicities with a genuine open object and
+supply the finite-field suspension. The independent proof still
+uses a substantial arithmetic inequality, analytically supplied
+continuation facts and a marked coherent control law.
