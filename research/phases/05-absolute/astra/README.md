@@ -58,3 +58,15 @@ change if either rule is omitted.
 
 The first ledger commit was dfb612b. The current brief requests explicit
 file lists inside the lock. All subsequent commits list the relevant paths.
+## 2026-12-29 16:48 UTC · Comparison test
+
+| Claim and proof | Dependencies | Proposed output | Boundary |
+| --- | --- | --- | --- |
+| [P05.1 v1, maximal comparisons](comparisons.md#p051--maximal-comparison-class-from-two-readings) | None | Pair and oriented triple readings on all preparations force isometries modulo phase. Two-positivity can replace orientation. | Sparse preparations require extra hypotheses. Maximality is a choice. |
+
+Read AGENTS, BRIEF, INTERFACES v1, workflow notation and programme §§1–4,
+6–8, 11, 14. No external theorem imported. Shared tests had not appeared
+at the first two commits. Next prove an independent spectator criterion,
+then classify graded positive families by evaluating a block with distinct
+labels. The key test is positivity of that coefficient block with all
+control indices present. The first typed ledger revision is f650a89.
