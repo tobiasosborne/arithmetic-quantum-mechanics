@@ -220,3 +220,14 @@ Tests and workflow passed at c42f357. Next understand noncancellative
 base operations. Then prove effective descent for amplitudes, processes,
 projection sectors and all compatible coefficient changes, distinguishing
 pointwise positivity from descent of a witness.
+## 2026-12-29 17:15 UTC · Reduction without cancellation
+
+| Claim and proof | Dependencies | Proposed output | Boundary |
+| --- | --- | --- | --- |
+| [P05.16 v1](residual.md#p0516--reduction-to-balanced-partitions-of-discarded-slots) | P05.14 at c42f357 | Over every involutive semiring, retained ket and bra slots are selected by two injections. The remaining data are unique tables on balanced partitions of discarded slots. | Reduction to the residual invariance equation (I). |
+
+The snapshot at 8154aa7 passed with 27 unit tests. Next prove the finite
+scalar criterion for (I). Use the additive group completion on mixed
+colour terms, then disjoint splits of one colour. Homogeneous identities
+modulo sum of weights one require stabilization. Check that the stabilizer
+can always be a multiple of the unsplit coefficient.
