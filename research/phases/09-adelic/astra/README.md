@@ -372,3 +372,17 @@ composition, stricter contrast and box markings, and existence of a
 contrast extension for one arrow are explicit. No physical channel
 asserted. Next test an actual collision and the impossibility of
 countably many sharp queries under an unknown scale.
+
+## 2026-12-29 · 17:24 UTC · Actual local collisions
+
+**P09.16 v1 · Proposed.** [Octic family and obstruction](collision.md#an-octic-family).
+Source design S1 `29bb21a`, no imported arithmetic result.
+Uses P09.12 `e941c55`, P09.13 `7754df1`, P09.11 `2c57a1b`
+and P09.15 `3c5d369`, with P09.1, P09.3 and P09.10 as the
+specified view options. The fields defined by $X^8-a,X^8-16a$ for
+$a\equiv-1\bmod32$ of valuation one at $3$ and $5$ have isomorphic
+adèle rings but cannot have aligned perfect responses. All local
+maps including the one at $2$ are proved in the note. No
+class-number computation. The conclusion about one joint family is
+at the level of comparison types. Next supply normalisable preparations
+and the exact difference between continuous and sharp point tests.
