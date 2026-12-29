@@ -48,6 +48,7 @@ Each note specifies its hypotheses, references, failures and adapter.
 | P06.9 | v1 · Natural curve splitting, trace and transpose | P06.7 at `7182838`, P06.8 at `84bdb19`, D | [Splitting theorem](curve-split.md#splitting-theorem). Signed trace only until positivity and realization. |
 | P06.10 | v1 · Sign from growth of finite relation ranks and torsion equality criterion | P06.9 at `28928fb`, P06.6, P06.5, C, D, F, K | [Growth theorem](growth.md#growth-theorem). Positive trace on every normalized curve-pair space. Integrality still needed. |
 | P06.11 | v1 · Open symmetric vanishing, Hilbert dimension and all curve traces | P06.9 at `28928fb`, P06.10 at `f58c6f9`, P06.2, J | [Symmetric vanishing](symmetry.md#symmetric-vanishing-and-primitive-realization). Additive positive functor. Tate and tensor coherence separate. |
+| P06.12 | v1 · All curve arrows, composition, adjoint, descent and generic test | P06.7–10, J at `2319112`, D, I | [Covariant comparison](jacobian.md#covariant-correspondence-theorem). Integral point differences before rationalization. |
 
 ## 2026-12-29 · 16:47 UTC
 
@@ -218,3 +219,15 @@ until after identifying maps. Tensoring the torsion points of a
 finite-field Jacobian with the rationals would destroy that test.
 Then use source T to certify full intertwiners and multiplicity one
 of each simple column.
+
+## 2026-12-29 · 17:18 UTC
+
+P06.11 at `2319112` passed 27 tests. P06.12 compares the numerical
+open middle Hom with all covariant Jacobian Hom. The proof uses
+integral differences and only then extends coefficients. Transpose
+becomes the polarization adjoint. The corresponding *open* zero test
+is triviality of a ratio on two generic fibres, even for an unpointed
+curve. The source record notes the ill-typed order in one published
+formula and the inverse line in the autoduality sign. Next prove that
+the trace realization uses each simple column once, construct coherent
+tower comparisons, and turn the open zero test into a finite search.
