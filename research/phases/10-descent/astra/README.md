@@ -334,3 +334,23 @@ and the entire Brauer group is constant in both characteristics.
 The quotient should then retain constant Brauer group by the low-degree
 Hochschild–Serre sequence. Seek smooth proper realizations separately.
 Review the finite-kernel argument and the ordering of the block lifts.
+
+## 2026-12-29 · 17:22 UTC · Reduction to one cover
+
+P10.17 pinned at `ddfa2d3`. **P10.18 v1 · Proposed.**
+[Single-cover reduction](cover.md#p1018--single-cover-reduction).
+Depends on P10.10 (b88d53f), P10.11 (f62365b), P10.1 (b37419d),
+P10.9 (c59997d) and F1–2 in the note. For a finite constant torsor
+with geometrically simply connected total space the entire finite
+étale–Brauer tower is decided by twists of that one torsor with
+their Brauer tests. Additional unit, Picard and cohomology hypotheses
+make the scalar and restricted-group tests vacuous. The proof retains
+all local frames. It does not choose one twist for all passing tuples.
+
+**Next.** Supply the actual free quotient for every global field.
+Use pointed projective lines for constancy on the total space and
+a second deliberately chosen line to prove adelic approximation on
+every twist. A finite-candidate closedness argument is still needed
+for the reverse inclusion of the rational closure. Audit the
+geometric faithfulness step and the low-degree exact sequence in
+P10.18 ⟨1⟩1 and ⟨1⟩5.
