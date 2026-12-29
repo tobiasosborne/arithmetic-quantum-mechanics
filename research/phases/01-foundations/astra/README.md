@@ -1,0 +1,19 @@
+# P01 · Operational reconstruction · Astra ledger
+
+Opened 2026-12-29 16:43 UTC on shared main. All statements are proposed pending signed different-model review. No external phase result is assumed proved.
+
+## Goal
+
+Fix a laboratory language before choosing any space. Characterise its geometric models by positive laws and descent. Recover each admissible arithmetic space and the entire mapping groupoid by a contravariant equivalence, with base change, automorphisms, and composition of correspondences. Keep the raw experiment, its trace quotient and spectral data separate.
+
+## First candidates and assumptions
+
+- P01.1 (candidate) uses a fixed ring process theory, variable finite contexts, preparations, transport, closure and refinement. The model and the allowed comparisons must admit an intrinsic test independent of a named space.
+- P01.2 (candidate) seeks an affine extraction and a gluing proof. Test arbitrary commutative rings, including nilpotents. Investigate families and descent before restricting the geometric domain.
+- P01.3 (candidate) seeks full mapping spaces and composition. Test which weakenings lose information by explicit counterexamples.
+
+First approach is to distinguish observations in arbitrary ring-valued laboratories from closed scalar outputs, then prove a presentation and descent theorem for the former. Assumptions under examination include exact equality of raw preparations, a smallness convention, and an effective topology for overlap tests. No reconstruction assertion yet.
+
+## State and handoff
+
+2026-12-29 16:43 UTC. Scope initialised. Next read shared instructions, interfaces, phase card and programme sources. Then publish a typed candidate interface, attack the no-smuggling test, prove or delimit each claim, and keep sources, gaps and diagnostics distinct. No sources checked and no validations run at this checkpoint.
