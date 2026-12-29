@@ -374,3 +374,23 @@ linear representation. Prove the closure inclusion for arbitrary
 étale–Brauer tests. Use P10.18–19 to identify the resulting image and
 prove the strong separation planned for P10.12. Audit the generic-line
 and extra-place steps ⟨1⟩1 and ⟨1⟩7.
+
+## 2026-12-29 · 17:26 UTC · Closure through twists
+
+P10.19 pinned at `5b6fb55`. **P10.20 v1 · Proposed.**
+[Closure reduction](closure.md#p1020--local-finiteness-and-the-exact-closure-reduction).
+Depends on P10.10 (b88d53f), P10.1 (b37419d), Q3 (b5859b1) and C1
+in the note. For any one finite étale torsor over any separated
+finite-type scheme, adelic rational closure is the union of images
+of the rational closures on the twists. The union is locally finite
+in full adelic topology. A finite arithmetic candidate set can depend
+on the group, integral spread and splitting bounds at exceptional
+places. It is an upper set and requires no knowledge of the Selmer
+set. The proof does not give a computational bound on its enumeration.
+Review the local splitting condition, finite-image closedness and
+the use of integral tails in ⟨1⟩1–2.
+
+**Next.** Assemble the free quotient and a nonsolvable failure of
+every bounded and solvable family. Then give the finite-stage physical
+protocol and its order of limits. Seek an explicit bound for enumerating
+the twists independently of their evaluations.
