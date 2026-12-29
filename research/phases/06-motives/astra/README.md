@@ -53,6 +53,7 @@ Each note specifies its hypotheses, references, failures and adapter.
 | P06.14 | v1 · Finite locally free spans, products and open equality algorithm | P06.4–5, P06.7, P06.9, P06.12 at `ad38377`, S | [Finite span theorem](spans.md#finite-span-and-comparison-theorem). Projective curve charts, exact coefficient input. |
 | P06.15 | v1 · Finite synthesis of the full primitive space and every algebraic span operator | P06.14 at `7c06ec9`, P06.13 at `46c99bd`, P06.2–3, P06.5, P06.7, P06.9 | [Synthesis theorem](synthesis.md#synthesis-theorem). Uniform search on promised finite input, no efficiency guarantee. |
 | P06.16 | v1 · Exchange code and exact amplitude implementation | P06.15 at `7a78984`, P06.11 | [Exchange theorem](exchange.md#exchange-theorem). Two anonymous rays, controlled permutations, exact algebraic control rotations. |
+| P06.17 | v1 · Finite control without arbitrary rotations | P06.16 at `1496d33`, P06.15 | [Finite gate theorem](approximation.md#finite-gate-theorem). Uniform error on entangled inputs, explicit amplitude and iteration costs. |
 
 ## 2026-12-29 · 16:47 UTC
 
@@ -295,3 +296,17 @@ pairing has its own normalization and is independent of ray phases.
 Next remove the algebraic rotation option with an explicit reference-
 stable error bound and verify a circuit diagnostic. No raw preparation
 alone supplies arbitrary coherent rotations.
+
+## 2026-12-29 · 17:31 UTC
+
+P06.16 at `1496d33` passed 27 tests. P06.17 uses Hadamards, finite
+phase controls and reversible permutations. The operator error is
+bounded before discard and grows at most linearly in the number of
+normalized updates for fixed gate precision. A general correspondence
+still carries its stated herald factor. Next verify the carrier, signed
+label sums and reflections on an explicit calculation. For the base
+embedding obstruction test the cubic with equation
+$y^2=x^3-x$ in characteristic three. Translation in $x$ and its reversal
+should give an open formula for Frobenius. The quarter-turn defined
+over the quadratic extension should force two modes even when the
+extended update is scalar. Check all identities before using this lead.
