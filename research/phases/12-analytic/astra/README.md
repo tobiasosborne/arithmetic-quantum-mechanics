@@ -295,3 +295,26 @@ a normal cover and then on the input curve by finite orbit
 averaging. P12.16 should derive the finite filter and eliminate
 gain by that bound, **before** comparing with P08. No borrowed
 finite-field RH. The pole-order and descent checks are next.
+
+## 2026-12-29 17:33 UTC · Owner stop handoff
+
+**Stopped. All work is unreviewed.** P12.1–14 are Proposed only.
+The strongest number-field result is P12.10 at `304124a` with
+P12.11–12 at `657fd02`, `9b5721a`. It retains the S3.D paper
+arithmetic overlap and meromorphic comparison inputs and the
+marked operations. P12.13–14 at `bd3b4f8`, `f263b0a` give the
+discrete criterion and suspension. S5 sources at `30734b2`.
+
+**P12.15 v1 · Incomplete.** [Partial rank comparison](fixed.md),
+S5.C/V/F at `30734b2`. Last worked step ⟨1⟩3 is the upper bound
+for a single twisted update. First missing step is a simultaneous
+geometric normal cover with lifts of all constant-field Frobenius
+updates. Restart there. Scratch plan only: choose a separating
+function, normalize its geometric Galois closure, compare the sums
+of fixed counts over the full deck group and the subgroup for the
+input curve by fibre stabilizers. The resulting lower bound, the
+Riemann–Roch finite filter, the comparison to P08.10 at `cf1610d`
+and the S4.G automorphic adapter are unfinished. No signed review
+or general anonymous implementation. No further work authorized
+during the stop. Last pre-stop suite passed 27 tests. Stop checks
+reported with the snapshot.
