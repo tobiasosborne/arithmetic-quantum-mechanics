@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="source-sha256" content="43e32ab3872592de142b6f21edfd259bc1d1ff464a9c438876607ba32aeeaf20" />
+<title>Arithmetic from interference</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --paper: #fcfaf4; --ink: #152f3d; --quiet: #4a606a; --hair: #b6c8c8;
+  --link: #006c68; --wash: #e8f2ef; --accent: #984324;
+  --sans: system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #10232c; --ink: #f0eee5; --quiet: #b8cacf; --hair: #46636d;
+    --link: #88ded4; --wash: #16363d; --accent: #ffb695;
+  }
+}
+* { box-sizing: border-box }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font: clamp(1.09rem, 1rem + 0.3vw, 1.27rem)/1.62 Georgia, Cambria, serif;
+  overflow-wrap: anywhere;
+}
+main { max-width: 41rem; margin: auto; padding: 3.8rem 1.25rem 5rem }
+header { border-top: 4px solid var(--link); margin-bottom: 2rem }
+header p {
+  margin: 1.1rem 0; text-transform: uppercase; letter-spacing: 0.11em;
+  font: 650 0.76rem/1.6 var(--sans); color: var(--quiet);
+}
+h1, h2 { text-wrap: balance; break-after: avoid }
+h1 { margin: 0.65rem 0 0; font: 500 clamp(2.4rem, 8vw, 4.1rem)/1.02 Georgia, serif;
+     letter-spacing: -0.035em }
+h2 { font-size: 1.48em; line-height: 1.15; margin: 2.4em 0 0.65em; color: var(--ink) }
+p { margin: 0 0 1.1em; text-wrap: pretty; orphans: 3; widows: 3 }
+header + p { font-size: 1.12em; line-height: 1.53 }
+a { color: var(--link); text-underline-offset: 0.16em; text-decoration-thickness: 1px }
+a:hover { color: var(--accent) }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 0.15rem }
+blockquote {
+  margin: 1.9em 0; padding: 1em 1.1em; background: var(--wash);
+  border-left: 3px solid var(--link); font-size: 1.11em; line-height: 1.4;
+  break-inside: avoid;
+}
+blockquote p { margin: 0 }
+nav { font: 0.9rem/1.55 var(--sans); border-block: 1px solid var(--hair); padding: 0.9rem 0 }
+nav ol { margin: 0; padding-left: 1.9rem; list-style: decimal-leading-zero }
+nav li { margin: 0.14rem 0; padding-left: 0.28rem }
+nav li::marker { color: var(--accent); font-variant-numeric: tabular-nums }
+math { font-family: "STIX Two Math", "Cambria Math", "Latin Modern Math", math, serif }
+math[display="block"] { display: block math; text-align: center; margin: 1.3em 0;
+  overflow-x: auto; padding: 0.25em 0; font-size: 1.11em; break-inside: avoid }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--hair);
+  font: 0.9rem var(--sans) }
+@media (max-width: 28rem) {
+  main { padding: 2.25rem 1rem 3rem }
+  math[display="block"] { font-size: min(1.06em, 4.4vw) }
+}
+@media print {
+  :root { --ink: #000; --paper: white; --link: #134a49; --quiet: #444; --wash: white }
+  main { padding: 0; max-width: none }
+  body { font-size: 11pt; line-height: 1.45 }
+  nav, footer { display: none }
+  h1 { font-size: 29pt }
+  h2 { margin-top: 1.6em; font-size: 15pt }
+  a { text-decoration: none }
+}
+</style>
+</head>
+<body>
+<main id="start">
+<header>
+<p>Arithmetic quantum mechanics · 29 December 2026</p>
+<h1>Arithmetic from interference</h1>
+</header>
+<p>Imagine four laboratories. An observer can borrow a copy of a prepared
+state from each lab and return the copies in cyclic order. The observer
+has no shared names for the outcomes. Each lab can recalibrate its own
+equipment. What can anybody learn about the world they share?</p>
+<p>The <a href="../proposal/Arithmetic-from-interference.pdf#page=16">proposal</a> poses
+a puzzle. Two candidate worlds can agree on each group of three labs,
+yet require incompatible recalibrations when the fourth joins. The
+proposal's examples use the extra comparison to distinguish curves.
+Changing which laboratory roles are remembered can change the answer.
+These are exploratory examples. The general reconstruction problem is open.</p>
+<blockquote>
+<p>Which arithmetic objects can an observer recover from the comparisons
+alone? In the other direction, which physical experiments does that
+arithmetic allow?</p>
+</blockquote>
+<nav aria-label="Contents">
+<ol>
+<li><a href="#recover-the-maps">Recover the maps</a></li>
+<li><a href="#ask-what-a-laboratory-can-do">Ask what a laboratory can do</a></li>
+<li><a href="#cut-the-experiment-open">Cut the experiment open</a></li>
+<li><a href="#put-the-places-together">Put the places together</a></li>
+<li><a href="#explain-a-positive-norm">Explain a positive norm</a></li>
+</ol>
+</nav>
+<h2 id="recover-the-maps">Recover the maps</h2>
+<p>First specify what a laboratory can prepare, connect, repeat and read.
+Fix these rules before selecting the space to recover. Giving each
+device a button labelled by an arithmetic map would disclose the answer
+in the description of the experiment.</p>
+<p>Call the experiments over a space <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>X</mi></math> its probes <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>E</mi><mo>(</mo><mi>X</mi><mo>)</mo></math>. A map of spaces
+should let an observer pull a probe back along the map. This reverses
+the arrow.</p>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mi>X</mi><mo>⟶</mo><mi>Y</mi><mspace width="2em"></mspace><mi>E</mi><mo>(</mo><mi>Y</mi><mo>)</mo><mo>⟶</mo><mi>E</mi><mo>(</mo><mi>X</mi><mo>)</mo></math>
+<p>The difficult direction starts with a comparison of probes. When does it
+come from a map? Could several maps give the same comparison? A compelling
+answer would describe all the ambiguity and explain how two successive
+comparisons compose. <a href="../research/phases/01-foundations/README.md">P01</a>
+asks for that recognition principle. <a href="../research/phases/02-rings/README.md">P02</a>
+tests it on all finite rings, even those with nilpotents.
+<a href="../research/phases/03-geometry/README.md">P03</a> asks what survives changes
+of equations, passage to covers and variation in families.</p>
+<h2 id="ask-what-a-laboratory-can-do">Ask what a laboratory can do</h2>
+<p>Suppose a proposed correspondence gives a linear map between experiments.
+Can the laboratory carry it out every time? If the operator must be scaled
+to describe a successful outcome, its scale determines how often that
+outcome occurs. Ignoring the scale may change the prediction for a
+composite operation.</p>
+<p><a href="../research/phases/04-physics/README.md">P04</a> asks for measurable
+consequences, resource costs and limits on what local observers can see.
+<a href="../research/phases/05-absolute/README.md">P05</a> asks which operations make
+sense across different choices of arithmetic, and which comparison axioms
+are needed to justify them. Together they ask what extra control, if any,
+a proposed physical implementation uses.</p>
+<h2 id="cut-the-experiment-open">Cut the experiment open</h2>
+<p>A closed experiment gives a number. Try leaving some wires open and
+allowing different ways to fill the gap. If <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>a</mi></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>b</mi></math> are two fillings,
+reverse one, join them and read the closed experiment with a rule <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>W</mi></math>.
+A candidate pairing is</p>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mi>B</mi><mo>(</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo>)</mo><mo>=</mo><mi>W</mi><mo>(</mo><msup><mi>a</mi><mo>†</mo></msup><mi>b</mi><mo>)</mo><mo>.</mo></math>
+<p>Can this be a physical inner product after we identify fillings whose
+difference has zero norm? Can it retain distinct modes even when they
+give the same reading? For a curve of genus <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>g</mi></math>, the ambition is to
+find the primitive space of dimension <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>2</mn><mi>g</mi></math> and the maps acting on it
+before using point counts to check the answer.</p>
+<p>Three groups of questions meet here. <a href="../research/phases/06-motives/README.md">P06</a>
+seeks the space and its correspondences.
+<a href="../research/phases/07-graded/README.md">P07</a> asks where the alternating
+signs in a graded trace come from.
+<a href="../research/phases/08-purity/README.md">P08</a> seeks a positive pairing that
+explains the arithmetic constraint on the sizes of Frobenius eigenvalues.
+The three constructions must be compared on the open wires. Agreement
+after closing them could hide the missing modes.</p>
+<h2 id="put-the-places-together">Put the places together</h2>
+<p>A collection of local descriptions still leaves a question about how
+they fit together. <a href="../research/phases/09-adelic/README.md">P09</a> seeks
+the global field in joint experiments.
+<a href="../research/phases/10-descent/README.md">P10</a> asks whether locally
+possible preparations can come from one global preparation. What
+observable would reveal an obstruction?</p>
+<p><a href="../research/phases/11-reciprocity/README.md">P11</a> asks for two independent
+ways of propagating probes. One uses transport through covers. The other
+modifies a configuration at selected places. The test is agreement for
+linked probes, including what happens when two operations are composed.</p>
+<h2 id="explain-a-positive-norm">Explain a positive norm</h2>
+<p>There are two routes to compare. <a href="../research/phases/12-analytic/README.md">P12</a>
+starts with local operations and asks for a norm that gives the arithmetic
+explicit formula, including the terms at infinity. Its definition cannot
+consult a list of zeros. <a href="../research/phases/13-transfer/README.md">P13</a>
+starts with precisely stated analytic results and asks what positivity,
+multiplicity and dynamics actually follow, and what transfers to other
+families. The <a href="../PLAN.md#2026-rh-results-supersede-the-original-framing">2026 source update</a>
+explains the change of objective since the proposal.</p>
+<p>If the two routes meet, they should agree on a common space of tests,
+with the same signs, weights and domains. <strong>All thirteen targets remain
+open.</strong> Use the <a href="../research/README.md">register</a> to distinguish proposed
+arguments from reviewed results and the <a href="../PLAN.md#current-handoff">handoff</a>
+to find the next decisive checks.</p>
+<footer><a href="#start">Back to the beginning</a></footer>
+</main>
+</body>
+</html>
