@@ -133,3 +133,46 @@ dimension function.
   Lemma 41.4 [0BFI](https://stacks.math.columbia.edu/tag/0BFI)
   pp. 83–84 identifies V3 with the degree of the corresponding
   iterated first Chern class operations on proper schemes.
+
+## Integer trace without cohomological eigenvalues
+
+**External inputs.** Retrieved, read and hashed locally on 29 December
+2026. No positivity result on an abelian variety, zeta theorem, Tate
+module or cohomological realization of the primitive responses enters
+P08.9.
+
+- **V6.** Stacks Project, V above, Lemma 29.1
+  [0BED](https://stacks.math.columbia.edu/tag/0BED) p. 55. For
+  quasi-coherent modules on quasi-compact schemes with affine diagonal
+  over a field the cohomology of their external product is the graded
+  tensor product of the cohomologies. P08.9 uses line bundles on proper
+  products of curves to multiply Euler polynomials in disjoint variables.
+- **J1.** J. S. Milne, [Jacobian Varieties](https://www.jmilne.org/math/xnotes/JVs.pdf),
+  corrected author text of 12 June 2021, SHA-256
+  `36c3f09c7462dbbd4ae1f8b81a02bd9ff84f03c5a346351d7d5d78fc3f173486`.
+  Theorems 1.1–2 pp. 2–3, Proposition 2.1 pp. 5–6 and the definition of
+  $f^P$ on p. 6. A complete nonsingular curve with a rational point
+  has a Jacobian $J$ of dimension $g$ and a universal normalized line
+  $M_P$ on $C\times J$. A line on $C\times T$ trivial on both axes
+  for a connected pointed scheme $T$ pulls back from $M_P$ by
+  $1\times b$ for a unique pointed map $b:T\to J$. In P08.9,
+  $T=C$ over the algebraic closure.
+- **J2.** Same author text, §6 pp. 19 and 21–24, in particular the
+  definition of $L_0(\Theta)$ p. 21, Lemma 6.8(b) pp. 22–23 and
+  Summary 6.11 p. 24. For $g>0$ the universal line is obtained by
+  pulling a line on $J\times J$ back by $f^P\times(-1)_J$.
+  The line on the product is the addition pullback of a theta line
+  divided by its two separate pullbacks. This supplies triviality on
+  the two axes. The inversion is retained on the second map in P08.9.
+  The proof only needs existence of this extension. No choice of its
+  theta translate, matrix or eigenvalues is used in the apparatus.
+- **A1.** J. S. Milne, [Abelian Varieties](https://www.jmilne.org/math/xnotes/AVs.pdf),
+  corrected author text of 2 January 2022, SHA-256
+  `bffdf81c57c77420b5454b31270007989d12f332abea62424be15c424079fc7c`.
+  Conventions and §1 pp. 2–3, Theorem 6.1 p. 8. An abelian variety
+  is complete. A line on three complete pointed varieties trivial on
+  all three coordinate faces is trivial. Use the theorem with three
+  copies of $J$, then pull back the resulting addition law to $C^n$.
+  This imports the theorem as stated. The author's proof refers out
+  for the curve case. No independent proof of that source theorem
+  or formal replay is claimed.

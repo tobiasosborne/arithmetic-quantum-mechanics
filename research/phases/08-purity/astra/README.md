@@ -159,3 +159,21 @@ adjoint laws and $F_D X=(\sigma X)F_C$ on geometric arrows. No
 semisimplicity input. Check carefully the two uses of flat push-pull
 and the sign for a single cycle. Integer trace of minimal projections
 is the next unresolved implication.
+
+## 17:06 UTC · Integral trace bound
+
+P08.8 at `9ed3720cf27c87f0cdb65d75be1cee5751b70115`
+passed 27 shared tests and scoped links.
+[P08.9](integrality.md#p089--a-determinant-bound-from-two-weighted-sums--v1--proposed)
+v1 is **Proposed**, using P08.8, P08.3, V3, V6 and
+[Milne J1–2 and A1](sources.md#integer-trace-without-cohomological-eigenvalues).
+For every endomorphism, the trace exponential terminates in degree
+at most $2g$. Two weighted sums into $J\times J$ and the coefficient
+of a squarefree monomial select permutations. Each cycle gives one
+negative trace. Hence projection traces are positive integers and
+self-adjoint elements satisfy a polynomial of bounded degree. Check
+the sign and conventions of J2, the repeated-index pullback, the
+disjoint cycle factorization and the $k=0$ coefficient in ⟨1⟩6.
+No Tate theorem, Weil cohomology, positivity on a Jacobian or spectral
+data were used. Next convert projections to physical column probes and
+prove the fibre of choices simultaneously across towers.
