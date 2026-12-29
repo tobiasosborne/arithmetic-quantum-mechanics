@@ -2,7 +2,8 @@
 
 **Version 1 · 29 December 2026.** A port names a mathematical contract.
 Every port and every join below is a target. A matching name supplies no
-theorem. The [standing brief](BRIEF.md) applies throughout.
+theorem. The [standing brief](BRIEF.md) applies throughout. The
+[phase index](phases/README.md) links every provider and ledger.
 
 ## What crosses a boundary
 
@@ -13,7 +14,7 @@ and reconstruction are separate proof obligations. Specify any extra structure.
 | --- | --- | --- |
 | D.Law | A signature Σ, typed inputs and outputs, open diagrams A → B, gluing, parallel product, adjoints, refinements and closed readings W | Fix generators before the instance. Separate probabilities, complex amplitudes and any other scalar sort. List allowed preparations, copy access and calibrations. |
 | D.View | The restriction diagram of available tests and groupoids of compatible recalibrations | Specify marked roles, allowed permutations, phase and orientation, topology, precision and the action on all wires. Keep restriction maps and stabilizers. |
-| D.Map | A comparison of theories on objects and operations with structural isomorphisms and all preserved readings | For a space arrow f from X to Y, the probe pullback f* takes E(Y) to E(X). A ring arrow R → S induces Spec S → Spec R. Record separately any covariant action of correspondences. |
+| D.Map | A comparison of theories on objects and operations with structural isomorphisms and a specified list of preserved readings | For a space arrow f from X to Y, the probe pullback f* takes E(Y) to E(X). A ring arrow R → S induces Spec S → Spec R. Distinguish directed substitutions from invertible recalibrations and from covariant actions of correspondences. |
 | D.Cut | At boundary b, fillings in the linear span of histories from the unit to b, together with a rule for closure | With inner products linear in slot two, test B(a,c) = W(a†c). Declare a trace radical, Gram null space and physical quotient separately. |
 | D.Place | Refinement systems, local topologies and comparison data across places | Declare lattice, character and measure conventions, permitted cross-place access and limits. A finite list of quotients carries no implicit global diagonal. |
 | D.Factors | A family, local factors, bad places, normalizations, completion, involution and test domains | Specify which fields exist in the input. Mark unknown continuations, polar terms and zero information. For geometric weights w state the Frobenius convention before scaling by q^(−w/2). |
@@ -141,3 +142,40 @@ conclusion through an adapter, a weakened spelling or a later join is still
 circular. Factor out a common definition or prove one direction independently.
 The graph is a declaration check. Only a mathematical review can decide that
 the declarations tell the whole story.
+
+## Opening adapters
+
+The [ledgers](phases/README.md) at `b60c807653748f7679210fdfd52aadca1cd0c108`
+already use several distinct signatures. These are the first missing
+comparisons at that snapshot. Each row describes an obligation, with
+no assertion that the conversion exists or that the draft is correct.
+Keep an enriched apparatus in a separate proposed port until its cost
+or equivalence is proved.
+
+| Phase | Earliest boundary to resolve before substitution |
+| --- | --- |
+| P01 | Realize the draft's displacement controls, equality of records and common refinements using anonymous readings. Specify which observables a noninjective substitution can preserve. |
+| P02 | Convert anchored projector cycles to a chart-independent directional law. Show which doubled-register displacements P01 can actually use. A chosen anchor needs a gauge-independence test. |
+| P03 | Relate the proposed three-measurement product law to the four-role pencil. Supply a compiler or identify the extra operations and retained markings. No inference about one vocabulary follows from the other alone. |
+| P04 | Convert a restriction diagram of local matches to actions on one common tensor product before testing code coherences. Bound the calibration and localization costs of the conversion. |
+| P05 | Compare covariance on all preparations with what sparse supplied preparations enforce. Separate changing a laboratory, padding a carrier and extending the scalar ring. |
+| P06 | Compare all-context nullity with the positive state radical on the chosen cuts, including new closings after extension of the base. Show that the geometric arrows provide the required tests. |
+| P07 | Realize the local ordered-cut and exchange operations in the supplied apparatus. Identify actual divisor histories with the chain construction, retaining the support labels needed for the comparison. |
+| P08 | Account for the cycle predicates, translations, filters, control and heralding of the proposed `P08.code@1` experiment. Supply their implementation and a multiplicity-sensitive comparison to the original cut. |
+| P09 | Extract the proposed oriented topological displacement roles, multiplication and global joint access from unlabeled refinements. Identify the topology of the limit and any required extra comparison. |
+| P10 | Realize local points, chosen cochains and a pointed phase reference in the accessible experiments. A calculation given these data still needs the observable comparison and descent of choices. |
+| P11 | Supply access to marked word traces and the topology of transport. Identify what a semisimplification loses before comparing with the independent weighted modification action. |
+| P12 | Derive the oriented local, archimedean and polar inputs from the local operations. Match the log-scale domain to the unshifted Mellin tests, including all boundary conditions. |
+| P13 | Match each checked analytic theorem to the divisor model with explicit summability, end conditions and finite omissions. Keep signed orders where poles are possible. A quotient obtained this way still needs comparison with P12. |
+
+### Following an open assumption
+
+A claim using P06's chart field must identify which part of P03 geometry
+supplies it. For a finite thickening, follow that application to P02 and
+include its unresolved readout and refinement assumptions too. At
+`J.cut@1`, the full conditional graph also reaches P07's P05 comparison
+and the independent P08 law. It reaches neither `J.transfer@1` nor P13.
+These are possible dependencies of the full application. Record only the
+actual projections used by a narrower lemma and justify any discharge.
+Amend the assumption list whenever a proof adds a local premise beyond
+the graph. A declaration cannot verify an unwritten mathematical dependency.

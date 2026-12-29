@@ -10,8 +10,9 @@ convenient subclass and call the phase finished. You may change the approach.
 One persistent GPT-6.3 Astra prover owns each phase. Work only in
 `research/phases/NN-slug/astra/`. The card one level up belongs to the programme.
 Keep the other phases, root files, register, handoff, proposal and archive untouched.
-Read the root instructions, your card, `research/INTERFACES.md` and
-`research/PROGRAMME.md`. Check the current handoff for assignments. Start your
+Read the [root instructions](../AGENTS.md), your [card](phases/README.md),
+the [interfaces](INTERFACES.md) and [programme](PROGRAMME.md).
+Check the [handoff](../PLAN.md#current-handoff) for assignments. Start your
 ledger **before extended reading**. If it exists, resume from it.
 
 1. Create `astra/README.md` in your phase with UTC date and time, phase ID,
@@ -61,7 +62,8 @@ assumption list, laws, adapters and failure test. Keep explicit what is supplied
 recovered, independently certified and still conjectural. Keep a change of
 vocabulary, a new oracle or a changed equivalence visible in a new contract.
 
-Use **Lamport notation for every proof**, including obstructions and adapters.
+Use [Lamport notation](../notes/formalisation.md#lamport-proofs) for
+**every proof**, including obstructions and adapters.
 Begin with a named statement, **Inputs.** with types and quantifiers, and
 **Output.** with the exact conclusion. Each numbered assertion has one
 checkable job. Its **Proof.** line cites earlier steps or named inputs, or
@@ -72,7 +74,7 @@ discharged hypotheses. Name constants and uniformity, projections, domains,
 topologies and order of limits. Expand every nontrivial inference.
 
 Keep proposed proofs, source records, open questions and diagnostics visibly
-separate. For each external step read the actual source and give a link,
+separate. For each external step read a local copy of the primary source and give a link,
 version or hash, theorem and page or exact declaration, plus the dictionary
 and verification of its hypotheses. Record what you read, what you ran and
 what others report separately. Memory, abstracts, tool summaries and citations
