@@ -310,3 +310,17 @@ $y^2=x^3-x$ in characteristic three. Translation in $x$ and its reversal
 should give an open formula for Frobenius. The quarter-turn defined
 over the quadratic extension should force two modes even when the
 extended update is scalar. Check all identities before using this lead.
+
+## 2026-12-29 · 17:32 UTC · Diagnostic only
+
+P06.17 at `f1ac4d0` passed 27 shared tests.
+[Exchange diagnostic](check_exchange.py) can be replayed with
+`python3 -B research/phases/06-motives/astra/check_exchange.py -v`.
+Four checks passed. The carrier label computation is exact on the
+127 basis inputs through 64 pairs. The remaining checks simulate
+the entire signed permutation and its inverse, rejection for too few
+labels, a rounded two-mode operation and a repeated scalar update
+including the sign, retaining work errors. The floating checks compare
+the tested vectors only and have no standing as general proofs.
+Next verify the characteristic-three example and the automorphism
+obstruction using an integral argument.
