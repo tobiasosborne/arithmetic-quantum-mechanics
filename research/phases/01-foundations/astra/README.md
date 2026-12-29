@@ -88,3 +88,18 @@ the matching current snapshot `500a657`. The updated shared interface
 also requests a physical compilation of the displacement resource from
 anonymous readings. Plan a separate fixed-preparations adapter with its
 access assumptions and costs after the descent proof.
+
+**P01.3 v1 · [Global comparison theorem](duality.md#global-comparison-theorem).**
+Proposed local proof using P01.1, P01.4, P01.6, P01.2 at `6c5a3e0`
+and sources G0–G5. All small schemes, all arrows, natural transformations
+on lab assignments, equivalence and triangle identities. Includes
+automorphisms, relative points, arbitrary presentations and descent
+of joint open experiments. Strict finest-to-finest readings are excluded
+by P01.5. The comparison category is specified by local records,
+with the natural-transformation description proved afterwards.
+
+2026-12-29 17:04 UTC. At P01.2 all 26 tests and the complete workflow
+check passed. Next prove base change and witness-preserving span composition,
+then strengthen the inverse to use only anonymous preparations and fixed
+copy comparisons. The requested trace and spectrum separation remains
+a distinct problem.
