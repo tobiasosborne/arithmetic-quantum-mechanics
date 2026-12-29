@@ -8,6 +8,11 @@ import re
 import sys
 from urllib.parse import unquote, urlsplit
 
+if __package__:
+    from .check_links import anchors, destinations
+else:
+    from check_links import anchors, destinations
+
 ROOT = Path(__file__).resolve().parents[1]
 PHASES = {
     f"P{n:02}": f"{n:02}-{name}"
@@ -40,7 +45,7 @@ def parse_contracts(source):
         raise ValueError("expected phase and join contracts blocks")
     graph = {}
     owners = set()
-    for is_join, block in enumerate(blocks):
+    for is_join, block in zip((False, True), blocks):
         for line in block.strip().splitlines():
             match = re.fullmatch(rf"({PORT}) : (?:({TYPE}) -> )?({TYPE}) \| (.+)", line)
             if not match:
@@ -106,9 +111,8 @@ def assumptions(graph):
 
 
 def check_links(root, file, source):
-    """Check relative inline links and simple section anchors in programme Markdown."""
-    visible = re.sub(r"^```.*?^```$|`[^`\n]*`", "", source, flags=re.M | re.S)
-    for link in re.findall(r"\]\(([^)]+)\)", visible):
+    """Resolve local programme links using the notebook's Markdown conventions."""
+    for link in destinations(source):
         url = urlsplit(link)
         if url.scheme in {"http", "https"} and url.netloc:
             continue
@@ -116,10 +120,29 @@ def check_links(root, file, source):
         if url.scheme or url.netloc or not target.is_relative_to(root) or not target.is_file():
             raise ValueError(f"{file} broken local link {link!r}")
         if url.fragment and target.suffix == ".md":
-            headings = re.findall(r"^#+ (.+)$", target.read_text(encoding="utf-8"), re.M)
-            anchors = {re.sub(r"[^\w -]", "", h.lower()).replace(" ", "-") for h in headings}
-            if unquote(url.fragment) not in anchors:
+            if unquote(url.fragment) not in anchors(target.read_text(encoding="utf-8")):
                 raise ValueError(f"{file} missing section {link!r}")
+
+
+def check_card(card, contract, graph):
+    phase = contract.owner
+    slug = PHASES[phase]
+    if not card.startswith(f"# {phase} · ") or f"`research/phases/{slug}/astra/`" not in card:
+        raise ValueError(f"{phase} wrong card identity or write scope")
+    expected = {
+        "Export": f"`{contract.name} : {contract.domain} -> {contract.output}`",
+        "Assume": ", ".join(f"`{p} : {kind}`" for p, kind in contract.imports.items()) or "none",
+        "Later joins": ", ".join(f"`{j}`" for j, v in graph.items()
+                                 if v.owner in JOINS and contract.name in v.imports),
+    }
+    for field, value in expected.items():
+        declarations = re.findall(rf"^\*\*{field}\*\* (.*)$", card, re.M)
+        if declarations != [value]:
+            raise ValueError(f"{phase} incompatible {field}, expected {value}")
+    for field in ("Inputs", "Output", "Arrows and equivalence", "First question",
+                  "Adapter", "Obstruction", "Composition"):
+        if not re.search(rf"^\*\*{field}\.\*\* \S", card, re.M):
+            raise ValueError(f"{phase} missing {field} field")
 
 
 def check(root=ROOT):
@@ -152,23 +175,7 @@ def check(root=ROOT):
         rows = [r for r in docs[index].splitlines() if r.startswith(f"| {phase} |")]
         if len(rows) != 1 or any(f"]({slug}/{s}README.md)" not in rows[0] for s in ("", "astra/")):
             raise ValueError(f"{phase} missing or misdirected card or ledger in phase index")
-        card = docs[cards[phase]]
-        if not card.startswith(f"# {phase} · ") or f"`research/phases/{slug}/astra/`" not in card:
-            raise ValueError(f"{phase} wrong card identity or write scope")
-        expected = {
-            "Export": f"`{name} : {c.domain} -> {c.output}`",
-            "Assume": ", ".join(f"`{p} : {kind}`" for p, kind in c.imports.items()) or "none",
-            "Later joins": ", ".join(f"`{j}`" for j, v in graph.items()
-                                     if v.owner in JOINS and name in v.imports),
-        }
-        for field, value in expected.items():
-            declarations = re.findall(rf"^\*\*{field}\*\* (.*)$", card, re.M)
-            if declarations != [value]:
-                raise ValueError(f"{phase} incompatible {field}, expected {value}")
-        for field in ("Inputs", "Output", "Arrows and equivalence", "First question",
-                      "Adapter", "Obstruction", "Composition"):
-            if not re.search(rf"^\*\*{field}\.\*\* \S", card, re.M):
-                raise ValueError(f"{phase} missing {field} field")
+        check_card(docs[cards[phase]], c, graph)
     return graph, closure
 
 
