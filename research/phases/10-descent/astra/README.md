@@ -245,3 +245,25 @@ and the amplitude versus probability distinction in review. Next
 prove interpolation for every finite quotient and compatibility of
 twisted lifts. Modification matching and recovery of marked actions
 from raw experiments remain open.
+
+## 2026-12-29 · 17:13 UTC · Framed section criterion
+
+P10.9, P10.13 and P10.14 pinned at `c59997d`.
+**P10.10 v1 · Proposed.** [Framed interpolation](sections.md#p1010--framed-interpolation).
+Depends on P10.8 (2ea9ba4), P10.9 (c59997d, operational translation),
+E1–2 in the note, following Harari–Stix D4. On any connected
+separated finite-type scheme over either kind of global field and
+for a fixed adele, matching all finite constant quotient torsors is
+equivalent to a single continuous section with all relative local
+transporters. Describes the full groupoid of finite-cover functors
+over the base, including its automorphisms when local frames are
+forgotten. Compactness here concerns the framed witnesses. There is
+no claim of a finite bound on the tower or a point from the section.
+
+**Next.** The automorphism correction in P10.10 ⟨1⟩4 need not preserve
+chosen Brauer-compatible lifts. Use it only to produce a reference
+section. Build its relative torsors independently and take a new limit
+of Brauer-admissible frames. Check all maps to covers and towers.
+Audit ⟨1⟩1 and ⟨1⟩6 in review, in particular the choice of paths and
+the prohibition on replacing the local scheme fundamental group by
+an unproved fibre product.
