@@ -359,3 +359,16 @@ use only local data. They are auxiliary markings. Keeping their
 readings restricts the allowed arrow groupoid. Next prove directed
 comparisons without requiring the markings to be preserved, and
 test the resulting inverse on the S1 family.
+
+## 2026-12-29 · 17:22 UTC · Directed comparisons
+
+**P09.15 v1 · Proposed.** [Arrow theorem](arrows.md#directed-comparison-test).
+Uses P09.1 `f08e495`, P09.4 `c021705`, P09.10 `7802db2`,
+P09.11 `2c57a1b`, P09.12 `e941c55`, P09.13 `7754df1`
+and P09.14 `b0c67e5`. Additive substitutions with transpose,
+frame, scalar intertwining and perfect-response preservation give
+all field embeddings modulo target-field scales. The full scale
+composition, stricter contrast and box markings, and existence of a
+contrast extension for one arrow are explicit. No physical channel
+asserted. Next test an actual collision and the impossibility of
+countably many sharp queries under an unknown scale.
