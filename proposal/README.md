@@ -14,13 +14,15 @@ See the [TeX source](programme/main.tex) and [29 source records](SOURCES.md).
 ## The RH objective on page 13 is superseded
 
 On 29 December 2026 the project owner authorised use of recent advances,
-including the Riemann hypothesis (RH). [Clay's 23 December update](https://www.claymath.org/news/millennium-prize-problems-update-2/)
+including the Riemann hypothesis (RH). Proving classical RH is no longer
+a programme target. [Clay's 23 December update](https://www.claymath.org/news/millennium-prize-problems-update-2/)
 records Levent Alpöge's 20 November announcement of a formally verified
 proof of RH. It describes ongoing evaluation.
 
 The [community Lean declarations](https://github.com/leanprover-community/riemann-hypothesis/blob/cd181234705059a5719c24808d66945e79a23cab/src/Main.lean#L8-L26)
-include Mathlib's RH. For any Dirichlet character, every zero of its
-L-function with 0 < Re s < 1 has Re s = 1/2.
+include Mathlib's RH and [the statement](https://github.com/leanprover-community/riemann-hypothesis/blob/cd181234705059a5719c24808d66945e79a23cab/src/Statements.lean#L14-L16)
+that for every Dirichlet character, each zero of its L-function with
+0 < Re s < 1 has Re s = 1/2.
 [Andrew Sutherland's MIT record](https://math.mit.edu/~drew/erh/index.html)
 reports checks of a separate development, `openai/math` at `0a7d702ba75d`,
 including [RH](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Main.lean#L23-L25)
@@ -31,7 +33,7 @@ and published checks without rerunning Lean.
 without using the zeros or assuming positivity?
 [P12](../research/phases/12-analytic/astra/README.md) asks for that construction.
 [P13](../research/phases/13-transfer/astra/README.md) studies what transfers
-from each [precisely stated source](../research/phases/13-transfer/astra/sources.md).
+from each theorem in its [proposed source audit](../research/phases/13-transfer/astra/sources.md).
 
 ## Integrity and diagnostics
 
@@ -47,10 +49,11 @@ only the path of the original `README.md` to `READING-GUIDE.md`. All 72
 experiment files also matched the separate ZIP. The ten suites reproduced
 28 transcripts. The replay checks finite computations only.
 
-At import, all 29 source hashes matched the saved response bodies, which
-are omitted here. A clean TeX rebuild matched the original text and all
-18 pages rendered at 150 dpi. Only timestamps and the PDF cross-reference
-stream differed. The original PDF is preserved byte for byte.
+All 29 references agree by page and URL across the guide, TeX and PDF.
+At import, the source hashes matched the saved response bodies, which are
+omitted here. A clean TeX rebuild matched the text and all 18 page images
+at 150 dpi. Only timestamps and the PDF cross-reference stream differed.
+The original PDF is preserved byte for byte.
 
 | Original distribution, omitted here | SHA-256 |
 | --- | --- |
