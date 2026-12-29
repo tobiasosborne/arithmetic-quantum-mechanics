@@ -133,3 +133,16 @@ isomorphisms conjugate the result.
 The first installed suite passed four tests at f10cf81. Next establish
 the composition law with intermediate calibration, including the
 countertest for unmatched frames and the exact success factor.
+### Coherence of the middle wire
+
+**P02.10–11 v1** · [Composition and sewing](07-composition.md),
+proposed. Dependencies P02.9 at 5b308ec with its pins, then P02.10 for
+P02.11. The displacement and doubled relations compose with one witness
+per pair. For individually maximal single-Kraus scalings the composite
+probability relative to a direct implementation is the inverse square
+of the index of the part of the second kernel hit by the first map.
+The arithmetic quotient has an inverse, while an unsynchronized pair
+can turn a split identity into rank one. The compatibility test includes
+loops, shared frame choices and coherent phases. Suite passed 20 tests
+at 5b308ec. Next classify deterministic channels and shared memory
+without assuming a single Kraus term.
