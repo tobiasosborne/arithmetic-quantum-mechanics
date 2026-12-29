@@ -315,3 +315,22 @@ group. Need a verified comparison of a geometric Brauer class with
 central extensions of the deck group and an operational construction
 of the prescribed torsor fibres. Review the quadratic character
 argument of P10.16 ⟨1⟩2 and idempotence in ⟨1⟩5. No signed review.
+
+## 2026-12-29 · 17:20 UTC · A stronger finite group
+
+P10.16 pinned at `2e392a0`. **P10.17 v1 · Proposed.**
+[Finite enlargement](envelope.md#p1017--a-finite-enlargement-with-no-small-or-solvable-images),
+no dependencies. The first wreath-product plan has been sharpened.
+An arbitrary prescribed finite group embeds into a finite perfect
+group with no nontrivial solvable or bounded-order image, for any
+preassigned bound. Every central extension splits. A repeated
+diagonal of a perfect alternating block lifts into a finite universal
+central extension by the explicit product calculation in ⟨1⟩4.
+
+**Next.** Realize this group by a free open in projective space,
+so that a generic projective line through a rational point stays in
+the open. Try to prove that all finite covers there are constant
+and the entire Brauer group is constant in both characteristics.
+The quotient should then retain constant Brauer group by the low-degree
+Hochschild–Serre sequence. Seek smooth proper realizations separately.
+Review the finite-kernel argument and the ordering of the block lifts.
