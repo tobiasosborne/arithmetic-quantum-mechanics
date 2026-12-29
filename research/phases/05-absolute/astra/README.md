@@ -285,3 +285,12 @@ The next step is effective descent of projection sectors, using dual
 bases and Hermitian forms, and the obstruction for the free charts.
 Then compare the smallest descent-closed positive calculus with a
 positive retraction condition that avoids losing real order.
+## 2026-12-29 17:26 UTC · Effective systems and sectors
+
+| Claim and proof | Dependencies | Proposed output | Boundary |
+| --- | --- | --- | --- |
+| [P05.20 v1](sectors.md#p0520--hermitian-descent-completion) | P05.19 at b784f85 and P05.11 at 104c739 | Descent completion of the projection charts is finite projective nonsingular Hermitian modules over the symmetric group algebras. Includes induction tensor, unitary overlaps, all maps and the exact smaller image. | Can lose definite positivity. A negative line is locally standard even over a field. |
+
+Shared suite and workflow pass at b784f85. Next glue the state-map calculus
+and prove what happens to positivity, including the split double as a
+universal collapsing test and the need for positive reflection on covers.
