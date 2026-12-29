@@ -95,3 +95,7 @@ The [card](../README.md), [interface v1](../../../INTERFACES.md), [register](../
 ### P04.17 · Exact optimal loss and support tradeoff
 
 **2026-12-29 17:21 UTC.** [Optimal decoder v1](noise.md#proof). For arbitrary correlated shift and phase errors, the sum of maximum joint logical weights per syndrome equals both optimal squared worst-reference fidelity and one minus optimal reference trace error. For any erasure it equals the reciprocal of P04.16's order. Includes every error-pair test, flagged masks and asymmetric size bound. Depends on P04.16 `da6cf05` and P04.12 `de35bd0`. Next use bounded local checks on a connected family and check perturbative stability separately from exact correction.
+
+### P04.18 · Binary CSS image and converse
+
+**2026-12-29 17:24 UTC.** [Arithmetic incidence v1](css.md#proof). Every binary CSS check presentation arises from a fixed two-atom anonymous measurement rule with bounded local resources at bounded weights. The matrix commutation equation is exactly the descent requirement for the parity checks. Every gauge-invariant parity is a two-atom arithmetic comparison. Depends on P04.5 `e70f9ff`, P04.6 `ceae3c1`, P04.8 `5b2b203` and P04.16–17 `da6cf05`, `bdf6494`, optionally P04.10 `8922bc7`. Next realize the block isometry by exchange with explicitly priced control and failure branches.
