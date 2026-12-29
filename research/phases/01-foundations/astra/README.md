@@ -61,3 +61,15 @@ text locally and pinned [G0–G5](sources.md#g--geometry-conventions) for
 the algebraic dictionary, gluing and products. A new caveat for descent
 is that coherent scalar equality need not be local. The next proof must
 glue control assignments first and evaluate joint readings on them.
+
+**P01.6 v1 · [Recognizing refinements](refinement.md#refinement-and-descent-theorem).**
+Proposed local proof using P01.1, P01.4 and sources G0–G3 at
+`4d0fa3d`. Recovers basic refinements from three lookup conditions,
+effective descent of controls, arrows and ideals with finitely many
+spectators, and joint primitive closures. The scalar counterexample in
+⟨1⟩6 rules out gluing coherent values alone.
+
+2026-12-29 16:58 UTC. Source checkpoint passed 20 discovery tests. Next
+treat the complete overlap graph, cycle tests and full ambiguity of a
+presentation. Then derive comparisons from assignments to affine windows
+and prove their descent.
