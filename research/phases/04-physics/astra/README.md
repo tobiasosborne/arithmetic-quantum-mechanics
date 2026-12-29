@@ -63,3 +63,7 @@ The [card](../README.md), [interface v1](../../../INTERFACES.md), [register](../
 ### P04.10 · Connected curve distinction
 
 **2026-12-29 17:06 UTC.** [Frobenius descent v1](descent.md#proof). Every recovered loop gives a finite split-after-extension algebra with its maps and scalar squares, and an orientation line twisting a *fixed* cubic over a supplied odd field. At dimension four, $7$ versus $1$ points over $\mathbb F_3$ separate arbitrarily long rings with all bounded regions matched. The calibration field and cubic are choices prior to the world. Depends on P04.7 `8db8f05`, P04.8 `5b2b203`, P04.9 `11bde10` for traversal only. Next prove tight sample and depth costs for these rings.
+
+### P04.11 · Optimal raw costs on connected cycles
+
+**2026-12-29 17:09 UTC.** [Noisy call model v1](cost.md#proof). For the two curve counts, exact-order worst-case total and per-edge copy, parallel time and causal root time bounds, including the crossover from noiseless to independent slope errors. Lower bounds permit joint processing of all returned states. Upper bounds use only repeated tokens and site readout, no inter-call quantum memory or arithmetic labels. Fresh unlabelled samples give zero information. Depends on P04.10 `8922bc7`, P04.5 `e70f9ff` and P04.3 `da86c98`. Next separate *physical* privacy and coherent recovery from these calibration statements.
