@@ -267,3 +267,31 @@ of Brauer-admissible frames. Check all maps to covers and towers.
 Audit ⟨1⟩1 and ⟨1⟩6 in review, in particular the choice of paths and
 the prohibition on replacing the local scheme fundamental group by
 an unproved fibre product.
+
+## 2026-12-29 · 17:15 UTC · Simultaneous Brauer lifts
+
+P10.10 pinned at `b88d53f`. New proofs, both **Proposed**.
+
+- [P10.11 v1](coherence.md#p1011--the-full-system-of-admissible-frames)
+  uses P10.10 (b88d53f), P10.8 (2ea9ba4), P10.1 (b37419d),
+  P10.9 (c59997d, operational translation) and their cited sources.
+  For every connected separated finite-type scheme over either kind
+  of global field, ordinary étale–Brauer survival at a fixed adele
+  is equivalent to one framed section giving Brauer-compatible
+  lifts on *all* finite probes at *every* section-fixed element.
+  The proof presents the compact space of all such pairs by a new
+  inverse system, independently of the preliminary local choices.
+- [P10.15 v1](coherence.md#p1015--maximality-for-iterated-finite-étale-tests)
+  uses P10.11 in the same revision and P10.10 as above.
+  The functorial lift assignment is fixed by finite étale descent.
+  On connected inputs the first étale–Brauer step is already stable
+  under arbitrary iterations, taking intersections at limits.
+
+**Review and next.** Check actual cocycles versus classes in P10.11
+⟨1⟩4, projection of Brauer-admissible lifts in ⟨1⟩5, and the action
+on arbitrary pointed covers in ⟨1⟩7–9. No smoothness or compactness
+of the base scheme was used. Next address disconnected components,
+including the blind complex places, and then the explicit P10.12
+separation. Comparison to stronger homotopy or algebraic descent
+results still needs primary source checks. The exact point,
+probability and operational inverse questions remain.
