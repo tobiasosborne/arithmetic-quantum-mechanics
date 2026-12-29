@@ -70,3 +70,14 @@ at the first two commits. Next prove an independent spectator criterion,
 then classify graded positive families by evaluating a block with distinct
 labels. The key test is positivity of that coefficient block with all
 control indices present. The first typed ledger revision is f650a89.
+## 2026-12-29 16:50 UTC · Supported descent
+
+| Claim and proof | Dependencies | Proposed output | Boundary |
+| --- | --- | --- | --- |
+| [P05.2 v1, exact comparison criterion](support.md#p052--exact-comparison-criterion) | None | Under local unitary covariance, equality of supported readings and total mass extends uniquely to all sizes iff every dimension tail of the link graph is connected, uniformly over all arities. | Unbounded finite sizes, full support tests and charged lifts for coherent sums. |
+
+P05.1 is at d081e70. The P05 card and P04/P07 contracts are now installed
+and read. P05.2 gives the first decisive result, including a zero-versus-one
+instrument on a split tail. Next classify all compatible amplitudes and
+positive maps including coherent superpositions of different wire counts.
+Tests are run during commits when present. No claim has been reviewed.
