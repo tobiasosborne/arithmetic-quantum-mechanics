@@ -153,3 +153,20 @@ to bounded degree alone for finite groups. Over the integers even degree
 one can fail without a coefficient bound. Current time 17:05 UTC.
 Next give a smooth projective curve collision, then recover the actual
 reading-preserving regular comparisons and the infinite-base apparatus.
+
+**P03.9 · proposed.** [Smooth collision](collision.md#proof), steps
+1–6, source record C, P03.7 `8a71a82`, P03.8 `7ce8ad0`. In a
+fixed smooth dimension the whole finite-ring point functor up to
+natural isomorphism carries precisely the extension counts. The two
+smooth projective curves $y^2=x^3\pm x$ over the three-element field
+collide even with all jets, markings of the field and Frobenius.
+
+**Next attack · 17:08 UTC.** Infinite groups cannot use a uniform ray
+on the entire alphabet. Try a second, explicitly different apparatus:
+qubit rays on three anonymous address ports with persistent incidence,
+two-copy swap readings and a hidden rectangular multiplication phase.
+An unequal number of redundant rows and columns (two and three) should
+identify the roles from commutation of partial adjoints, and cancel a
+possible line-module ambiguity even over nonlocal rings by coprimality.
+Need to prove this without assuming a free rank-one corner. Then give
+affine descent, regular open comparisons, base change and pencil controls.

@@ -93,3 +93,23 @@ Same pinned local Stacks source and retrieval date as record A.
   Finite free sheaves and kernels of maps between them are coherent
   here. Use 0AG6(1) from A to twist such a kernel into a globally
   generated sheaf.
+
+## C · Smooth charts
+
+Same pinned local Stacks source and retrieval date as record A.
+
+* [01V7](https://stacks.math.columbia.edu/tag/01V7),
+  [02G1](https://stacks.math.columbia.edu/tag/02G1) and
+  [02G2](https://stacks.math.columbia.edu/tag/02G2),
+  [Morphisms, local standard presentations and dimension](https://github.com/stacks/stacks-project/blob/586f51c093142ccaf24ed4c9f1e85a2cf532451e/morphisms.tex#L7190-L7246).
+  Smoothness at a point over an affine base gives an affine neighbourhood
+  with a standard smooth presentation over that base. For a smooth
+  morphism the relative differential rank equals the dimension of
+  the fibre at the point.
+* [00T6](https://stacks.math.columbia.edu/tag/00T6),
+  [00T7](https://stacks.math.columbia.edu/tag/00T7) (1, 2, 5),
+  [Algebra, standard smooth algebras](https://github.com/stacks/stacks-project/blob/586f51c093142ccaf24ed4c9f1e85a2cf532451e/algebra.tex#L37263-L37365).
+  An invertible Jacobian minor for all the relations gives smoothness,
+  the remaining variables give a differential basis, and base change
+  preserves this presentation. These inputs identify the hypotheses
+  for the finite nilpotent lifting argument.
