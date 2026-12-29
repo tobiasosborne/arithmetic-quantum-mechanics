@@ -112,3 +112,15 @@ Stacks revision. No external files are included in the commit. The
 P03.3 commit passed four shared tests after they appeared. At 16:57 UTC
 the next steps are all-map comparison and an effective bound for (C).
 The groupoid of unpolarized comparisons is still open.
+
+**P03.5 · proposed.** [All regular maps](comparisons.md#proof),
+steps 1–9 and the resource assertion. Depends on P03.4 `4ab6030`
+and its section and Proj inputs. Fixed tests on finite lists of two-port
+phase rays recover exactly all maps in the opposite direction. Equality
+is by mixed products. The exact fibre at a fixed degree is generating
+lists of the corresponding twisted line. Changes of polarization give
+invertible comparisons. Neither width nor degree stays uniformly bounded.
+These are extra preparations in a declared comparison signature, not
+unitaries on the raw carriers. Next make the finite recognition algorithm
+explicit, then test natural transport on all finite local rings and
+prove the obstruction and positive replacement. 16:59 UTC.
