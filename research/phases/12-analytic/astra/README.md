@@ -69,3 +69,19 @@ updated handoff. Current proposal uses two real degrees of control
 This is extra access to be justified from the global comparisons.
 Next prove the two-dimensional response identity with a bound uniform
 in the vanishing reference strength. Sources committed at `689f825`.
+
+### 16:55 UTC · reflected identity
+
+- **P12.2 v1 · Proposed.** [Positive ray and contour](response.md),
+  ⟨1⟩1–8. Depends on P12.1 at `598a78c`. With a finite-growth entire
+  gluing G, the two-state experiment produces a positive measure.
+  The reflected pairing equals the full local formula without locating
+  any roots (step 7). The separate comparison (step 8) gives the order
+  at every root. Tails are uniform in reference strength. Reversing
+  derivative and reference limits can lose all mass. This is not yet a
+  positive formula for the reflected reading. Need to derive G and
+  remove the reflection by an independent test.
+
+P12.1 commit `598a78c` passed four repository tests and scoped diff
+check. Next recover true degeneracies and a unitary clock from the
+unreflected physical response, including every vanishing polar test.
