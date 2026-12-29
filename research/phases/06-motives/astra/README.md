@@ -42,6 +42,7 @@ Each note specifies its hypotheses, references, failures and adapter.
 | P06.3 | v1 · Centralizer, sharp power-test kernel and completeness certificate | P06.2 at `2f44064` | [Central updates](detectors.md#central-updates). Finite certificate conditional on independent dimension and equality tests. |
 | P06.4 | v1 · Effective finite local matrix comparisons | P06.matrix@1 at `8ee1108`, source A | [Finite local calculus](finite.md#finite-local-calculus). Every fixed stage, no general stopping claim. |
 | P06.5 | v1 · Intrinsic closing and finite projective interference | P06.4 at `0b3cf7c`, source C | [Closing theorem](closing.md#closing-theorem). Two ordered limits for proper schemes. Projective exact compiler, normalization explicit. |
+| P06.6 | v1 · Signed comparison equals the degree of the leading support intersection | P06.5 at `500a657`, sources C and K | [Leading support](leading.md#leading-support-theorem). Closed words, smooth proper including excess intersections. |
 
 ## 2026-12-29 · 16:47 UTC
 
@@ -127,3 +128,15 @@ finite procedure and a signed interference readout. Equality with degree
 of the leading support is the first missing implication. Review step 5
 of P06.5 on the graded presentation search and polynomial continuation
 to zero. Any physical comparison must keep the normalization in step 6.
+
+## 2026-12-29 · 17:03 UTC
+
+P06.5 at `500a657` passed 26 tests and the complete workflow check.
+[Source K](sources.md#k--support-and-product) and P06.6 identify the
+leading cycle of the local rank comparison. The proof uses the rational
+support filtration on the Grothendieck group. A single Tor module need
+not have zero-dimensional support. The *alternating* class has that
+filtration bound. Next construct the general open comparison functor,
+prove its exact kernel using complements, and check its tensor laws,
+shifts, duals, extensions and Frobenius. The physical sign problem
+remains independent.

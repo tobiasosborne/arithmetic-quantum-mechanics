@@ -95,3 +95,46 @@ The displayed SHA-256 values refer to that version.
 
 Read the indicated statements and surrounding arguments locally.
 No supplied basis of any of these groups is used.
+## K · Support and product
+
+The Stacks Project, 586f51c0, 24 December 2026.
+
+* [Derived Categories of Schemes](https://stacks.math.columbia.edu/download/perfect.pdf),
+  e2c08002ca2692fc38da0e7bc498e859bf37a1aebabaccef4baf8e8abeb880e7.
+  [Lemma 11.8](https://stacks.math.columbia.edu/tag/0FDC), p. 28,
+  [Lemma 38.1](https://stacks.math.columbia.edu/tag/0FDF), p. 98,
+  [Lemma 38.4](https://stacks.math.columbia.edu/tag/0FDI), p. 99 and
+  [Remark 38.6](https://stacks.math.columbia.edu/tag/0FDK), p. 101.
+  On Noetherian regular schemes bounded complexes with coherent
+  cohomology are perfect. The two Grothendieck groups agree, with
+  multiplication on perfect complexes by derived tensor. P06.6 ⟨1⟩2
+  uses this on smooth proper products. No global freeness assumption.
+* [Chow Homology and Chern Classes](https://stacks.math.columbia.edu/download/chow.pdf),
+  5e14be8e49e6e9a46fe18ace3ebf0f3c5b21fcdb5345045f298d9eb49e810251.
+  Over a field take the dimension function with value zero on the
+  base point. [Definition 10.2 through Lemma 10.4](https://stacks.math.columbia.edu/tag/02QX),
+  p. 19 and [Lemma 23.2](https://stacks.math.columbia.edu/tag/02S9),
+  pp. 39–40 identify the top support cycle by generic lengths, modulo
+  modules of smaller support. [Remarks 56.11–12](https://stacks.math.columbia.edu/tag/0FET),
+  pp. 136–137, [Proposition 57.1 and proof](https://stacks.math.columbia.edu/tag/0FEW),
+  pp. 137–138. The rational Chern character into Chow, capped with the
+  fundamental class for the identity immersion into a regular scheme,
+  is filtered by support dimension and on an integral structure sheaf
+  has that subscheme as its leading class. It is an isomorphism on
+  finite-dimensional quasi-compact regular schemes. Multiplication is
+  by composition of bivariant classes. [Lemma 62.2](https://stacks.math.columbia.edu/tag/0FC2),
+  p. 150 identifies that operation with ordinary intersection on smooth
+  equidimensional schemes. [Lemma 62.7](https://stacks.math.columbia.edu/tag/0FFF),
+  p. 152 also compares with the rational product of §58 when the
+  diagonal is affine. This is the comparison used in P06.6 ⟨1⟩2–3.
+* Same chapter, [Lemma 41.2](https://stacks.math.columbia.edu/tag/0AZ2),
+  p. 82 fixes degree with residue dimensions.
+  [Lemmas 61.1](https://stacks.math.columbia.edu/tag/0FBV), pp. 147–148,
+  and [61.5](https://stacks.math.columbia.edu/tag/0FBZ), p. 149,
+  give the exterior product and associativity over a field. In P06.6
+  ⟨1⟩4–5 all schemes being integrated are proper. The products of
+  subschemes can have more than one component.
+
+Checked these statements locally, including the filtration argument
+of Proposition 57.1. The source does not identify a laboratory or a
+positive form.
