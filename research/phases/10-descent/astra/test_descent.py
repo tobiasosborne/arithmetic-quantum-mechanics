@@ -92,5 +92,34 @@ class ScalarDiagnostics(TestCase):
                                  set(range(1, p)))
 
 
+
+class LinkedDiagnostics(TestCase):
+    def test_idle_reference_and_common_frame(self):
+        # F4 = F2[a] / (a^2 + a + 1), represented by coefficient bits.
+        def mul(x, y):
+            return ((x if y & 1 else 0)
+                    ^ (((x << 1) ^ (7 if x & 2 else 0)) if y & 2 else 0))
+
+        def group_product(g, h):
+            a, b, c = g
+            x, y, z = h
+            return a ^ x, b ^ y, c ^ z ^ mul(a, y)
+
+        def act(x, frame):
+            rho = (x, 0, mul(x, x))
+            sigma_inverse = (x, 0, 0)
+            return group_product(group_product(rho, frame), sigma_inverse)
+
+        frames = set(product(range(4), repeat=3))
+        solutions = []
+        for x in range(4):
+            self.assertEqual({act(x, t) for t in frames}, frames)
+            solutions.append({t for t in frames if act(x, t) == t})
+        self.assertEqual([len(s) for s in solutions], [64, 16, 16, 16])
+        self.assertEqual(solutions[1] & solutions[2], set())
+        # Omitting the idle leg only tests equality of the two outputs.
+        self.assertEqual(sum(act(1, t) == act(2, t) for t in frames), 16)
+
+
 if __name__ == "__main__":
     main()

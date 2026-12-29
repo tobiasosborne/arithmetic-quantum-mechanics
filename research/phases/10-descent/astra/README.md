@@ -219,3 +219,29 @@ P10.8 pinned at `2ea9ba4`. New targets, all **Open**.
 
 The global phase reading alone cannot supply simultaneous witnesses.
 Next construct the linked tester before using arithmetic compactness.
+
+## 2026-12-29 · 17:10 UTC · Linked transporter
+
+The plan at 3827f37 led to the following **Proposed** claims in one
+revision. No P11 matching law is imported.
+
+- [P10.9 v1](linked.md#p109--transporter-experiment), P10.3's
+  operational definition at 5084b4e. Exact joint-frame overlap and
+  witness probability for two finite actions. Includes the diagonal
+  invariant tensors needed at the P11 transport port, with an idle leg.
+- [P10.13 v1](linked.md#p1013--change-of-coefficient-group), P10.9
+  here. Maps of frames, lost lifts, normalized contractions and the
+  success factor for two successive changes.
+- [P10.14 v1](linked.md#p1014--wordwise-agreement-without-simultaneous-agreement),
+  P10.9 here. All single-word conjugacy tests can agree while two
+  linked legs fail. This is a finite marked-action result, with no
+  claim of an arithmetic example at this step.
+
+**Checks.** Five local diagnostics passed. At order four in the
+finite-field example, all three individual nonidentity actions fix
+16 of 64 frames, but the specified two share none. Omitting the
+reference leg would count 16 false positives. Check the right action
+and the amplitude versus probability distinction in review. Next
+prove interpolation for every finite quotient and compatibility of
+twisted lifts. Modification matching and recovery of marked actions
+from raw experiments remain open.
