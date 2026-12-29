@@ -37,6 +37,7 @@ Each note specifies its hypotheses, references, failures and adapter.
 | ID | Version and scope | Local premises | Proof and remaining boundary |
 | --- | --- | --- | --- |
 | P06.1 | v1 · Null gluing, saturation and descent | none | [Descent and saturation](null.md#p061--descent-and-saturation). Positive state form only under its sign hypothesis. No geometric compiler yet. |
+| P06.2 | v1 · Finite dagger realization iff positivity and termination | none | [Column construction](columns.md#the-criterion). Additive only. Establish P and E on the intended category. |
 
 ## 2026-12-29 · 16:47 UTC
 
@@ -52,3 +53,17 @@ can miss whole copies. Test whether a positive trace on all open
 correspondences fixes a smaller realization than its regular module.
 Investigate deriving integrality from high symmetric powers of projected
 curves via a line bundle on two Jacobians. This is a lead only.
+## 2026-12-29 · 16:50 UTC
+
+P06.1 committed as `b5a986f`. Read the installed [card](../README.md)
+at `8fef0da`. P06.2 now gives the entire fiber of trace-preserving
+additive realizations, without assuming finite rank. Its two tests remain
+to be proved geometrically. A multiplicity-one simple column can be built
+from composition and dagger alone, using the scalar in its minimal corner.
+No Frobenius spectrum enters this definition.
+
+Next prove the Frobenius centralizer and base-extension criteria. Aim for a
+finite certificate of fullness that needs no closed trace evaluation.
+A possible zero test for a divisor interface uses its ratio on two generic
+fibres, avoiding a named point or point list. This route remains unproved.
+Local tests still absent. All notes await independent review.
