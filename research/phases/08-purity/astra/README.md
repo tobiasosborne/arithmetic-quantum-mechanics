@@ -309,3 +309,20 @@ group-order metric of ⟨1⟩5. No microscopic identification or
 continuous adic embedding follows. Next compare the independent
 function-field local formula on the actual continuous test space,
 retaining periodic pole families.
+
+## 17:28 UTC · All finite Galois probes over curves
+
+P08.16 at `8c654290277c9d80e1ec44f381e83aaefca6c6c1`
+passed 27 tests and scoped links.
+[P08.17](covers.md#p0817--finite-galois-probes--v1--proposed)
+v1 is **Proposed**, using P08.5, P08.7–8, P08.10, P08.11 for costs
+and the listed sources. It extends the primitive cut to every supplied
+smooth finite Galois curve cover, allowing changing constants. Step
+⟨1⟩4 derives positive-delay local terms on inertia invariants. Step
+⟨1⟩5 proves the conductor law from the self-intersections, all higher
+jet lengths and the trivial probe. No external conductor or Artin
+theorem. Check both character inversions, the equal-time subtraction
+and the distinction between coefficient and scheme action on jets.
+Next supply the exact P12.13 tail certificate and mapping-torus
+comparison, including arbitrary finite monodromy and the effect of
+successive extensions.
