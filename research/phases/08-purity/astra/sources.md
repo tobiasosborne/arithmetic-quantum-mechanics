@@ -71,3 +71,17 @@ or proof replay are claimed.
   On smooth proper curves with scalar global functions, genus is
   $\dim H^1(\mathcal O)$, stable under field extension, and
   $\deg\Omega^1=2g-2$. P08.3 and P08.1 apply V1 first.
+
+- **CS4.** Lemmas 9.2 [01Y0](https://stacks.math.columbia.edu/tag/01Y0)
+  p. 23 and 9.8 [087T](https://stacks.math.columbia.edu/tag/087T)
+  p. 24. Kernels of maps of coherent modules on locally Noetherian schemes
+  are coherent. Closed pushforward realizes coherent modules as coherent
+  modules annihilated by the defining ideal. Used for finite presentations
+  on projective space in P08.3.
+- **V4.** Lemmas 12.6 [038X](https://stacks.math.columbia.edu/tag/038X)
+  pp. 26–27, 43.8 [0B8Y](https://stacks.math.columbia.edu/tag/0B8Y)
+  p. 93 and 45.6 [0BES](https://stacks.math.columbia.edu/tag/0BES)
+  p. 104. Smoothness gives geometric regularity, and closed points on
+  smooth integral curves over perfect fields have discrete valuation
+  local rings. Intersections on a scheme sum over its top-dimensional
+  components with generic lengths. Used in P08.3 and P08.1.

@@ -87,3 +87,22 @@ elimination. The test directory is still absent. The first staged
 whitespace check for P08.2 caught a trailing blank line, repaired before
 commit. Read the [programme](../../../PROGRAMME.md) as installed.
 Next prove P08.3 using the pinned [coherent sources](sources.md).
+
+## 16:55 UTC · Physical negative intersection
+
+P08.4 and its source record are pinned at
+`deb62a80d95f4ff2b875ad95268cef32f9aec410`.
+[P08.3](surface.md#p083--products-of-two-curves--v1--proposed)
+v1 is **Proposed**. It uses P08.2, P08.4 and CS1–4, V1–4, D1 and C1
+in [sources.md](sources.md#coherent-geometry). Steps ⟨1⟩1–3 project
+off both ruling classes by restrictions and tensor operations.
+Step ⟨1⟩4 places cohomology in degree one by an opposite-sign twist.
+Steps ⟨1⟩5–7 identify the additive cut with negative projected
+intersection on *all* pairs of smooth projective geometrically connected
+curves. The construction uses geometric presentations, coherent
+finite tests and a limit. Its algebraic null space is numerical
+triviality after projection. This is a correspondence space only.
+Review the independent preparation in P08.2 and the twist and projection
+here. P08.1 needs the graph calculation next, then full indexed cuts.
+The newly installed suite passed 11 tests. No result on classical RH,
+finite-field RH or the Hodge index inequality was used.
