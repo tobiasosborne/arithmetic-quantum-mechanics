@@ -213,3 +213,16 @@ and glue. Need to check the sources and prevent the syntax from testing
 negative predicates. This is independent of the P01 affine apparatus.
 Read the P01.1 definition at `28371cc` and the live P02/P06 ledgers
 for later conditional adapters only.
+
+**Refinement of the route · 17:16 UTC.** Stronger criterion found.
+Permit each input to acquire a witness over **any injective finite ring
+extension**, including a product. For an affine cover of the witness
+space this should be exactly module purity of the base map to the
+product of chart rings. Test a nonzero module element in a finite
+square-zero algebra. Conversely finite type algebras are separated by
+their finite local quotients. Pure extensions should lift specialisations
+by killing torsion over a local domain, then give universal effective
+epimorphisms into all schemes. This would remove any need for Artin
+approximation, a chosen bound on witnesses or a Noetherian target in
+the descent step. First missing argument: write and check the purity
+and universal descent proof.
