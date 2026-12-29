@@ -49,3 +49,19 @@ where a support label would be lost under closure.
 No shared tests installed at this stretch. Staged whitespace and committed
 snapshot checked under the common lock. All claims await different-model
 review. No interface change requested.
+## 2026-12-29 16:50 UTC · The missing open test
+
+Read the [phase card](../README.md) at `8fef0da`. P07.1 landed at
+`864b496`. The card adds explicit tests for homotopy, bad characteristic,
+adjoints and invisible pairs. Preserve the independent construction at
+`P07.graded@1` before attempting `J.cut@1`.
+
+| ID | Version and scope | Depends | Proof and status | Remaining obligation |
+| --- | --- | --- | --- | --- |
+| P07.2 | v1, arbitrary connected graded commutative and cocommutative cut laws over a characteristic-zero field | none, signed crossing specified | [Reconstruction from the proper cuts](cuts.md#p072--reconstruction-from-the-proper-cuts), Proposed | Realize the laws. Test for higher primitive charges. |
+
+The cut kernel gives the precise extra information needed beyond charge
+one in this class. The inverse uses a finite convolution polynomial in each
+charge. Adjoints and physical realization have not been assumed. No shared
+test directory yet. Next derive a contraction on all positive occupancies of
+exact pairs, then determine the conditions for equivariance and positivity.
