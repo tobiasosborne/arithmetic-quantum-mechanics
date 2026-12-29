@@ -91,7 +91,7 @@ The full programme and P11 contract have appeared and are read. Next
 rearrange the four groups of indices of a linear process, isolate the
 pairings that violate support, and test the surviving coefficient arrays
 for CP. Research comparisons downloaded to scratch carry no proof step.
-## 2026-12-29 16:54 UTC · Open process normal form
+## 2026-12-29 16:53 UTC · Open process normal form
 
 | Claim and proof | Dependencies | Proposed output | Boundary |
 | --- | --- | --- | --- |
@@ -101,3 +101,14 @@ Check the suffix convention in P05.4 ⟨1⟩6 on a mixed-charge example.
 Next exploit its principal submatrix to prove the CP criterion and
 separate positivity without external ancillas. Then prove an affine
 universal property with an explicit converse for the environmental gauge.
+## 2026-12-29 16:55 UTC · Sharp ancillary test
+
+| Claim and proof | Dependencies | Proposed output | Boundary |
+| --- | --- | --- | --- |
+| [P05.5 v1](positivity.md#p055--complete-positivity-dilation-and-a-sharp-finite-test) | P05.4 v1 at 3199bfc, P05.3 v1 at fa9e531 | CP iff all common-loss matrices are PSD. Exact rank test for k-positivity. The sharp worst-case ancilla bound over all inputs is the vacuum output dimension, at least one. | Sizes unbounded, normalization separate. |
+
+The first shared test run passed all 4 tests at 3199bfc. The next
+obligation is the full fibre of dilations and its universal property.
+Check whether the cyclic $S_r$-span of the coefficient columns gives the
+minimum environment multiplicities, and whether allowing projection
+sectors makes the minimum intrinsic.
