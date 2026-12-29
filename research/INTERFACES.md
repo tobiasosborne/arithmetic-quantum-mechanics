@@ -179,3 +179,25 @@ These are possible dependencies of the full application. Record only the
 actual projections used by a narrower lemma and justify any discharge.
 Amend the assumption list whenever a proof adds a local premise beyond
 the graph. A declaration cannot verify an unwritten mathematical dependency.
+
+### Checking a declaration
+
+Run these commands from the repository root.
+
+```sh
+python3 -B scripts/check_contracts.py
+python3 -B scripts/check_contracts.py --assumptions J.cut
+python3 -B scripts/check_contracts.py --assumptions P12
+python3 -B -m unittest discover -s tests
+```
+
+The [validator](../scripts/check_contracts.py) reads the two
+`contracts` blocks above and the corresponding card headers. It checks
+provider IDs, versions, declared output types, import cycles, separation
+of the independent constructions, integration coverage, required card
+fields and local links. Use a phase ID, join name or full versioned
+ID with `--assumptions` to see direct and additional transitive imports.
+All displayed inputs are conditional. Check the actual claim ledger,
+source and [register](README.md) for proof dependencies and review.
+The validator does not infer a theorem from prose, inspect remote sources
+or certify that two implementations of a type are equivalent.
