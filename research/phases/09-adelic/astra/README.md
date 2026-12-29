@@ -179,3 +179,16 @@ transcendental element. The proof also gives finite generation of all
 ideals of each compact local block. The number of initial resolutions
 needed to determine that polynomial is not bounded here. The next
 missing implication is to make the chosen rational action local.
+
+## 2026-12-29 · 17:01 UTC · Contraction factors
+
+**P09.8 v1 · Proposed.** [Scalar completion](rational.md#statement).
+Uses P09.6 `f687705` and the Noetherian assertion of P09.7
+`a6851c8`. Conditioned on a unital rational subfield, recovered
+under the P09.3 and P09.7 hypotheses, each rational contraction set is
+a finite-dimensional algebra over the corresponding completion. Their
+restricted product is the whole ring. Zeros, unequal dimensions,
+nonmaximal integral tails and nilpotents have not yet been ruled out.
+The positive-characteristic proof separates bounded powers using
+eventual projections on finite quotients. The next step is a common
+dimension and integral-tail theorem using the additive lattice.
