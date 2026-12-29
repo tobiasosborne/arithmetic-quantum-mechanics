@@ -124,3 +124,12 @@ These are extra preparations in a declared comparison signature, not
 unitaries on the raw carriers. Next make the finite recognition algorithm
 explicit, then test natural transport on all finite local rings and
 prove the obstruction and positive replacement. 16:59 UTC.
+
+**P03.6 · proposed.** [Effective tests](effective.md#proof), steps 1–6.
+Depends on P03.1–5 through `2186c8b`, 00FN and 01MT. A finite leading-term
+and augmented localisation calculation decides the full section test and
+coverage over finite commutative rings, including zero divisors. This
+decides membership and equality of supplied witnesses, without deciding
+nonexistence of an arbitrary unbounded comparison. 17:00 UTC. Next
+distinguish arbitrary finite-local transport from finite comparison and
+address its physical interpretation. Last shared suite passed 21 tests.
