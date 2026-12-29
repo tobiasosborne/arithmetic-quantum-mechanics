@@ -83,3 +83,56 @@ field. Need a topological lattice criterion, arithmetic reconstruction
 and the actual physical limit. Neither the formal comb nor an extreme
 discontinuous reading is a normalised vector. Programme overview and
 test suite were still being installed at this point.
+
+## 2026-12-29 · 16:54 UTC · Stronger route to test
+
+Joint law proof at `0c87d9c`. Read the programme at `9039a7b` and
+the P11 and P12 cards. No RH or other analytic theorem is required for the
+inverse. Four repository unit tests and the contract declarations passed.
+A search turned up an assertion about **semisimple** locally compact rings
+with a discrete cocompact subfield. No source used as proof. Seek a direct
+argument that also proves semisimplicity, and that the scale is invertible.
+
+**Open proof plan, no results claimed here.** Start with a Hausdorff
+second-countable locally compact commutative ring with unit, perfect
+balanced comparison, a real-vector times profinite open additive chart and
+no proper open ideal. All are tests on reconstructed controls. Do not
+assume local factors, reducedness, a field or an invertible response label.
+
+1. P09.3. Extend characters of a discrete subgroup using the real chart
+   and a discrete quotient. Two isolated peaks should force cocompactness.
+   The dilation group preserving the modulus of the joint reading should
+   generate the field exactly when its action on the translation peaks
+   has no proper nonzero invariant subgroup. First missing step is to
+   exclude a nonzero annihilating ideal.
+2. P09.6. Split off the real direction. The stabiliser of a compact
+   open additive subgroup in the remainder should be a compact open
+   unital ring, using absence of open proper ideals. Decompose its finite
+   quotients through primitive idempotents. Recover the restricted product
+   by the open ideal of denominators of each control.
+3. P09.7. On each profinite local piece, choose a finite relation
+   $1=\sum a_i c_i$ with $c_i$ in its maximal ideal. Try to prove that
+   the ideal $I=(c_i)$ is open, its powers are cofinal and the compact
+   ring is Noetherian by the associated graded ring. In characteristic
+   $p$, for a finite constant field $E$ compare the leading terms of
+   $\dim_{\mathbb F_p}(EU/I^n EU)$ and the corresponding function of
+   $U$. Finite-index changes should preserve the leading coefficient.
+   Its factorial multiple should bound every constant degree.
+4. P09.8. For a transcendental scalar $t$ use the ideals of elements
+   bounded in the compact ring under all positive or all negative powers.
+   Stabilisation of successive intersection indices should make their sum
+   open. On the finitely generated ideals split the contracting and
+   invertible bounded actions by eventual idempotents modulo $I^n$.
+   Orthogonal pieces should carry local scalar fields at the poles,
+   zeros and residue polynomials of $t$. Group pieces over each place of
+   the rational base. In characteristic zero try $p$ directly.
+5. P09.4. Use the modulus of global scalar actions and the degree
+   of discrete subspaces over the rational base to get equality of
+   dimensions. A basis of the lattice should then identify the *whole*
+   additive space and the integral tails, making the response scale a
+   unit and the ring the full scalar extension. Recover completions,
+   including inseparability checks, before downstream use.
+
+Next prove the two implications in item 1. In parallel in the logical
+sense only, the operational recognition, full arrow category and
+regularisation questions remain open.
