@@ -270,3 +270,30 @@ Refinement can be chosen module-split. A single additional nonunit gate
 also defeats the finite theorem. Next prove the chart descent theorem
 for arbitrary schemes and compare the signatures on common objects.
 17:24 UTC.
+
+## Object descent route · 17:25 UTC
+
+For the covers detected by P03.12, work first with a pure ring map
+$A\to C$. Try descending arbitrary modules by finite linear retractions
+of finitely presented pieces of $C$ containing $1$. Coassociativity
+should project finite systems of tensors into invariants. A lifted
+section over the base is not assumed. This should recover all affine
+objects and finite covers. For arbitrary schemes aim at the exact
+criterion of a compatible cover by saturated opens affine over base
+charts, using P03.12 to descend saturated opens and their identifications.
+For projective families with a coherent line datum, the key observation
+is that a *single* high Veronese should commute with global sections for
+the finitely many prescribed Noetherian overlaps, even without flatness.
+Do not claim arbitrary base change of all sections. Need to check this
+tail comparison, prove effectiveness and identify the remaining descent
+groupoid when the line or twist is forgotten.
+
+**P03.16 · proposed.** [Affine atlases](atlas.md#proof) depends on P03.13
+`5afe986`, records D–E and, for the two optional comparisons,
+P03.4–5 through `2186c8b` and P03.14 `bd2b6de`.
+Recognition and contravariant equivalence for arbitrary small schemes
+from a family of affine address laws **with tested principal overlap
+links**. Unit, counit, triangles, chart and raw fibres, incidence and
+base change. Without the links even two affine lines can give different
+spaces. Next prove module descent under pure refinements, then arbitrary
+and projective object effectiveness. 17:27 UTC.

@@ -158,3 +158,22 @@ by the universal property. The P03 proof supplies its own affine
 and topological argument to expose the finite coefficient test. No
 priority is claimed. No assertion about effective descent of **objects**
 follows from the equalizer of maps alone.
+
+## E · Affine localisation and algebra objects
+
+Same local Stacks revision as record A.
+
+* [01I3](https://stacks.math.columbia.edu/tag/01I3),
+  [Schemes, standard affine opens](https://github.com/stacks/stacks-project/blob/586f51c093142ccaf24ed4c9f1e85a2cf532451e/schemes.tex#L965-L982),
+  [01IW](https://stacks.math.columbia.edu/tag/01IW),
+  [Schemes, two affine charts](https://github.com/stacks/stacks-project/blob/586f51c093142ccaf24ed4c9f1e85a2cf532451e/schemes.tex#L1981-L2004).
+  A principal open has its localisation as coordinate ring. Every
+  point of two affine opens lies in a third open that is principal in
+  each. This does not require the entire overlap to be affine.
+* [01SA](https://stacks.math.columbia.edu/tag/01SA),
+  [Morphisms, affine schemes over a base and algebras](https://github.com/stacks/stacks-project/blob/586f51c093142ccaf24ed4c9f1e85a2cf532451e/morphisms.tex#L1817-L1841),
+  and [01LS](https://stacks.math.columbia.edu/tag/01LS),
+  [Constructions, extension of scalars for relative Spec](https://github.com/stacks/stacks-project/blob/586f51c093142ccaf24ed4c9f1e85a2cf532451e/constructions.tex#L467-L496).
+  The contravariant equivalence of schemes affine over $S$ and
+  quasi-coherent algebras on $S$ carries arbitrary base changes to
+  pullback of algebras.
