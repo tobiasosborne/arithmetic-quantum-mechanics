@@ -291,3 +291,12 @@ absolute valuation scale composes. Bounded and non-principal controls
 fail distinct tests. All 27 tests and the pinned workflow passed at
 91c8166. Next construct the physical cylinder spaces, duality and
 filtration tests with their actual weights.
+### RingModel.quotients · ramification
+
+**P02.36–37 v1** · [Degrees, filtration and precision obstruction](21-ramification.md),
+proposed. Uses P02.35 at d675b41 and P02.10–11 at 0cfa29a. Derives
+digits, coefficient fields, relative degrees, modulus scaling and
+ramification groups for a specified action. Arbitrarily long identical
+prefixes occur in mixed and equal characteristic. At d675b41 all 27
+tests and the pinned workflow passed. Next realize the compact and
+locally compact Weyl words from finite controls.
