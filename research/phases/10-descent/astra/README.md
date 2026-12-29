@@ -100,3 +100,25 @@ The first installed suite passed four tests. Run the growing suite and
 check links with each next proof. Source checks are local readings,
 including theorem statements in the cited books. No formal replay or
 independent review has taken place.
+
+## 2026-12-29 · 16:57 UTC · Scalar obstruction
+
+**P10.1 v1 · Proposed.** [Closed Brauer comparison](brauer.md#p101--closed-brauer-comparison).
+Depends on P10.2 (c0e520c), P10.3–4 (5084b4e), P10.5 (b5859b1, matrix
+option), [M1–3, Q1–3](sources.md) at b5859b1 and the explicit field,
+point, representative and access hypotheses. This extends the opening
+goal to every separated finite-type scheme over either kind of global
+field and every admitted cohomological Brauer class. Under the given
+presentation, finite cochain translations and a single controlled
+comparison yield the product without invariant inputs. The net is
+eventually constant, with an effective stopping point only given
+sufficient spread data. Unit phase is exactly global liftability of
+the evaluated Brauer data. It need not imply a common point.
+
+**Checks and gaps.** Previous commit b5859b1 passed 11 repository
+tests, contract and local link checks. P10.1 needs independent review,
+especially ⟨1⟩2–5 and the distinction between an image test and a
+geometric provenance test. Next prove restriction and transfer, then
+reconstruct the Iskovskikh sign. Étale compatibility, stronger probes,
+measurement inversion and exact versus probabilistic realization
+remain open. No interfaces have been changed.
