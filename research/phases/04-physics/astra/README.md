@@ -83,3 +83,7 @@ The [card](../README.md), [interface v1](../../../INTERFACES.md), [register](../
 ### P04.14 · The missing common representation
 
 **2026-12-29 17:17 UTC.** [Orbit criterion v1](orbit.md#proof). For any finite coordinatewise gauge action, a diagonal twirl exactly implements restricted match classes. The coherent lift requires common record registers, a phase reference and two further matrix tests. All representative success cost is sharp. A classical selector has no coherent inverse. Depends on P04.12 `de35bd0` and P04.7 `8db8f05` for the optional application. P04.13 `a7f862b` passed the shared tests and pinned workflow. Next build a deterministic finite-range coherent encoder with a counted depth budget and a sharp ring lower bound.
+
+### P04.15 · Deterministic coherent compiler
+
+**2026-12-29 17:18 UTC.** [Tree circuit v1](encoder.md#proof). For all fixed finite transport groups on bounded-degree graphs, a chosen coherent section admits exact orbit encoding with clean ancillas, linear gate count and radius-order depth. Binary cycles attain the causal depth lower bound. Independent phase-blind sampling has constant depth. Depends on P04.7 `8db8f05`, P04.14 `09ca7a1`, P04.12 `de35bd0`, optionally P04.8 `5b2b203`. Next classify all translation orbits, derive the exact erasure masks and optimal local noise obstruction, and turn the two curve alternatives into a protected code.
