@@ -25,6 +25,21 @@ class RegisterTest(unittest.TestCase):
         for ledger in workflow.LEDGER.values():
             self.assertIn(ledger, result)
 
+    def test_contract_rules_follow_trusted_revision_only(self):
+        with patch.object(workflow.check_contracts, "check") as local, \
+                patch.object(workflow.subprocess, "run") as process:
+            workflow.check_programme(self.root, None)
+            local.assert_called_once_with(self.root)
+            process.assert_not_called()
+            process.return_value.returncode = 0
+            workflow.check_programme(self.root, "1" * 40)
+            self.assertEqual(process.call_args.kwargs["cwd"], self.root)
+            self.assertIn("scripts/check_contracts.py", process.call_args.args[0])
+            process.return_value.returncode = 1
+            process.return_value.stderr = "bad pinned contract"
+            with self.assertRaisesRegex(ValueError, "bad pinned contract"):
+                workflow.check_programme(self.root, "1" * 40)
+
     def test_partial_and_complete(self):
         with patch.object(workflow, "MODULES", workflow.MODULES | {"proposal/next.md"}):
             self.assertIn("Pending modules", workflow.check(self.root))

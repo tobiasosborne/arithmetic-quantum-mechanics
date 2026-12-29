@@ -38,6 +38,7 @@ REQUIRED = {
 MODULES = {
     *CARD.values(), *LEDGER.values(), INTERFACES, "research/BRIEF.md",
     "research/PROGRAMME.md", "research/phases/README.md", "research/contracts/joins.md",
+    "scripts/check_contracts.py",
     "research/phases/13-transfer/astra/sources.md", "proposal/README.md",
     "proposal/Arithmetic-from-interference.pdf", "proposal/READING-GUIDE.md",
 }
@@ -216,6 +217,21 @@ def check_claims(claims: dict, files: dict[str, bytes], commit=None) -> None:
         raise ValueError("circular proof dependencies: " + " -> ".join(error.args[1])) from None
 
 
+def check_programme(root: Path, commit: str | None) -> None:
+    # A revision can predate today's required contract fields. Use its own
+    # checker in the trusted Git export. A directory passed by --snapshot is
+    # data only, so never import or execute a script supplied by that directory.
+    if not commit:
+        check_contracts.check(root)
+        return
+    result = subprocess.run(
+        [sys.executable, "-B", "scripts/check_contracts.py"],
+        cwd=root, capture_output=True, encoding="utf-8",
+    )
+    if result.returncode:
+        raise ValueError(f"{commit}: {result.stderr.strip() or result.stdout.strip()}")
+
+
 def check(root: Path, *, commit=None, complete=False, index=False) -> str:
     files = documents(root)
     if missing := REQUIRED - files.keys():
@@ -237,10 +253,12 @@ def check(root: Path, *, commit=None, complete=False, index=False) -> str:
     if errors := check_links(files, docs, pending):
         raise ValueError("\n".join(errors))
     if not pending:
-        check_contracts.check(root)
+        check_programme(root, commit)
+    counts = ", ".join(f"{sum(row[3] == status for row in claims.values())} {status}"
+                       for status in ("Open", "Proposed", "Reviewed"))
     lines = [
-        f"{commit or root}: {len(targets)} targets, {len(claims)} integrated claims, "
-        f"{len(docs)} Markdown documents. Overview checked.",
+        f"{commit or root}: {len(targets)} targets, {len(claims)} indexed claims "
+        f"({counts}), {len(docs)} Markdown documents. Overview checked.",
         f"Pending modules: {sorted(pending)}" if pending else "All cards, ledgers and contracts present.",
     ]
     if not commit:

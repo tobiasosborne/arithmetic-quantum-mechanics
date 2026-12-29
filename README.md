@@ -69,9 +69,11 @@ The [contract checker](scripts/check_contracts.py) also checks the thirteen
 typed exports and seven joins. Inspect the assumptions of a single target
 with `python3 -B scripts/check_contracts.py --assumptions P12`.
 
-Use `--revision REV` to pin a commit. For an already exported directory use
-`--snapshot DIR`, which checks its contents without Git history or archive
-identity. Omit `--complete` during initial setup to report outstanding
+Use `--revision REV` to pin a trusted commit. The contract check runs
+the script from that export so later contract requirements cannot invalidate
+an earlier declaration. For an exported directory use `--snapshot DIR`.
+It runs the invoking checkout's checks on those records without executing
+code from the directory or verifying Git history and archive identity. Omit `--complete` during initial setup to report outstanding
 programme files separately. The unit suite includes local checks on the
 checkout. To test a single committed revision while others are writing, run
 
