@@ -51,6 +51,7 @@ Each note specifies its hypotheses, references, failures and adapter.
 | P06.12 | v1 · All curve arrows, composition, adjoint, descent and generic test | P06.7–10, J at `2319112`, D, I | [Covariant comparison](jacobian.md#covariant-correspondence-theorem). Integral point differences before rationalization. |
 | P06.13 | v1 · Full Tate comparison and coherent extension towers | P06.11 at `2319112`, P06.12 at `ad38377`, P06.2–3, P06.8, T, J | [Fullness theorem](tate.md#fullness-theorem). One column per simple. Chosen field inclusions. |
 | P06.14 | v1 · Finite locally free spans, products and open equality algorithm | P06.4–5, P06.7, P06.9, P06.12 at `ad38377`, S | [Finite span theorem](spans.md#finite-span-and-comparison-theorem). Projective curve charts, exact coefficient input. |
+| P06.15 | v1 · Finite synthesis of the full primitive space and every algebraic span operator | P06.14 at `7c06ec9`, P06.13 at `46c99bd`, P06.2–3, P06.5, P06.7, P06.9 | [Synthesis theorem](synthesis.md#synthesis-theorem). Uniform search on promised finite input, no efficiency guarantee. |
 
 ## 2026-12-29 · 16:47 UTC
 
@@ -269,3 +270,15 @@ Next enumerate exact coefficients and verify rank-one matrix witnesses.
 Separate the first synthesis of the space from completion checks and
 from amplitude normalization. An arbitrary higher-dimensional interior
 can then be read by the established finite reverse tests when projective.
+
+## 2026-12-29 · 17:27 UTC
+
+P06.14 at `7c06ec9` passed 27 tests. P06.15 first obtains a list of
+directions via open identities and an independently determined genus.
+It then certifies full matrix units using open powers, with no supplied
+spectrum. Higher projective interiors can be compared afterwards.
+Check termination versus runtime and the distinction between the two
+stages. Next give a physical compiler for amplitudes, adjoints,
+tensor products and nearly deterministic updates, with resource and
+error bounds. Also pursue the field-automorphism obstruction noted at
+17:20 UTC, higher weights and the independent P07/P08 joins.
