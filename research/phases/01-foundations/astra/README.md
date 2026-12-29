@@ -203,3 +203,16 @@ validation passed at `17bae0f`. Next prove general base change and
 correspondence composition, then examine the full trace and spectrum
 fibres. Further apparatus reductions, resolution limits and robustness
 remain explicit follow-ups.
+
+**P01.13 v1 · [Families and spans](families.md#family-and-span-theorem).**
+Proposed local proof using P01.3 or P01.12 at `6678821`, P01.2,
+P01.4, P01.6 and G0–G5. Operational pushouts for every base change,
+relative point and automorphism functors, effective open descent,
+and witness-preserving span composition with reversal, products
+and the two orders of base change. A repeated-power fibre retains
+length $mnd$ where premature reduction would give $m$.
+
+2026-12-29 17:26 UTC. The anonymous duality checkpoint passed 27 tests
+and complete workflow validation. Next isolate first the trace quotient
+that is intrinsic to the raw span calculus, then identify the extra
+conditions for numerical cycles and for spectral recovery.
