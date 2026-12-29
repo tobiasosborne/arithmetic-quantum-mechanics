@@ -100,3 +100,58 @@ for general automorphic or motivic L-functions is implicit.
 [bm]: https://github.com/leanprover-community/riemann-hypothesis/blob/cd181234705059a5719c24808d66945e79a23cab/src/Main.lean#L4-L26
 [bc]: https://github.com/leanprover-community/riemann-hypothesis/blob/cd181234705059a5719c24808d66945e79a23cab/comparator.json#L1-L18
 [clay]: https://www.claymath.org/news/millennium-prize-problems-update-2/
+
+## C. Original and readable Dirichlet versions
+
+**C0.R, C0.D.** The [original mirror][c0] at 40e56bab026552e089d7afcfeff08d2defb9c005
+has [Main 1–12][c0m] and [Statements 1–16][c0s]. Its five statements have
+the B.R and B.D scopes. [Lean 4.33.1][c0t] and [Mathlib 0df444a3][c0l]
+are pinned. The archive digest in the commit and [Sutherland's 20 November
+record, updated 27 November, build details][c0r] agree, SHA-256
+9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc.
+I compared references, without downloading all fourteen pieces.
+The record reports a matching sandbox export despite one nondeterministic
+compiled file, statement comparisons, kernel replay, and the three usual
+axioms. [Alpöge's remark][rem] p. 1 points to the pieces and pp. 3–4
+outline the theta-lift idea. This is an announcement. Its prospect of
+extensions is not a theorem. Retrieved PDF SHA-256
+3fc97784b71ddd44ff8aa0a177e99622a1c61b13cfa843a0989ee4a7a0cfeb8d.
+
+**C.R, C.D.** Prefer the [25 November readable edition][cr] for the
+actual comparison method. Use lsernau/grh-lean at
+72fead102f663d5c7a407964a13dc0cf9d977207, grh/ subdirectory,
+[Lean 4.35.0][ct], [Mathlib 56a00585][cl]. [Main 1–22][cm]
+and [Statements 1–16][cs] give the five targets with B.R and B.D scopes.
+I compared the statements files. C0 and C have identical blobs
+1cd1bce93344065936b2b392b23306254e0785ef and the B definition block
+from the first def onward is byte-identical to C's. The mathematical
+dictionary is shared. These are different elaboration environments.
+[Sutherland's report, summary and 24 December rerun][cv] covers both
+editions at that pin, including the readable edition's successful large-machine
+check after the small machine ran short of memory. It reports statement
+comparisons, the same three axioms and a repeat on isolated machines.
+This is the checked Dirichlet route for **all** moduli. No independent
+check of B's current proof term is needed for use of C.D.
+
+**Local scope check for A.** The downloaded challenge files at A
+match both entries of [the published Lean source hash list][ah].
+In ERH, HA order their SHA-256 digests are
+871202bd1c397cdce9d8c8a1621c0d3e3414fc2abf8db4759e1e708ee209ef3d and
+a7c8beb0386687afb40244e7c6549b3a4fe1120a541c5e38199e9ece270f4ee8.
+I read the two solution entry points and the declaration bodies linked
+in [the mechanism trace](mechanisms.md). These are source checks only.
+
+[c0]: https://github.com/leanprover-community/riemann-hypothesis/commit/40e56bab026552e089d7afcfeff08d2defb9c005
+[c0m]: https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Main.lean#L1-L12
+[c0s]: https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Statements.lean#L1-L16
+[c0t]: https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/lean-toolchain#L1
+[c0l]: https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/lake-manifest.json#L6-L11
+[c0r]: https://math.mit.edu/~drew/grh/
+[rem]: https://alpo.ge/remark.pdf
+[cr]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/README.md#L1-L30
+[ct]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/lean-toolchain#L1
+[cl]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/lake-manifest.json#L6-L13
+[cm]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Main.lean#L1-L22
+[cs]: https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Statements.lean#L1-L16
+[cv]: https://math.mit.edu/~drew/shortgrh/
+[ah]: https://math.mit.edu/~drew/erh/logs/challenge-files.sha256

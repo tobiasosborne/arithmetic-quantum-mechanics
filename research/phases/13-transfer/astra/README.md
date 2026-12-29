@@ -26,6 +26,17 @@ record a resumable handoff. No broader GRH or holomorphy assumption is implicit.
 
 ## Live handoff
 
-2026-12-29 16:46 UTC. [Theorem-level source ledger v1](sources.md) available
+2026-12-29 16:45 UTC. [Theorem-level source ledger v1](sources.md) available
 for P11 and P12. A.T localizes a signed divisor and supplies no positivity.
 Next trace the actual proof mechanisms and construct the local comparisons.
+
+2026-12-29 16:49 UTC. The [source ledger](sources.md) at ce2bf49 now
+has a supplement on original and readable Dirichlet versions and a separate
+[mechanism trace](mechanisms.md). I checked both challenge hashes against
+Sutherland's list, compared the Dirichlet definitions and inspected the
+solution entry points. No Lean replay here. Tests absent at first source
+check. Read the live [card](../README.md) at bd1771f and v1 interfaces.
+P13.transfer@1 has no programme imports. P12 can compare independently
+at J.transfer@1. Next prove the signed classification on a separating test
+ideal, then construct the operator and prime-window transfers. The finite
+character cone and the one-sided estimate need separate arguments.
