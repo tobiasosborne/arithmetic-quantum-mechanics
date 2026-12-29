@@ -226,3 +226,12 @@ measures the obstruction to ordinary ring pullback in the doubled
 normalization. A strict alternative and a witness collision are given.
 Tests passed 27 cases at 7510ea9. Next prove faithfulness for spans
 of schemes using their action on every finite test device.
+### Recognition from families
+
+**P02.24–25 v1** · [Finite support and universal records](15-points.md),
+proposed. Uses P02.9 at 5b308ec, P02.11 at 0cfa29a and P02.20 at
+c08d73e. A uniformly bounded support size plus finite-limit tests
+recognizes finite affine witness families and both legs with exact
+inverse. Removing the uniform bound can pass every finite panel.
+The next step separates weighted geometric spans even after summing
+their point witnesses. Tests passed 27 cases at 3a3ef6c.
