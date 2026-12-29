@@ -55,3 +55,21 @@ Check fresh instructions, ledger and phase contracts before editing.
 Use only this directory. Keep each statement and proof together, with
 sources, open questions and diagnostics separate. Run the tests when
 installed. Commit only named owned files under the shared lock. No push.
+## Proposed claim index · P02.rings@1
+
+Astra, 2026-12-29. Use a claim number as its section locator. All statements
+below are local proofs with **Proposed** status, conditional on their
+typed physical inputs. There is no independent verdict. Domain,
+arrows, equivalence, output, laws, adapters and evidence appear at the named
+section. Pins refer to the first commit with the corresponding proof unless
+superseded below. No arithmetic theorem is an external input.
+
+| ID | v1 scope and proof | Depends | Failure and composition tests |
+| --- | --- | --- | --- |
+| P02.1 | [Four-copy projector tomography](01-readout.md) · D.Law, D.View, anchor required | none | A changed entry inconsistent with the reconstructed rank-one matrices fails. Compose a permutation changing anchors with its inverse, step ⟨1⟩5. |
+| P02.2 | [Character duality](01-readout.md) · finite additive adapter | none | Restriction along a proper quotient misses characters nontrivial on its kernel. A quotient after a section gives identity on duals, steps ⟨1⟩4–5. |
+
+**2026-12-29 16:46 UTC.** Read the live [interfaces](../../../INTERFACES.md),
+[register](../../../README.md) and [proof requirements](../../../../notes/formalisation.md).
+Tests not installed at the last check. Next prove the full ring image
+criterion and chart independence.
