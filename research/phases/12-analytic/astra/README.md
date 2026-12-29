@@ -85,3 +85,19 @@ in the vanishing reference strength. Sources committed at `689f825`.
 P12.1 commit `598a78c` passed four repository tests and scoped diff
 check. Next recover true degeneracies and a unitary clock from the
 unreflected physical response, including every vanishing polar test.
+
+### 16:57 UTC · marked clock
+
+- **P12.3 v1 · Proposed.** [Open labels and operator](clock.md),
+  ⟨1⟩1–7. Depends on P12.1 `598a78c`, P12.2 `7cc7d8b`. Finite
+  variations, reference comparisons and label postselection resolve
+  order $m$ into $m$ orthogonal states. The generator is the control
+  coordinate on its maximal square-integrable domain. The other
+  coordinate detects gain. A normal invariant state and calibrated
+  preparation yield a Hilbert-Schmidt norm independent of RH. Only
+  in the absence of gain has it been identified with the local pairing.
+
+P12.2 passed 20 tests and the scoped diff check. Next seek an
+independent stability test using local operations. Need a proof for
+the gluing G from actual arithmetic comparisons, plus signed and
+functorial extensions.
