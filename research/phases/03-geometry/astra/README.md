@@ -133,3 +133,12 @@ decides membership and equality of supplied witnesses, without deciding
 nonexistence of an arbitrary unbounded comparison. 17:00 UTC. Next
 distinguish arbitrary finite-local transport from finite comparison and
 address its physical interpretation. Last shared suite passed 21 tests.
+
+**P03.7 · proposed.** [Finite local tests](jets.md#proof) with
+[source record B](sources.md#b--finite-jets), P03.4 `4ab6030`
+and P03.5 `2186c8b` for the experiment adapter. Naturality on
+all finite rings sees exactly the completed local rings indexed by
+closed supports, for schemes of finite type over the integers. This
+separates regular arrows but adds nongeometric ones. The full workflow
+check at `b8a9a0a` passed with 26 shared tests. Next prove an exact
+bounded-comparison replacement and a smooth curve collision. 17:04 UTC.

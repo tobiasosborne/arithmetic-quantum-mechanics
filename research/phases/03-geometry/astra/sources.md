@@ -67,3 +67,29 @@ recognition theorem for phase laws.
   Scalar extension of a graded algebra along a map out of a ring acting
   in degree zero gives the scheme fibre product with the pulled-back
   twists. This says nothing by itself about all the new global sections.
+
+## B · Finite jets
+
+Same pinned local Stacks source and retrieval date as record A.
+
+* [00FY](https://stacks.math.columbia.edu/tag/00FY),
+  [Algebra, field of finite type over a domain](https://github.com/stacks/stacks-project/blob/586f51c093142ccaf24ed4c9f1e85a2cf532451e/algebra.tex#L6617-L6639).
+  A finite type field extension of a domain in the sense of an injective
+  finite type ring map makes some principal localisation of the domain a
+  field and is finite over it. Apply to the prime subring of a residue
+  field. No localisation of the integers at one nonzero integer is a field.
+* [00IN](https://stacks.math.columbia.edu/tag/00IN),
+  [00IO](https://stacks.math.columbia.edu/tag/00IO),
+  [00IP](https://stacks.math.columbia.edu/tag/00IP),
+  [Algebra, Artin–Rees, map version and Krull intersection](https://github.com/stacks/stacks-project/blob/586f51c093142ccaf24ed4c9f1e85a2cf532451e/algebra.tex#L12193-L12261).
+  For finite modules over a Noetherian ring, the intersection of the image
+  of a linear map with $I^n$ times its target is in the image of
+  $I^{n-c}$ times its source for $n\ge c$. For a Noetherian local ring
+  and a proper ideal the powers on a finite module intersect in zero.
+  Applied to relations in the local ring and to germs of line sections.
+* [01XZ](https://stacks.math.columbia.edu/tag/01XZ) and
+  [01Y0](https://stacks.math.columbia.edu/tag/01Y0),
+  [Cohomology of Schemes, coherence over locally Noetherian schemes](https://github.com/stacks/stacks-project/blob/586f51c093142ccaf24ed4c9f1e85a2cf532451e/coherent.tex#L2224-L2322).
+  Finite free sheaves and kernels of maps between them are coherent
+  here. Use 0AG6(1) from A to twist such a kernel into a globally
+  generated sheaf.
