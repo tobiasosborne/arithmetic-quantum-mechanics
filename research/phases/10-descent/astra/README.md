@@ -394,3 +394,32 @@ the use of integral tails in ⟨1⟩1–2.
 every bounded and solvable family. Then give the finite-stage physical
 protocol and its order of limits. Seek an explicit bound for enumerating
 the twists independently of their evaluations.
+
+## 2026-12-29 · 17:28 UTC · Strict separation and an exact arithmetic family
+
+P10.20 pinned at `a7e4bf4`. New proofs, both **Proposed**.
+
+- [P10.21 v1](quotients.md#p1021--the-image-for-an-arbitrary-finite-group),
+  P10.18 (5679894), P10.19 (5b6fb55), P10.20 (a7e4bf4), E1–2 and
+  G1–3. For an arbitrary finite group over any global field, take
+  the free open of the doubled projective regular representation and
+  its quotient. All local fibre types are realized. The full adelic
+  rational closure is exactly the finite descent and étale–Brauer
+  set, cut out by matching this one cover. This is a closure theorem.
+- [P10.12 v1](quotients.md#p1012--no-bounded-or-solvable-family-suffices),
+  P10.21 here, P10.17 (ddfa2d3), P10.18–19, P10.8 (2ea9ba4) and
+  P10.16 (2e392a0). Embed any prescribed nontrivial finite list of
+  local actions into the deck group of such a quotient. The adele
+  passes all scalar Brauer tests and arbitrary finite towers of
+  solvable or preassigned bounded-order groups with Brauer tests.
+  One larger nonsolvable cover rejects it even from the closure.
+  The variety has rational points elsewhere. No empty-rational-set
+  conclusion is drawn from this tuple construction.
+
+**Review and next.** Check the action on the twisted vector space and
+the geometric group quotient in P10.21 ⟨1⟩3 and P10.18 ⟨1⟩1. A
+smooth proper compactification need not preserve the cover. Seek a
+proper construction by invariant complete intersections. First finish
+the general finite-stage protocol, bounding or exhausting candidate
+fields without a Selmer oracle, then compare the unavoidable residual
+obstruction with stronger arithmetic comparisons.
