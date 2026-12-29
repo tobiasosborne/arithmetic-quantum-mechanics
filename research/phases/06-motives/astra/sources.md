@@ -138,3 +138,44 @@ The Stacks Project, 586f51c0, 24 December 2026.
 Checked these statements locally, including the filtration argument
 of Proposition 57.1. The source does not identify a laboratory or a
 positive form.
+## I · Intersection operations
+
+[The Stacks Project, Chow Homology and Chern Classes](https://stacks.math.columbia.edu/download/chow.pdf),
+version and digest as in K. Read the indicated formulas locally.
+All uses over a field have finite type schemes, with proper projections
+whenever coordinates are integrated out. All smooth schemes are handled
+componentwise in pure dimension.
+
+* [Definition 12.1 and Lemma 12.2](https://stacks.math.columbia.edu/tag/02R4),
+  p. 20, [Lemmas 14.3–4](https://stacks.math.columbia.edu/tag/02RD),
+  pp. 24–25, [Lemmas 15.1–2](https://stacks.math.columbia.edu/tag/02RG),
+  pp. 25–26 and [Lemmas 20.2–3](https://stacks.math.columbia.edu/tag/02S1),
+  pp. 33–34. Proper pushforward and flat pullback, composition,
+  compatibility with rational equivalence, pullback of a support cycle,
+  flat base change and push-pull by finite locally free maps of constant
+  degree. P06.7 uses product projections, P06.8 also finite extensions.
+* [Lemmas 59.5–6](https://stacks.math.columbia.edu/tag/0FF4),
+  pp. 141–142, [Remark 59.9](https://stacks.math.columbia.edu/tag/0FF8),
+  p. 143, [§60](https://stacks.math.columbia.edu/tag/0FBR), p. 145
+  and [Lemmas 62.1–6](https://stacks.math.columbia.edu/tag/0FC1),
+  pp. 149–152. On smooth schemes the intersection product is commutative
+  and associative. Refined pullbacks are functorial and multiplicative,
+  agree with flat pullbacks when flat and commute with Chern classes.
+  Proper maps obey the projection formula. Intersecting with a regular
+  closed immersion gives the push of the refined pullback. Under the
+  proper-dimension and generic Cohen–Macaulay hypotheses, the product
+  is the class of the scheme intersection. P06.7 uses the former rule
+  even for excess intersections.
+* [Weil Cohomology Theories](https://stacks.math.columbia.edu/download/weil.pdf)
+  586f51c0, SHA-256
+  5f98564fac4eabe3ea52ef233de59d1c61a7eda067b228e860e13770461935be.
+  [§3](https://stacks.math.columbia.edu/tag/0FFZ), pp. 3–7 and
+  [§4](https://stacks.math.columbia.edu/tag/0FG9), pp. 7–11.
+  Comparison only for P06.7. That convention is contravariant on
+  varieties and starts with smooth *projective* schemes. Its graph of
+  $f:Y\to X$ lies in $X\times Y$. We use the graph in $Y\times X$
+  for a covariant arrow and prove the calculus also for smooth proper
+  inputs. [Lemmas 8.2 and 8.4](https://stacks.math.columbia.edu/tag/0FH6),
+  pp. 22–23, for P06.8. For algebraic extension of the field and finite
+  type schemes, Chow groups are the colimit over finite extensions and
+  the kernel of base change is torsion.

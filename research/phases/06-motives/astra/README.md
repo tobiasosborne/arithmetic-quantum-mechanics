@@ -43,6 +43,7 @@ Each note specifies its hypotheses, references, failures and adapter.
 | P06.4 | v1 · Effective finite local matrix comparisons | P06.matrix@1 at `8ee1108`, source A | [Finite local calculus](finite.md#finite-local-calculus). Every fixed stage, no general stopping claim. |
 | P06.5 | v1 · Intrinsic closing and finite projective interference | P06.4 at `0b3cf7c`, source C | [Closing theorem](closing.md#closing-theorem). Two ordered limits for proper schemes. Projective exact compiler, normalization explicit. |
 | P06.6 | v1 · Signed comparison equals the degree of the leading support intersection | P06.5 at `500a657`, sources C and K | [Leading support](leading.md#leading-support-theorem). Closed words, smooth proper including excess intersections. |
+| P06.7 | v1 · All-context quotient equals the covariant numerical category | P06.6 at `8653fff`, C, K, I | [Correspondence theorem](numerical.md#correspondence-theorem). Signed rigid category on G charts, all shifts. No positive realization asserted. |
 
 ## 2026-12-29 · 16:47 UTC
 
@@ -140,3 +141,19 @@ filtration bound. Next construct the general open comparison functor,
 prove its exact kernel using complements, and check its tensor laws,
 shifts, duals, extensions and Frobenius. The physical sign problem
 remains independent.
+
+## 2026-12-29 · 17:05 UTC
+
+P06.6 at `8653fff` passed 27 tests. P06.7 now handles open gluing,
+all complementary classes, composition of graph histories, scalar
+extension, duals, shifts and formal sectors for smooth proper schemes.
+[Source I](sources.md#i--intersection-operations) specifies the refined
+pullbacks. A literal unchanged-label transpose is ill-typed across
+different central dimensions. Keep duality separate from a positive
+dagger. Verify in particular P06.7 steps 3, 5 and 6 on self-loops,
+excess intersections and repeated contexts.
+
+Next prove the change-of-field test against new complements and the
+normalized Frobenius law on all correspondences. Then specialize to
+curves for positivity, dimension and the Tate comparison. The input
+calculus remains stronger than a single anonymous set of preparations.
