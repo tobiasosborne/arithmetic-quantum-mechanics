@@ -314,3 +314,30 @@ above twice the genus. The general construction uses the canonical
 filtration and contraction on paired colours. Next record the combined
 trace formula, its independent assumptions and sharp obstructions to
 forgetting the open and support records.
+## 2026-12-29 17:33 UTC · Owner stop handoff
+
+**STOPPED. Incomplete and unreviewed.** No further research authorized.
+P07 remains Open. The last proof draft is P07.16 at `832d197`, through
+[step ⟨1⟩7 and QED](determinant.md#p0716--even-cancellation-and-the-polynomial-of-odd-modes).
+Its 27 shared tests and 18 scoped link checks passed. No independent review.
+The strongest geometric comparison is P07.11 at `16d988e`, with the
+localization and label comparisons P07.14–15 at `ae71ec8` and `6c2b747`.
+These require the extra pointed-site operations, finite coefficient
+towers and cited geometric results. No anonymous laboratory realization
+or physical positivity has been established.
+
+At stop only reference inspection for the general parameter spaces was
+done. Saved [R](sources.md#r--relative-cycle-spaces) and
+[E9](sources.md#e9--étale-sites-of-the-parameter-spaces), incomplete
+application notes. Private source PDFs remain outside Git. **Restart if
+authorized** at the first missing implication from relative divided powers
+to a finite orbit map on the pointed compactified pairs. Check finite
+type, open preimages, stalk comparison and base change before applying
+P07.8. The proposed family argument would compare towers of sheaf
+complexes by finite-level exterior products and invert the factorial on
+compatible maps. This has not been proved. Neither a uniform torsion
+bound over arbitrary families nor a natural splitting was checked.
+The combined arithmetic statement, loss of support under forgetting the
+open action, P05 resource adapter and independent contragredient
+comparison to P06/P08 remain unfinished. No requested interface change
+has been accepted. All proof files require signed different-model review.

@@ -215,3 +215,52 @@ subscheme can be computed by restriction there. Theorem 2.1.3(b) also
 gives the equality of integrated local terms for proper components.
 Our product bound checks this definition itself for each point. We do
 not replace the ramification of a product by that of one factor.
+### R · Relative cycle spaces
+
+D. Rydh, [Families of zero cycles and divided powers I, Representability](https://arxiv.org/pdf/0803.0618v1),
+arXiv 0803.0618v1, 5 March 2008. PDF SHA-256
+`9ea4b10fc4bff19fcabcbd871cbf6df06dafb19bd4c3e68e4c806150e35cb68a`.
+Read the following sections in the local PDF on 29 December 2026.
+PDF pages coincide with the printed pages.
+
+* Definitions 3.1.1 and 3.1.3, p. 26, define families of effective
+  degree-$n$ zero-cycles and their base changes. Theorem 3.4.1, p. 38,
+  represents their functor by a separated algebraic space for a separated
+  algebraic space over the base. Proposition 3.1.7, pp. 27–28, treats the
+  open subfunctor. Theorem 3.1.11, pp. 28–29, gives a scheme for AF input.
+* Proposition 3.1.8, p. 28, decomposes the space for a disjoint union.
+  Definition-Proposition 4.1.1 and Proposition 4.1.2, p. 39, give addition
+  and its naturality. Proposition 4.1.5(i),(ii),(iv), pp. 40–41, gives
+  the integral labelled map, universal orbit fibres and functorial square.
+* Corollary 4.2.5, pp. 42–43, compares symmetric and divided powers.
+  The comparison is an isomorphism for flat input over the base. Use
+  divided powers for general base change. Proposition 4.3.1, pp. 43–44,
+  propagates finite type and finite presentation. Proposition 4.3.5,
+  pp. 44–45, propagates integral morphisms. Remark 4.3.6 rules out
+  assuming preservation of finite morphisms in unrestricted generality.
+  The finite type hypotheses in P07 are used to recover finiteness.
+* Cross-check only. D. Rydh, [Existence and properties of geometric
+  quotients](https://arxiv.org/pdf/0708.3333v2), v2, 5 May 2012, PDF
+  SHA-256 `2422285e96dceac45cc9fa7fcbc0f12d700261adbe0901ba968bb81efc69c856`.
+  Proposition 4.7, pp. 20–21, and Corollary 5.4, p. 24, concern the
+  quotient by a finite locally free group scheme on a separated algebraic
+  space and give the affine integral quotient and the base conditions on
+  properties. The P07 proof uses the preceding divided-power statements.
+
+### E9 · Étale sites of the parameter spaces
+
+Same Stacks revision as [above](#stacks), read locally 29 December 2026.
+For a separated algebraic space of finite type over a scheme we use
+the following replacements for E1–E2 where the target is no longer a
+scheme.
+
+| Chapter and location | Application | PDF SHA-256 |
+| --- | --- | --- |
+| [66, Properties of Algebraic Spaces](https://stacks.math.columbia.edu/download/spaces-properties.pdf), Lemmas 19.8–9 and Theorem 19.12, pp. 36–38, [04K1](https://stacks.math.columbia.edu/tag/04K1), [04K2](https://stacks.math.columbia.edu/tag/04K2), [04K5](https://stacks.math.columbia.edu/tag/04K5) | Exact stalks, inverse image and detection on the small étale site. Use detection for maps on the space, as in the first assertion and the proof by a surjective étale scheme chart. The final printed sentence of the theorem refers to the base letter instead. | `5518f7529809b19591bb958987d98176d0e1fe264675939a013be80b5cd02aa4` |
+| [67, Morphisms of Algebraic Spaces](https://stacks.math.columbia.edu/download/spaces-morphisms.pdf), Definition 45.2 and Lemmas 45.3, 45.6, p. 96, [03ZP](https://stacks.math.columbia.edu/tag/03ZP), [03ZQ](https://stacks.math.columbia.edu/tag/03ZQ), [0414](https://stacks.math.columbia.edu/tag/0414) | Integral plus locally finite type gives finite. These maps are representable and can be tested after étale charts. | `4780ccdc75e677e955e5c286dabe7ce51214f37763aeec058d64c6b23fc05a27` |
+| [69, Cohomology of Algebraic Spaces](https://stacks.math.columbia.edu/download/spaces-cohomology.pdf), Lemmas 4.1–2, p. 4, [0A4K](https://stacks.math.columbia.edu/tag/0A4K), [0DK3](https://stacks.math.columbia.edu/tag/0DK3) | Exact finite pushforward, product over lifts at a geometric stalk. | `773828eb6058d1debc8f392e3ae889ae0dcaacf61332a4bc646588f78ee711fa` |
+
+The point of these inputs is to compare the independently defined
+parameter-space tables with invariants of tables on schemes. No assertion
+that a trace theorem for schemes has automatically been proved for all
+algebraic spaces enters the argument.
