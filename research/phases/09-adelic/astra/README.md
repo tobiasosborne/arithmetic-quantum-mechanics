@@ -296,3 +296,14 @@ GlobalField.localization, GlobalField.places and GlobalField.measures.
 The strategy note at `da29c3e` was committed at 17:09 UTC. Its
 complete workflow check passed. Next prove the arithmetic completion
 theorem and construct the forward normalisers.
+
+## 2026-12-29 · 17:13 UTC · Adversarial source check
+
+P09.1 committed at `f08e495` with 27 tests and complete workflow
+validation passing. [Source S1](sources.md#s1--a-collision-to-test)
+records a local reading of de Smit–Perlis. Their pair suggests an
+infinite family with extra residue obstructions at $3$ and $5$ for a
+direct nonisomorphism proof. No source assertion imported. The
+Iwasawa lead remains unverified. Next prove the absolute-value,
+finite-extension and adèle identifications needed before the collision
+can be used as a control test.
