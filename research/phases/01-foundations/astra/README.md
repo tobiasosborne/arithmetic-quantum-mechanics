@@ -73,3 +73,18 @@ spectators, and joint primitive closures. The scalar counterexample in
 treat the complete overlap graph, cycle tests and full ambiguity of a
 presentation. Then derive comparisons from assignments to affine windows
 and prove their descent.
+
+**P01.2 v1 · [Positive atlas criterion](atlas.md#atlas-theorem).**
+Proposed local proof using P01.1, P01.4, P01.6 at `c1dcfc9` and G0–G5.
+Two receiving ports on a joint wire plus the incidence and local devices
+suffice for all small schemes. Principal witnesses and every mixed match are
+forced or tested. Identifies exactly the labelled cover fibre and raw
+symmetries. The directed comparison category still needs P01.3.
+
+2026-12-29 17:01 UTC. At P01.6 the shared suite passed 21 tests.
+Checking that older snapshot with a newer workflow validator reported
+missing cross-phase input projections. The complete validation passed on
+the matching current snapshot `500a657`. The updated shared interface
+also requests a physical compilation of the displacement resource from
+anonymous readings. Plan a separate fixed-preparations adapter with its
+access assumptions and costs after the descent proof.
