@@ -104,3 +104,15 @@ check at 427e27d met missing shared input projections during setup.
 Rechecking 9229e75 passed after the architecture update. Next prove an
 exact obstruction with costs, specialize to D, and assemble one
 multiplicity-bearing absolute Galois representation through all levels.
+
+### Cost and ambiguity
+
+2026-12-29 17:04 UTC. [P13.6–8 v1](cost.md). P13.6 gives an exact
+criterion with arbitrary uncertainty sets and unequal losses. P13.7
+specializes it to projections on the genuine multiplicity directions
+at every matrix level. P13.8 uses P13.5 at a95b4ea to give the sharp
+separated-list cost threshold for bounded recurrent probes with full
+real cone. Finite total reciprocal cost can hide even a negative identity.
+The shared suite passed 27 tests at the previous commit. No signed
+review. Next apply the criterion to the labeled Artin intervals, then
+prove the tower construction and local formula.
