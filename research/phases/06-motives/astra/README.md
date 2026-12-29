@@ -49,6 +49,7 @@ Each note specifies its hypotheses, references, failures and adapter.
 | P06.10 | v1 · Sign from growth of finite relation ranks and torsion equality criterion | P06.9 at `28928fb`, P06.6, P06.5, C, D, F, K | [Growth theorem](growth.md#growth-theorem). Positive trace on every normalized curve-pair space. Integrality still needed. |
 | P06.11 | v1 · Open symmetric vanishing, Hilbert dimension and all curve traces | P06.9 at `28928fb`, P06.10 at `f58c6f9`, P06.2, J | [Symmetric vanishing](symmetry.md#symmetric-vanishing-and-primitive-realization). Additive positive functor. Tate and tensor coherence separate. |
 | P06.12 | v1 · All curve arrows, composition, adjoint, descent and generic test | P06.7–10, J at `2319112`, D, I | [Covariant comparison](jacobian.md#covariant-correspondence-theorem). Integral point differences before rationalization. |
+| P06.13 | v1 · Full Tate comparison and coherent extension towers | P06.11 at `2319112`, P06.12 at `ad38377`, P06.2–3, P06.8, T, J | [Fullness theorem](tate.md#fullness-theorem). One column per simple. Chosen field inclusions. |
 
 ## 2026-12-29 · 16:47 UTC
 
@@ -231,3 +232,22 @@ curve. The source record notes the ill-typed order in one published
 formula and the inverse line in the autoduality sign. Next prove that
 the trace realization uses each simple column once, construct coherent
 tower comparisons, and turn the open zero test into a finite search.
+
+## 2026-12-29 · 17:20 UTC
+
+P06.12 at `ad38377` passed 27 tests. P06.13 uses the same open arrow
+algebra with two independent dimension calculations. Source T makes
+the sum of block sizes equal to twice the genus. The positive trace
+already has that total by P06.11, forcing each multiplicity factor to
+be one. The colimit yields a coherent choice on all finite field
+inclusions. Raising Frobenius can merge different blocks and admit
+new arrows.
+
+Two priorities remain for curves. Prove a finite synthesis using
+finite locally free spans, a generic ratio algorithm and the P06.3
+witness before querying any update trace. Also test coherence under
+*all* field embeddings with trivial Hilbert target action. A conjugate
+embedding fixes the base inclusion yet can move newly admitted maps.
+Treat the need to retain the Frobenius transport as a potential
+obstruction. Tensor coherence with arbitrary higher cycles, families
+and the joins remain separate.
