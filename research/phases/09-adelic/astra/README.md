@@ -136,3 +136,19 @@ assume local factors, reducedness, a field or an invertible response label.
 Next prove the two implications in item 1. In parallel in the logical
 sense only, the operational recognition, full arrow category and
 regularisation questions remain open.
+
+## 2026-12-29 · 16:56 UTC · Two peak gaps and dilation symmetry
+
+**P09.3 v1 · Proposed.** [Lattice test](lattice.md#proof-of-the-lattice-test)
+and [multiplier test](lattice.md#proof-of-the-multiplier-test).
+Depends on P09.2 at `0c87d9c`, response criterion and comparisons.
+For the chart and perfect balanced pairing in that note, the two
+isolation gaps produce discrete cocompact response groups. With no
+proper open ideal, the translation group is a line over its discrete
+multiplier field exactly when the observed dilations act irreducibly.
+The scale is a non-zero-divisor. The last implication proved is
+faithfulness and discreteness. It remains to derive that this scale is
+a unit, prove globality and supply the operative ring and pairing tests.
+No classification theorem used. Next work on P09.6, the split into a
+real part and compact open rings. Test the open-ideal exclusion against
+a square-zero compact extension.
