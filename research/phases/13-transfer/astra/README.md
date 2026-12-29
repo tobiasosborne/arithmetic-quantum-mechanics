@@ -152,3 +152,15 @@ committed workflow check. The tower uses analytic readings. Physical
 origin, mixed comparison and positive interpolation remain separate.
 Next prove weighted change of level and reciprocity identities and the
 obstruction to making the fusion table itself a Gram.
+
+### Open level maps
+
+2026-12-29 17:13 UTC. **P13.14–15 v1** [Double-coset weights, linked
+words, Dedekind quotients and higher intersections](levels.md). Uses
+P13.12–13 at ca9a060. Induction uses square-root index ratios on open
+wires. Mixed projections retain more than the rank list. Pairwise
+commuting subgroups give an alternating zeta law. The general correction
+is the signed higher homology at each frequency. The previous tower
+commit passed 27 tests and the workflow check. Next seek an actual
+arithmetic failure of naive inclusion–exclusion and a universal
+obstruction to making the fusion table itself a Gram.
