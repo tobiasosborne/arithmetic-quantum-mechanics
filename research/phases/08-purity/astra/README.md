@@ -106,3 +106,26 @@ Review the independent preparation in P08.2 and the twist and projection
 here. P08.1 needs the graph calculation next, then full indexed cuts.
 The newly installed suite passed 11 tests. No result on classical RH,
 finite-field RH or the Hodge index inequality was used.
+
+## 16:58 UTC · Graph form, adjoint and rejection
+
+P08.3 at `9e7a182730bb723361dbfeec157ef7befb537d1f`.
+[P08.5](graphs.md#p085--the-graph-cut-and-its-step--v1--proposed)
+v1 is **Proposed**, using P08.3, V1–5, C1–2. Step ⟨1⟩3 keeps the
+whole equalizer scheme, ⟨1⟩4 gives the form and sharp point bound,
+⟨1⟩5 gives the inverse and adjoint on all geometric arrow labels.
+A coefficient Frobenius is essential away from base-defined labels.
+[P08.6](graphs.md#p086--a-forbidden-response-and-a-rank-warning--v1--proposed)
+v1 is **Proposed**, using P08.5 and P08.2. It rejects the page 9
+response by a single signed coherent sum and proves rank collapse
+for the repeated factor including degree-two base change. These
+statements concern candidate coefficients. They do not assert the
+companion's orbit counts or identify a curve by its equation.
+
+Next build the full action and integral multiplicity spaces. Credit
+P06's [16:47 lead](../../06-motives/astra/README.md) at `b5a986f`
+on high symmetric powers and two Jacobians. Investigate an independent
+multilinear vanishing proof by weighting each coordinate in both
+Abel maps and extracting one coefficient. No P06 or P07 output is
+imported. Review the geometric alphabet and all limit normalizations
+before using these proposals.

@@ -85,3 +85,18 @@ or proof replay are claimed.
   smooth integral curves over perfect fields have discrete valuation
   local rings. Intersections on a scheme sum over its top-dimensional
   components with generic lengths. Used in P08.3 and P08.1.
+
+- **V5.** Lemmas 36.6 [0CCB](https://stacks.math.columbia.edu/tag/0CCB),
+  36.8 [0CCD](https://stacks.math.columbia.edu/tag/0CCD),
+  36.10 [0CCF](https://stacks.math.columbia.edu/tag/0CCF) and
+  Remark 36.11 [0CCG](https://stacks.math.columbia.edu/tag/0CCG),
+  pp. 71–72. Relative Frobenius on a smooth variety over a field of
+  characteristic $p$ is finite, a universal homeomorphism of degree
+  $p^{\dim X}$. Iteration factors through the successive twists.
+  P08.5 uses dimension one and the canonical identification of the
+  $q$-twist over $\mathbb F_q$.
+- **C2.** Lemma 2.3 [0CCK](https://stacks.math.columbia.edu/tag/0CCK)
+  p. 2. A nonconstant map of curves to a normal curve is flat.
+  Used in P08.5 with smooth integral target. A finite flat module in
+  the resulting local calculation is free over a discrete valuation
+  ring by choosing lifts of a residue basis and using torsion-freeness.
