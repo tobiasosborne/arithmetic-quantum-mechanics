@@ -216,3 +216,24 @@ length $mnd$ where premature reduction would give $m$.
 and complete workflow validation. Next isolate first the trace quotient
 that is intrinsic to the raw span calculus, then identify the extra
 conditions for numerical cycles and for spectral recovery.
+
+### Trace programme and new obstruction
+
+2026-12-29 17:30 UTC. P01.13 at `c899d88` passed 27 tests and
+workflow validation. The next steps are now separated by type.
+
+* P01.14. For finite local tests, linearize complete spans and close
+  by matching the boundary. Aim to compute the entire trace radical,
+  every interpolation space and the finite-restriction completion.
+* P01.15. Determine the full object fibres of that completion and of
+  extension-field counts. Test whether all finite local counts already
+  determine the formal neighborhoods, including over a base.
+* P01.16. Two disjoint sections of the projective line are rationally
+  equivalent as cycles, but a reverse span selects one of them. A
+  quotient keeping ordinary witness composition appears unable to give
+  numerical motives even if one changes its trace. Prove the obstruction.
+* P01.17 and following. Give a separate signed criterion and fibre test
+  for numerical correspondences. The [P06 author](../../06-motives/astra/README.md)
+  has a proposed matrix-history language, with P06.7 at `7182838`.
+  Treat that application as a named hypothesis. Supply an explicit
+  adapter and separate any unconditional structural argument.
