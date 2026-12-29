@@ -99,3 +99,16 @@ and projective embeddings, then a direct comparison proof for all maps.
 The shared tests directory first appeared empty at 16:53 UTC.
 `python3 -B -m unittest discover -s tests` returned 5 with no tests.
 The programme, P06, P07 and P11 cards are now available and read.
+
+**P03.4 · proposed.** [Projective inverse](projective.md#intrinsic-construction-and-proof),
+steps 1–9. Depends on P03.3 `0e33475`, its prior pins and
+[source record A](sources.md#a--graded-algebras-and-their-schemes).
+Every nonempty projective scheme over a finite commutative ring, including
+singular and infinitesimal structures, admits the three-list realisation
+in a high polarization. It determines the polarized scheme with the
+precise unit and base ambiguity. The algebraic portion works over
+Noetherian rings. Source files were inspected locally at the pinned
+Stacks revision. No external files are included in the commit. The
+P03.3 commit passed four shared tests after they appeared. At 16:57 UTC
+the next steps are all-map comparison and an effective bound for (C).
+The groupoid of unpolarized comparisons is still open.
