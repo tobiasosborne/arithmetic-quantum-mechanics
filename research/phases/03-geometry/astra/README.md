@@ -170,3 +170,11 @@ identify the roles from commutation of partial adjoints, and cancel a
 possible line-module ambiguity even over nonlocal rings by coprimality.
 Need to prove this without assuming a free rank-one corner. Then give
 affine descent, regular open comparisons, base change and pencil controls.
+
+**P03.10 · proposed.** [Qubit apparatus](qubits.md#proof) uses the
+definition of P03.1 `dee9d84` and P03.3 `0e33475` step 1. Exact
+two-copy swaps recover a tricharacter, its three unordered address
+roles and the rectangular array product. Handles may be infinite,
+but incidence and reuse are now explicit resources. No uniform state
+on an infinite alphabet. Next prove cancellation of the two and three
+copies with no local, Noetherian or freeness assumption. 17:10 UTC.
