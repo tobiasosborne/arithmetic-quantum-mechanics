@@ -274,3 +274,14 @@ synthesis, and no diagnostic discharges a proof premise.
 The workflow and 27 shared tests passed at 5a079ee. Next prove effective
 descent on coefficient covers with all overlap arrows and scalars. Retain
 the difference between gluing a process and gluing its presentation.
+## 2026-12-29 17:24 UTC · Effective coefficient descent
+
+| Claim and proof | Dependencies | Proposed output | Boundary |
+| --- | --- | --- | --- |
+| [P05.19 v1](descent.md#p0519--effective-linear-descent-and-the-sharp-ring-boundary) | None. [S5](sources.md#s5--descent-of-modules) is a direct source comparison. | Full semimodule descent by finite linear systems. Over rings this is the sharp universal cover condition already on the scalar amplitude unit after base change. | No maximality claim for semiring covers. |
+
+All seven diagnostics and the shared checks passed through 10b10ee.
+The next step is effective descent of projection sectors, using dual
+bases and Hermitian forms, and the obstruction for the free charts.
+Then compare the smallest descent-closed positive calculus with a
+positive retraction condition that avoids losing real order.

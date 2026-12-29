@@ -68,3 +68,23 @@ extensions. The paper's hypotheses impose strong matrix sparsity.
 A complex coherent envelope of wire exchanges requires separate scalar
 and superposition rules. No probability prescription or transfer to a
 new coefficient system is inferred from this comparison.
+## S5 · Descent of modules
+
+The Stacks Project Authors, [Descent, chapter 35](https://stacks.math.columbia.edu/download/descent.pdf#page=11),
+[Definition 35.4.5](https://stacks.math.columbia.edu/tag/08WL),
+[Theorem 35.4.22](https://stacks.math.columbia.edu/tag/08XA), tags 08WL
+and 08XA. Read pp. 11–15 of the chapter PDF including the module
+comparison, equalizer and proof of Theorem 4.22 on p. 15. Checked its
+current HTML statement as well. PDF SHA-256
+`90a60ab0e7182cf97328cbca6eb4be261dd6ab6e8089e40c6a0b15122ccbe3c2`.
+
+The source identifies effective descent for all modules over a
+commutative ring map with universal injectivity as a map of modules.
+The latter means injectivity after tensoring by every module. It is
+different from a radicial morphism of schemes. Its overlap isomorphism
+in §4.14 carries the second pullback to the first. In the proof here we
+take its inverse, from the first pullback to the second. P05.19 gives
+its own finite-equations proof for semirings with an explicit cover
+condition, and identifies the condition over rings. The Stacks statement
+is a comparison. It is not invoked for semirings, for Gram positivity
+or for Hermitian descent.
