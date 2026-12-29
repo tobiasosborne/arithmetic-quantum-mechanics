@@ -79,3 +79,7 @@ The [card](../README.md), [interface v1](../../../INTERFACES.md), [register](../
 ### P04.13 · Maximal physical privacy
 
 **2026-12-29 17:14 UTC.** [Simultaneous phase decomposition v1](privacy.md#proof). For any $d$ orthogonal pure alternatives on at least three sites with equal proper physical marginals, all nonempty proper erasures are measure-and-prepare and the optimal reference trace error is exactly $1-1/d$. Robust bounds and a one-site attaining decoder. Depends on P04.12 `de35bd0`. [FDY](sources.md#fdy) is a comparison. The completed workflow validator passed on `de35bd0`. Re-read the live card, [join test](../../../contracts/joins.md#jphysics1) and adapters. Explicit outstanding controls include the dimension-49 collision, anonymous fifth-ray test, instrument compilation, and the map from a classical gauge diagram to a physical encoding.
+
+### P04.14 · The missing common representation
+
+**2026-12-29 17:17 UTC.** [Orbit criterion v1](orbit.md#proof). For any finite coordinatewise gauge action, a diagonal twirl exactly implements restricted match classes. The coherent lift requires common record registers, a phase reference and two further matrix tests. All representative success cost is sharp. A classical selector has no coherent inverse. Depends on P04.12 `de35bd0` and P04.7 `8db8f05` for the optional application. P04.13 `a7f862b` passed the shared tests and pinned workflow. Next build a deterministic finite-range coherent encoder with a counted depth budget and a sharp ring lower bound.
