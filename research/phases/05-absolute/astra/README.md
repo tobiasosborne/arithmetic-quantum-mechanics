@@ -133,3 +133,11 @@ instructions require all pre-commit unit tests and post-commit workflow
 checks, now applied systematically. Next give the finite normalization and
 implementation theorem, the Bell discriminator and the comparison using
 channels, then the universal coefficient theory.
+## 2026-12-29 16:59 UTC · Direct source checks
+
+[Pinned comparison sources](sources.md) separate cycles, ordinary affine
+reflection and two one-element conventions from the proofs above. The
+workflow check for P05.7 passed at 6cd81a7, with 20 unit tests before
+commit. Restart at finite physical implementation. The coefficient-free
+presentation will need to distinguish permutations of wires from
+permutations of basis vectors.
