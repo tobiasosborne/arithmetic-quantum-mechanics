@@ -4,8 +4,9 @@
 
 29 December 2026 · Restart from local main `5e21c92`. All thirteen
 [programme targets](research/README.md#programme-targets) remain **Open**.
-Each has a committed Astra ledger. The [standing brief](research/BRIEF.md)
-sets the research standard. The proposal motivates the questions and the
+Each has a committed [Astra ledger](research/phases/README.md).
+The [programme](research/PROGRAMME.md) gives the full goal and the
+[standing brief](research/BRIEF.md) sets the research standard. The proposal motivates the questions and the
 immutable `archive/` contributes no premise, instruction or verdict.
 
 **Leading question.** Can a single vocabulary of experiments recover
@@ -18,9 +19,9 @@ of the open operations.
 
 | Owner | Write scope | Work in progress |
 | --- | --- | --- |
-| Records coordinator | Root workflow and licensing, [register](research/README.md), `notes/`, workflow scripts and tests | Maintain records, check dependencies, prepare the reader's guide and verify a committed snapshot. |
-| Programme and architecture authors | Programme, [brief](research/BRIEF.md), [interfaces](research/INTERFACES.md), phase cards, `scripts/check_contracts.py`, `tests/test_contracts.py` | Specify the common inputs, outputs, dependencies and briefs. |
-| Proposal author | [Proposal and companions](proposal/READING-GUIDE.md) | Preserve the original material and verify its provenance. |
+| Records coordinator | Root workflow and licensing, [register](research/README.md), `notes/`, workflow scripts and tests | Keep the [guide](notes/overview.md), register, review evidence and links consistent at each handoff. |
+| Programme and architecture authors | Programme, [brief](research/BRIEF.md), [interfaces](research/INTERFACES.md), phase cards, `scripts/check_contracts.py`, `tests/test_contracts.py` | Maintain the declarations, fields, comparison tests and phase scopes. |
+| Proposal author | [Proposal and companions](proposal/README.md) | Preserve the release and its provenance separately from the active studies. |
 | One persistent GPT-6.3 Astra prover per phase | Each assigned `research/phases/NN-slug/astra/` only | Work all thirteen targets in parallel. Maintain the local index, proofs, checks, gaps and next step in each area. |
 
 ### Conditional imports and integration
@@ -29,9 +30,36 @@ The [contract graph](research/INTERFACES.md#contract-graph) gives each
 conditional input a version. No phase needs to wait for another to start.
 An unproved premise stays in the conclusion of any implication using it.
 The [seven joins](research/INTERFACES.md#integration-schedule) need their
-own [comparison proofs and failure tests](research/contracts/joins.md). Keep P06, P07 and P08 independent before
-comparing their constructions. Keep the P12 construction independent of
+own [comparison proofs and failure tests](research/contracts/joins.md).
+Read the [twelve required input fields](research/INTERFACES.md#what-each-consumer-actually-needs)
+and [opening differences](research/INTERFACES.md#opening-adapters) before
+substitution. Keep P06, P07 and P08 independent before comparing their
+constructions. Keep the P12 construction independent of
 the conclusions P13 can import. The advisor guides integration.
+
+### Phase checkpoint
+
+At `ea76380856695a6ae1bb64418c92d1e6637d82b1`, 17:03 UTC on 29 December,
+the ledgers reported the following work. **Every draft is provisional.**
+The short revisions pin the ledger entries. The links open the live files,
+where the next steps may already have moved on. These questions record
+what remained at this checkpoint, without setting a limit on ambition.
+
+| Ledger | Last ledger edit | Draft in scope | Next question at this checkpoint |
+| --- | --- | --- | --- |
+| [P01](research/phases/01-foundations/astra/README.md) | `6c5a3e0` | Positive atlas recognition with supplied incidence and local devices | Which directed comparisons descend, and what access do displacement controls require? |
+| [P02](research/phases/02-rings/astra/README.md) | `9229e75` | Record channels and a consistency test on diagrams | What memory and frame choices suffice for common recovery across sections? |
+| [P03](research/phases/03-geometry/astra/README.md) | `b8a9a0a` | Effective tests for supplied geometric witnesses | How does arbitrary local transport relate to finite comparisons and their physical implementation? |
+| [P04](research/phases/04-physics/astra/README.md) | `5b2b203` | Linked observations for diagrams of invertible Boolean packets | Can the fixed counts predict a withheld observable under the allowed operations? |
+| [P05](research/phases/05-absolute/astra/README.md) | `24c4b59` | Three-copy Bell protocol with specified control and preparation | How do predictions change when comparisons include all channels? |
+| [P06](research/phases/06-motives/astra/README.md) | `8653fff` | Local signed readout and leading intersection | What is the kernel on open experiments, and how do tensor products, duals and extensions act? |
+| [P07](research/phases/07-graded/astra/README.md) | `847f0a0` | Coherence for separated degrees and a proposed extra input of pointed neighbourhoods | Can the additional access be realised and costed before any trace comparison? |
+| [P08](research/phases/08-purity/astra/README.md) | `212982a` | Finite spans with scheme lengths for curves | Does composition descend to the null quotient with spectators, retaining the intended ranks? |
+| [P09](research/phases/09-adelic/astra/README.md) | `ad6e86e` | Completion under a rational subfield hypothesis | Can an additive lattice force common dimension and the required integral structure? |
+| [P10](research/phases/10-descent/astra/README.md) | `67046af` | Surface obstruction and finite cochain diagnostics | Which simultaneous witnesses and noncommuting probes admit operational recognition? |
+| [P11](research/phases/11-reciprocity/astra/README.md) | `dad047c` | Unramified covers and an audit of geometric hypotheses | Are the four Lie conditions available, and which actions still need identification? |
+| [P12](research/phases/12-analytic/astra/README.md) | `88f0156` | Local functional, reflected pairing and marked dynamics | Can local data justify the gluing and remove the reflection independently? |
+| [P13](research/phases/13-transfer/astra/README.md) | `427e27d` | Divisor criterion, Mellin tests and local Euler factors | What controls each multiplicity block under error, and which completion statements still need a bridge? |
 
 ### 2026 RH results supersede the original framing
 
@@ -68,7 +96,6 @@ These are external source pins, with no change to project review status.
   at `cd181234705059a5719c24808d66945e79a23cab` distinguish the
   open-strip conclusion for all Dirichlet characters from the primitive
   statement. Keep the verification records for the two projects separate.
-
 - **S.T is a separate, stronger input.** See the
   [P13 addition at `4ee6c4e`](research/phases/13-transfer/astra/sources.md#s-a-separate-verified-strengthening-for-artin)
   and Sernau's [statements, lines 667–682](https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/Statements.lean#L667-L682)
@@ -93,15 +120,44 @@ extension is imported.
 
 ## Review queue
 
-No signed different-model verdict has been registered. The first review
-should identify a claim and revision, check the exact inputs, proof and
-source applications, and record any obstructions before accepting a
-downstream use. See the [register](research/README.md) and
-[review record](notes/formalisation.md#review-record).
+There is no signed acceptance. The [five indexed proposals](research/README.md#integrated-claims)
+locate the first comparisons. A reviewer using a different model must pin
+the precise revisions and [sign each verdict](notes/formalisation.md#review-record).
+The register controls status. A ledger report or successful command alone
+changes none of it.
 
-## Next actions
+1. For **P12.1** check the local terms, real place, cutoff estimates and
+   boundary hypotheses. For **P13.1–2** check the visible subspaces,
+   summability and vanishing conditions before using them in **P13.3**.
+2. Compare **P12.1** with **P13.3** on the
+   [same centred tests](research/contracts/joins.md#jtransfer1).
+   Check signs, both endpoints, the three integration measures and the full
+   polarised identity. Equality of scalar readings leaves the multiplicity
+   comparison open. A transferred positivity argument cannot establish the
+   independent construction.
+3. For **P13.4** check the arithmetic Frobenius convention, inertia
+   invariants and finite omissions against A.T and S.T separately. The
+   [P12 source notes](research/phases/12-analytic/astra/sources.md) give
+   further leads with their own hypotheses. Require separate checks for
+   completed formulas and wider families.
+4. For the other joins start with the
+   [comparison tests](research/contracts/joins.md) and each phase's
+   current ledger. Record the first incompatible input, failed argument,
+   proposed repair, lost scope and next test. Keep changed proofs in the
+   queue until the repair itself has a verdict.
 
-Finish the entry page and offline guide. Validate the register, review
-evidence and links on one revision against the live cards and contracts.
-Keep unresolved joins and the next decisions explicit. Use the
-[shared lock](AGENTS.md#shared-checkout) for all local commits. No pushes.
+## Operational handoff
+
+The [entry page](README.md) gives the [snapshot commands](README.md#check-one-revision).
+The shared work continues on local main. Use the
+[common lock](AGENTS.md#shared-checkout) with explicit files and retain
+the revision printed inside the lock. Never push from this assignment.
+
+A P01 check at `c1dcfc9` once read newer requirements for fields added
+later. Since `0c41c3f`, the committed check runs the contract checker in
+the selected Git export. The earlier revision now passes. A directory
+snapshot uses the invoking checker and has no Git history check.
+
+At the next handoff refresh the checkpoint, preserve outstanding review
+pins, and revisit every dependent row if a statement or source changes.
+Do not infer closure from the number of drafts or from green tests.
