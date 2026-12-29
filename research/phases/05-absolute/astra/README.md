@@ -141,3 +141,12 @@ workflow check for P05.7 passed at 6cd81a7, with 20 unit tests before
 commit. Restart at finite physical implementation. The coefficient-free
 presentation will need to distinguish permutations of wires from
 permutations of basis vectors.
+## 2026-12-29 17:00 UTC · Physical compilation
+
+| Claim and proof | Dependencies | Proposed output | Boundary |
+| --- | --- | --- | --- |
+| [P05.8 v1](instruments.md#p058--exact-control-compiler-and-finite-probability-test) | P05.3, P05.5, P05.7 at fa9e531, e471c4f, 6cd81a7 | Regular control circuit, exact heralding scale, trace test, successive failures and additive event error bound. | Visible control unitaries, routing, controlled swaps and Born readout supplied. |
+
+[Pinned sources](sources.md) at 2688152. Next test the exchange Bell sector,
+then contrast comparison by every channel with the supported site. No
+hardware locality follows yet.
