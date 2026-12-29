@@ -165,3 +165,17 @@ several places. The comparison for changing the compact open subgroup is
 given on the assembled product. P09.3 at `676f43f` passed the 20 tests
 available at that revision. Next control a compact local ring and its
 constant fields, then split the action of a rational parameter.
+
+## 2026-12-29 · 16:59 UTC · Bounded constants
+
+**P09.7 v1 · Proposed.** [Counting and generation](constants.md#counting-lemma)
+and [constant bound](constants.md#constant-bound). The local proof
+uses only a compact open profinite local ring in a nonzero ambient ring
+of prime characteristic with no proper open ideal. Its application uses
+P09.2 `0c87d9c`, P09.3 `676f43f` and P09.6 `f687705`.
+Finite subfield degrees divide a common positive integer obtained from
+the leading index polynomial. Thus the infinite recovered field has a
+transcendental element. The proof also gives finite generation of all
+ideals of each compact local block. The number of initial resolutions
+needed to determine that polynomial is not bounded here. The next
+missing implication is to make the chosen rational action local.
