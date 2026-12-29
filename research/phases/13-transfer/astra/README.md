@@ -260,3 +260,26 @@ can kill every intertwiner without changing a single one-leg conjugacy
 record. P13.24–25 at 5ea2d27 passed 27 tests and the snapshot check.
 Next trace multiplicities back to delayed prime measurements, then
 handle exact half-line interpolation and omitted factors.
+
+## Owner stop · 2026-12-29 17:33 UTC
+
+Stopped on instruction. All drafts P13.1–28 remain **Proposed,
+unreviewed**. Last committed proof step is [P13.28 ⟨1⟩3 and
+QED](endpoint.md) at e8c20af. That snapshot passed 27 unit tests and
+the complete workflow check. It requires common lifts across legs.
+The strongest tower and arrow statements are P13.12–13 at ca9a060
+and P13.24–25 at 5ea2d27. The transfer still needs independent review
+and comparison to a physically constructed P12 model.
+
+**Unfinished scratch, no proof or claim.** Restart from P13.16 (3)
+and P13.19 with a translated compact test. Investigate recovering
+the time trace as the almost periodic part of the positive-delay
+prime signal after subtracting the growing pole term. For first
+powers alone the square contribution may leave a constant proportional
+to the invariant multiplicity difference for symmetric and exterior
+squares. The exact coefficient, uniform remainder, inverse from tail
+data and stability are unchecked. Do not square the raw response to
+infer multiplicity. Other unfinished items include the full finite
+Euler boundary correction under changing center, the jet interpolation
+adapter, and extensions beyond the audited finite-image and abstract
+criteria. No signed verdict or blanket GRH input.
