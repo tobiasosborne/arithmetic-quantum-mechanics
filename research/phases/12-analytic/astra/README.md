@@ -269,3 +269,18 @@ each, retaining the P08 independent cut as a named hypothesis.
 P12.12 at `9b5721a` passed 27 tests and the complete workflow
 check. Next prove suspension with the exact Haar factor and the
 P08 comparison, including the quotient weights under extension.
+
+### 17:28 UTC · suspension and boundary masks
+
+- **P12.14 v1 · Proposed.** [Continuous time and base change](suspension.md),
+  ⟨1⟩1–7. Depends on P12.13 `bd3b4f8`, P12.1 `598a78c`,
+  P12.3 `6ee8c2b`, P12.6 `34e470b` (Fourier approximation only).
+  The continuous generator is the first derivative with unitary
+  boundary condition. The normalized extension isometry has a
+  finite average adjoint and the enlarged trace splits into all
+  modulations. Two isolated endpoint constraints do not remove
+  periodic polar terms.
+
+P12.13 passed 27 tests. Next prove the conditional comparison with
+the actual P08 forward graph law, retaining its input dependencies
+and the exact ambiguity on base-changing the labels.
