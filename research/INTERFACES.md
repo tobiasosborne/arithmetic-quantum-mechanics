@@ -105,6 +105,8 @@ Joins are open comparison theorems for later human or advisor integration.
 Inputs here are candidate records, including any assumptions they carry.
 Only assembly waits. Provers may develop each side and a conditional
 comparison now. No join discharges its own dependencies.
+The [integration tests](contracts/joins.md) specify the common domains,
+comparison maps, failure cases and observable distinctions for each result.
 
 ```contracts
 J.space@1 : Reconstruction | P01.duality@1 : Duality, P02.rings@1 : RingModel, P03.geometry@1 : Geometry, P05.absolute@1 : Apparatus, P09.adelic@1 : GlobalField, P10.descent@1 : Obstruction
