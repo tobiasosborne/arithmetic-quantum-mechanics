@@ -196,3 +196,12 @@ deterministic selectors are explicit. The split dual-number identity
 has probabilities 1/4 or 1/2 on the two doubled-wire conventions.
 Suite passed 27 tests at 369b34b. Next attack the channel obstruction
 even without a basis promise, using product compatibility.
+### RingModel.charts
+
+**P02.20 v1** · [Finite affine inverse and local factors](12-local.md),
+proposed. Uses P02.5–6 at fa689bc, P02.9 at 5b308ec and P02.11 at
+0cfa29a. Test repeated use of one component, composable nilpotent
+quotients and repeated base change. All finite bases and finite
+coordinate rings are covered. An infinite base is a different
+quantifier. This gives canonical local factors for the tensor-channel
+obstruction. Tests passed 27 cases at bfc25b2.
