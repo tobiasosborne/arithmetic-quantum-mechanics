@@ -134,3 +134,14 @@ This supersedes the P01.7 candidate only.
 
 2026-12-29 17:08 UTC. Next check the intrinsic commutator centroid,
 especially splitting in characteristic two and the exact arrow fibre.
+
+**P01.8 v1 · [Intrinsic arithmetic groups](centroid.md#intrinsic-arithmetic-group-theorem).**
+Proposed local group theorem using P01.7 at `c43395a` only for
+readout. The commutator centroid recovers any unital commutative
+ring including mixed characteristic. A two-lift test is necessary,
+as the quaternion counterexample shows. The arrow part is split out
+as P01.10.
+
+2026-12-29 17:10 UTC. P01.7 passed 27 tests and the complete workflow
+check. Next prove the intrinsic arrow test and show why the observed
+arrow fibre can exceed the orbit of a change of frames.
