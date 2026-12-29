@@ -67,3 +67,7 @@ The [card](../README.md), [interface v1](../../../INTERFACES.md), [register](../
 ### P04.11 · Optimal raw costs on connected cycles
 
 **2026-12-29 17:09 UTC.** [Noisy call model v1](cost.md#proof). For the two curve counts, exact-order worst-case total and per-edge copy, parallel time and causal root time bounds, including the crossover from noiseless to independent slope errors. Lower bounds permit joint processing of all returned states. Upper bounds use only repeated tokens and site readout, no inter-call quantum memory or arithmetic labels. Fresh unlabelled samples give zero information. Depends on P04.10 `8922bc7`, P04.5 `e70f9ff` and P04.3 `da86c98`. Next separate *physical* privacy and coherent recovery from these calibration statements.
+
+### Source checkpoint and next obligation
+
+**2026-12-29 17:11 UTC.** P04.11 at `acea56b`, 27 tests passed. [KL, BO, K and DKLP](sources.md#kl) now record the inspected primary statements for comparison. No quantum recovery assertion follows from a gauge match yet. The next proof must start with an actual encoding isometry and calculate the whole complementary channel. Perturbative phase stability needs a separate quantitative source and verification of its locality and consistency hypotheses.
