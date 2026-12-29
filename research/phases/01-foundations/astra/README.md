@@ -237,3 +237,15 @@ workflow validation. The next steps are now separated by type.
   has a proposed matrix-history language, with P06.7 at `7182838`.
   Treat that application as a named hypothesis. Supply an explicit
   adapter and separate any unconditional structural argument.
+
+**P01.14 v1 · [Finite local trace quotient](finite-trace.md#full-trace-and-interpolation-theorem).**
+Proposed local proof using P01.13 at `c899d88` and G0–G3. The trace
+radical is exactly the joint kernel of all witness matrices. Finite
+interpolation realizes every equivariant matrix via an inclusion-exclusion
+over quotient rings. The completed arrow spaces are products of all
+intertwiner spaces. An explicit missing inverse separates completion
+from the literal finite-linear quotient.
+
+2026-12-29 17:32 UTC. Next classify isomorphism of the original
+geometric objects in this completed trace theory and its relation
+to all finite point assignments and closed field spectra.
