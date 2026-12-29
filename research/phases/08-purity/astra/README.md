@@ -177,3 +177,21 @@ disjoint cycle factorization and the $k=0$ coefficient in ⟨1⟩6.
 No Tate theorem, Weil cohomology, positivity on a Jacobian or spectral
 data were used. Next convert projections to physical column probes and
 prove the fibre of choices simultaneously across towers.
+
+## 17:09 UTC · Primitive Hilbert space
+
+P08.9 at `9aed68a7e1d3626c13eb878853493f321d7a06af`
+passed 27 shared tests and scoped links.
+[P08.10](indexed.md#p0810--indexed-fillings-and-the-actual-step--v1--proposed)
+v1 is **Proposed**, using P08.5, P08.8 and P08.9. Its ⟨1⟩1–5
+build the primitive $2g$-dimensional cut from actual arrow columns
+with fresh orthogonal controls. Steps ⟨1⟩6–7 give the normalized
+step, full finite-field tower, covariant arrows, adjoints, trace
+comparison and exact natural unitary freedom. This meets the algebraic
+curve portion of P08.1 on the stated geometric presentation and control
+premises. P06.2 at `2f44064` is a comparison, never a premise.
+Do not infer that identified individual control labels were present
+in anonymous input. Review that distinction and the simultaneous
+choice over the geometric union. Next give a finite query method for
+relations, cumulative success accounting for unknown input columns,
+and a proof of the exact deficiency of graph-only probes.
