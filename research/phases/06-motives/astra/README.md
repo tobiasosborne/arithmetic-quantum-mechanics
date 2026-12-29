@@ -29,6 +29,7 @@ experiment and test its ability to detect multiplicity. Record the first
 missing implication if it cannot recover a primitive space. Recheck active
 files and run the test suite as it appears. This initial commit checks
 whitespace only. Work is confined to this directory.
+
 ## Local register
 
 All proofs below are **Proposed** by GPT-6.3 Astra. No admitted dependency.
@@ -54,6 +55,7 @@ can miss whole copies. Test whether a positive trace on all open
 correspondences fixes a smaller realization than its regular module.
 Investigate deriving integrality from high symmetric powers of projected
 curves via a line bundle on two Jacobians. This is a lead only.
+
 ## 2026-12-29 · 16:50 UTC
 
 P06.1 committed as `b5a986f`. Read the installed [card](../README.md)
@@ -68,6 +70,7 @@ finite certificate of fullness that needs no closed trace evaluation.
 A possible zero test for a divisor interface uses its ratio on two generic
 fibres, avoiding a named point or point list. This route remains unproved.
 Local tests still absent. All notes await independent review.
+
 ## 2026-12-29 · 16:53 UTC
 
 P06.2 committed as `2f44064`. Read [PROGRAMME](../../../PROGRAMME.md)
@@ -82,3 +85,22 @@ The ordinary RH results play no role in this finite-field argument.
 Next define the correspondence grammar, construct the normalized divisor
 category from two-fibre comparisons, and compare it with all closed tests.
 Still no project tests on last check.
+
+## 2026-12-29 · 16:56 UTC
+
+P06.3 and source T at `201f174`. Four shared tests passed immediately
+before that commit, superseding the earlier absence. The second route
+[local matrix histories](grammar.md) defines P06.matrix@1. Generate a
+finite presentation, glue to an equality vertex and compare relations
+of successive kernels. Plan to prove equality with numerical motives
+via the support filtration of coherent modules. This should work for
+smooth proper schemes beyond the projective case. The signed readings
+are not yet physical positive cuts.
+
+The first obligation is to derive the closing rule from finite tests,
+including independence of choices. Next compare the leading support
+with composition and every complementary context. For curves use a
+separate open quotient by ruling interfaces and test whether the
+two-generic-fibre method eliminates every trace query in reconstruction.
+This is a proposed new input calculus for P03 charts. Bare cycle access
+does not give its controls by declaration.
