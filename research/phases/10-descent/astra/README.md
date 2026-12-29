@@ -142,3 +142,30 @@ comparison even at a wild place. Obtain a genuine hierarchy of
 simultaneous finite étale witnesses and noncommuting probes. P09.3 at
 676f43f now offers a candidate lattice mechanism. Use its specified
 field and operational hypotheses conditionally in the converse.
+
+## 2026-12-29 · 17:02 UTC · Surface benchmark
+
+P10.6 is pinned at `65f2520`. **P10.7 v1 · Proposed.**
+[Residue circuit](surface.md#p107--a-residue-circuit-on-every-local-fibre).
+Depends on P10.1 (b37419d), P10.3 (5084b4e), Q2, M3 (b5859b1)
+and Q4 in the note. With the specified surface and its class extension
+supplied, local lifts exist. The selected primitive-pair formula at
+$2$ acts by multiplication modulo four, interchanging two amplitudes.
+This yields $-1$ on every preparation. All other places contribute
+$+1$. The argument uses the actual chart values, including at the
+boundary. It tests, and does not replace, P10.1.
+
+**Diagnostics.** Run `python3 -B research/phases/10-descent/astra/test_descent.py`.
+The [four exact checks](test_descent.py) passed. They enumerate 81
+order-three cochain tables, exercise the sign convention in cyclic
+algebras, the 12 primitive pairs modulo four and odd-prime residue charts
+for 3, 5, 7, 11 and 13. No local-field oracle or floating approximation.
+These checks do not prove any universal quantifier.
+
+**Restart.** Read the updated [import record](../../../INTERFACES.md)
+(fbc68b1) and [join tests](../../../contracts/joins.md). The P09
+field needed is GlobalField.localization. Next build simultaneous
+witnesses for all finite étale torsors, including maps and nested
+covers. Distinguish genuinely noncommuting transport from the scalar
+overlap reporting a successful constraint. An independent review and
+recognition from measured operational records remain outstanding.
