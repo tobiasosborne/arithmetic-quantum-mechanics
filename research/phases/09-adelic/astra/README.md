@@ -249,7 +249,7 @@ The existence of a physical approximating family and the distinction
 between a pointwise and a locally uniform limit are still required.
 The 27 tests and complete snapshot check at `c021705` passed.
 
-## 2026-12-29 · 17:11 UTC · Local recognition strategy
+## 2026-12-29 · 17:09 UTC · Local recognition strategy
 
 P09.10 committed at `7802db2`, 27 repository tests and complete
 snapshot check passed. A stronger candidate for P09.1 replaces a
@@ -273,3 +273,26 @@ many degree-one places give identical contraction types. Keep the
 chosen operations and forgetting them as distinct comparison types.
 Check all these assertions without using a named list of places on
 the inverse side.
+
+## 2026-12-29 · 17:11 UTC · Table inverse and topology
+
+**P09.1 v1 · Proposed.** [Control tests](controls.md#signature-and-image-tests),
+[topology lemma](controls.md#topology-lemma), ring and comparison proofs.
+No theorem needed for the local inverse. Optional separation and joint
+comparisons use the stated projections of P09.4 `c021705`, P09.10
+`7802db2` and P09.2 `0c87d9c`. Related ideas from P01.1 and
+P02.5 are credited there. Two reversible normalisers and closed
+commutator tables recover multiplication by an adjointable commutant
+test, under commutativity and a free cyclic evaluation test. Among
+second-countable locally compact additive topologies making all
+columns continuous, there is at most one. Existence, sufficient
+normalisers on every global model and compilation from anonymous
+refinements are distinct obligations.
+
+Rechecked updated root instructions, overview and current handoff,
+interfaces at `c5b5d92`, and integration tests. P02's requested
+projection is RingModel.quotients. Outputs requested by P10–P12 are
+GlobalField.localization, GlobalField.places and GlobalField.measures.
+The strategy note at `da29c3e` was committed at 17:09 UTC. Its
+complete workflow check passed. Next prove the arithmetic completion
+theorem and construct the forward normalisers.
