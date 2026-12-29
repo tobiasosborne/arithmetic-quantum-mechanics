@@ -72,6 +72,7 @@ Next write P11.2. Phase card and common tests pending at this checkpoint.
 | P11.9 | [Oriented correspondence v1](spherical-pair.md#p119--the-oriented-unramified-correspondence-v1--proposed), ⟨1⟩1–8. Exact V lines for the zero-orbit split even-rank SO sector and sharp all-rank obstruction | P11.4–8, BMR, V, E, AR and F for existence | Proposed conditional. Additional shtuka operators. No embedded-line equality via PF |
 | P11.10 | [Full-level compilation v1](modifications.md#p1110--full-level-compilation-v1--proposed), ⟨1⟩1–8. Locally compact weighted Hecke systems, base change and normalized branches | none | Proposed. Supplied group, subgroup, Haar and coherent refinement controls |
 | P11.11 | [All-level blindness v1](blindness.md#p1111--all-level-blindness-and-exact-replacement-v1--proposed), ⟨1⟩1–8. Exact one-wire algebra and indistinguishability for coherent controlled kernels at all levels | P11.10 at `297a524`, P11.9 at `086a822` for arithmetic only | Proposed. No noninvariant configuration markers or extra legs |
+| P11.12 | [Marked tower inverse v1](tower.md#p1112--recognition-of-a-marked-modification-tower-v1--proposed), ⟨1⟩1–7. Recover the discrete subgroup, phases and finite-index calculus | P11.10 at `297a524` | Proposed. Exposes configuration rays, relative positions and ambient group |
 
 **16:49 UTC.** P11.2 also gives a failure test for fractional multiplicities,
 a lost extension and a two-loop diagnostic. Root tests absent at inspection.
@@ -160,3 +161,12 @@ no arithmetic theorem. Its geometric example inherits F. Check
 ⟨1⟩8 / ⟨2⟩2 for the explicit base curve and the exact excluded external
 state resources in P11.11. Next address the opposite regime, when
 configuration incidence and coherent phase calibration are exposed.
+
+**17:14 UTC.** P11.11 at `e11aee3`. P11.12 gives a different image
+test once configuration rays, refinement and the frame action are
+marked. The stabilizer subgroup comes from one compatible choice of
+origins, and arbitrary phases have the closed-walk obstruction.
+Next treat all-rank positive and algebraic reconstruction from
+unramified $GL_n$ modifications. The spherical counterexample for
+orthogonal groups does not apply to a faithful general linear trace
+with access to the actual Frobenius topology.
