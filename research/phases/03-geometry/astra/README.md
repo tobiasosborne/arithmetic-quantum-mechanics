@@ -248,3 +248,14 @@ for a false primitive equality after $L$ independent tests, conditional
 on calibration. P03.12 `3fec2be` passed the complete workflow and
 27 shared tests. Next treat hidden witnesses over these same gates and
 explain the exact output quotient. 17:21 UTC.
+
+**P03.14 · proposed.** [Positive comparisons](positive.md#proof-of-recognition)
+depends on P03.12 `3fec2be`, P03.13 `5afe986`, P03.7
+`8a71a82` and the explicit object adapters there. All finite type
+schemes over a finite type integer algebra, given recovered affine
+charts. Finite lists of positive circuits with existential wires give
+exactly regular maps if and only if lifts exist on injective finite
+refinements and successful outputs agree. Witness multiplicities are
+forgotten. Point-indexed open contexts compare exactly before closure.
+Remaining tasks include the sharp unrestricted-list obstruction, the
+global atlas and physical costs. 17:23 UTC.
