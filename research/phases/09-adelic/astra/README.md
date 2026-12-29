@@ -63,3 +63,23 @@ contexts lose. Compare arrows and families with the consumers. No
 external step, numerical evidence, signed review or test suite yet.
 The phase card and programme overview remain to be checked as installed.
 Next prove P09.2 on the algebraic Weyl words before imposing any topology.
+
+## 2026-12-29 · 16:50 UTC · The joint word test
+
+Read the P09 card at `391a6a8`, proposal 18 and P10's requested scope.
+This implements the first cross-place test of P09.adelic@1. The proof
+uses no named place, additive subgroup or global scalar.
+
+| ID | Status and scope | Depends | Proof and boundary |
+| --- | --- | --- | --- |
+| P09.2 v1 | Proposed. Extreme normalised positive Weyl readings with ordered factorisation, equivalently extremality with cross-orthogonal joint support projections, are exactly character laws on mutual annihilators. | none | [Response criterion and comparisons](axes.md#proof-of-the-response-criterion). Global exact tests, no topology or preparation yet. |
+| P09.5 v1 | Proposed. Separate axial nonzero sets cannot replace the projections of jointly nonzero words even with extremality. | P09.2 same text, steps 1–2 | [Failure of the weaker test](axes.md#p095--why-the-two-axes-alone-fail). No assertion about additional joint probes. |
+
+**Repair and next decision.** The first attempted argument silently
+replaced the projection of the joint support by the axial support.
+P09.5 exhibits the missing off-axis term. P09.2 uses the projection
+explicitly. Next test how little dilation symmetry forces the multiplier
+field. Need a topological lattice criterion, arithmetic reconstruction
+and the actual physical limit. Neither the formal comb nor an extreme
+discontinuous reading is a normalised vector. Programme overview and
+test suite were still being installed at this point.
