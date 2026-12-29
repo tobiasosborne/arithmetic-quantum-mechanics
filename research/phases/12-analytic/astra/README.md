@@ -255,3 +255,17 @@ provide independent choices to compare, not physical inputs.
 P12.11 passed 27 tests. Next derive the function-field bridge
 with both the discrete and continuous tests and base change on
 each, retaining the P08 independent cut as a named hypothesis.
+
+### 17:26 UTC · discrete norm group
+
+- **P12.13 v1 · Proposed.** [Periodic gluing](periodic.md),
+  ⟨1⟩1–8. P12.1 `598a78c`, P12.2 `7cc7d8b`, P12.3 `6ee8c2b`,
+  P12.5 `5697d58` (finite identity only). A minimal finite
+  delay filter and reflected overlap give the closed distribution,
+  signs and finite cylinder. Without reflection strict interior
+  modes give positive continuous weights, an exact obstruction
+  to inferring a finite trace from positivity alone.
+
+P12.12 at `9b5721a` passed 27 tests and the complete workflow
+check. Next prove suspension with the exact Haar factor and the
+P08 comparison, including the quotient weights under extension.
