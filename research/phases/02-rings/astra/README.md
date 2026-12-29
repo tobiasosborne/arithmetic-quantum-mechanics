@@ -205,3 +205,14 @@ quotients and repeated base change. All finite bases and finite
 coordinate rings are covered. An infinite base is a different
 quantifier. This gives canonical local factors for the tensor-channel
 obstruction. Tests passed 27 cases at bfc25b2.
+### Sharp bound without a record assumption
+
+**P02.21 v1** · [Product obstruction and attainable error](13-products.md),
+proposed. Uses P02.3 at 9e0b952, P02.12–13 at 9229e75, P02.16 at
+369b34b and P02.20 at c08d73e. Any channel assignment respecting the
+tensor factors, identities and product projections has worst composition
+error at least one minus the reciprocal of the source Hilbert dimension,
+in half trace distance with arbitrary reference. One simultaneous
+assignment attains it and is strictly functorial on all surjections.
+Tests passed 27 cases at c08d73e. Next build the two distinct
+correspondence calculi and identify their exact contextual kernels.
