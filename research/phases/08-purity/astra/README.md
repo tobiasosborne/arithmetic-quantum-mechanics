@@ -342,3 +342,23 @@ boundary wire. Step ⟨1⟩8 is conditional on H12, P12.13 at
 multiplicities and states the phase-block choices not fixed by
 scalar data. Next check induction through ramified subcovers, then
 the full higher-weight problem.
+
+## 2026-12-29 · 17:33 UTC · Owner stop handoff
+
+Research stopped immediately on receipt of the 17:32 UTC instruction.
+**P08 remains Open. All notes unreviewed.** Last complete proposed
+argument P08.18 ⟨1⟩7 at `6307830a54531c9f81986e3b726d3177099c0f14`
+has the local filter and positive function-field norm through constant
+extensions. Step ⟨1⟩8 retains H12. That revision passed 27 shared tests
+and scoped links. No mathematical review has been performed.
+
+[P08.19](induction.md) is **Incomplete**, preserved as written before
+the stop. It uses P08.17–18. Restart at ⟨1⟩1 with its disconnected
+base change, then check the local parameter and quotient identities
+in ⟨1⟩4–6 before relying on any induction or inflation claim. No
+higher-dimensional all-weight mechanism, general family transport
+or anonymous-device access to the geometric presentations has been
+established. The unstarted higher-weight lead was tensor amplification
+in Deligne, Weil I §§3, 6–7. No step relies on that lead. No source
+copies or private scratch committed. See the preceding dated entries
+for the exact curve claims, comparison hypotheses and review queue.
