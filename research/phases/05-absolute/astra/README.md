@@ -160,3 +160,14 @@ The full P05.8 snapshot passed with 26 tests. Next prove the comparison
 by all channels and the exact way in which its prediction differs.
 Check the sign and reset effects independently in small exact matrices
 after the general arguments. No signed review.
+## 2026-12-29 17:03 UTC · Spectator-stable comparison classes
+
+| Claim and proof | Dependencies | Proposed output | Boundary |
+| --- | --- | --- | --- |
+| [P05.10 v1](noise.md#p0510--one-noisy-comparison-forces-the-channel-alternative) | P05.4–5 at 3199bfc, e471c4f and discriminator P05.9 at 24c4b59 | Adjoining any one nonisometric channel with arbitrary spectators already yields the all-channel calculus of ordered selections. | Homogeneous powers, all isometries, stability on combined anonymous carriers. |
+
+The Bell proof snapshot 24c4b59 passed with 26 tests. P05.10 answers
+the channel alternative. Next derive absolute coefficients from the
+free permutation category and test universal scalar extension on rings,
+semirings and field-only inputs. Return to the smaller alphabet and
+Fourier sites as distinct hypotheses.
