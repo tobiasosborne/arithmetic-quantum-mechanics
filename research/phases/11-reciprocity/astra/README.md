@@ -75,6 +75,7 @@ Next write P11.2. Phase card and common tests pending at this checkpoint.
 | P11.12 | [Marked tower inverse v1](tower.md#p1112--recognition-of-a-marked-modification-tower-v1--proposed), ⟨1⟩1–7. Recover the discrete subgroup, phases and finite-index calculus | P11.10 at `297a524` | Proposed. Exposes configuration rays, relative positions and ambient group |
 | P11.13 | [Linear lattice transform v1](satake.md#p1113--linear-lattice-transform-v1--proposed), ⟨1⟩1–8. All nonarchimedean places and ranks, normalized constant term derived from flags | P11.10 at `297a524` | Proposed. Before global quotient. Does not assume dual group |
 | P11.14 | [Fusion and trace words v1](fusion.md#p1114--linear-fusion-and-the-trace-word-compiler-v1--proposed), ⟨1⟩1–8. Recover $GL(V)$ from opened flag cells with exchange and duality, all rational probes and contractions | P11.13 at `bd8fcf5` and P11.2 at `1efb873` | Proposed. The open vocabulary is a supplied resource, separate from counts |
+| P11.15 | [Transport inverse v1](transport.md#p1115--common-transport-and-coefficient-towers-v1--proposed), ⟨1⟩1–9. Finite-fibre recognition, full coefficient towers, common word access | S in that note, P11.2 at `1efb873` for scalar inverse | Proposed. Actual cover arrows, common finite restrictions and module readout supplied |
 
 **16:49 UTC.** P11.2 also gives a failure test for fractional multiplicities,
 a lost extension and a two-loop diagnostic. Root tests absent at inspection.
@@ -188,3 +189,11 @@ new duality and cell access. Read the updated interface at `c5b5d92`:
 the eventual P12 object must be the invariant wire *before* traces.
 Next build cover transport on one common frame at all refinements
 and check source conventions for the arithmetic comparison.
+
+**17:21 UTC.** P11.14 at `35563d1` passed 27 tests and complete
+snapshot verification. P11.15 spells out how to read one scalar word
+at every finite precision from free module fibres with common coherent
+addressing. This is a finite alphabet permutation experiment followed
+by extraction of modular coefficients, distinct from a complex trace
+of permutations. Next construct the map from the independent Hecke
+action to those same marked words and control which limits it needs.
