@@ -247,3 +247,13 @@ nilpotents. The programmed matrices require derived ancillary labels.
 At 9ee6b9d all 27 tests and the pinned complete workflow check passed.
 Read the updated instructions, front matter and handoff. Next address
 modules and arbitrary inverse systems of thickenings.
+### Module reconstruction
+
+**P02.28–29 v1** · [Split infinitesimal devices and module operations](17-modules.md),
+proposed. Uses P02.9 at 5b308ec, P02.11 at 0cfa29a, P02.20 at
+c08d73e and P02.22 at 3a3ef6c. Finite split square-zero diagrams
+represent all finite modules and semilinear maps. Forgetting a section
+adds precisely derivations between split models. Tensor, scalar change
+and directed unions are explicit. Tests include a zero module and
+nonflat base change. At 71f64ed all 27 tests and the pinned workflow
+passed. Next treat nonsplit extensions and their entire lifting data.
