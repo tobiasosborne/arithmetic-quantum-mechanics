@@ -331,3 +331,17 @@ finite exceptional set for a global integral basis. Completion and
 the tower maps are canonical. Next join this arithmetic proof to
 P09.4 at `c021705`, reconstruct the canonical primitive idempotents
 and exact local towers, and prove the converse field comparison.
+
+## 2026-12-29 · 17:19 UTC · Canonical places
+
+**P09.11 v1 · Proposed.** [Place theorem](places.md#place-theorem).
+Depends on P09.4 `c021705`, P09.9 `c813add`, P09.12
+`e941c55`, P09.13 `7754df1`. The final minimal idempotents of the
+**whole ring** give exactly all completions. A chosen compact
+subring need not yet distinguish them. Recovers the actual
+diagonal, normalised valuations, residue and full constant fields,
+archimedean types, integer towers and product formula. Conversely every
+global field and unit multiple of its diagonal give these ring and
+response hypotheses. P09.10 and P09.3 are alternative adapters to
+this result. Next implement a sufficient local control pair on all
+models and identify all directed field comparisons.
