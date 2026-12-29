@@ -26,3 +26,26 @@ P08, including any needed extra input. No imports are yet treated as proved.
 live interfaces. Type the two candidate comparison objects and test the
 necessary conditions for a degreewise isomorphism. No proofs or source
 checks yet. No test suite was installed at opening.
+## 2026-12-29 16:48 UTC · First local rule
+
+Opening commit `ae5c745` at 16:44 UTC. I read the standing brief
+(`bd10e0c`), the contract graph (`3306a7d`), the register and Lamport guide
+(`3f17da2`), the read-only workflow example at `../cft-anyons`, and proposal
+`5af2b68` §§01–03, 05–09, 12 and 14. The phase card and programme summary
+are pending. The proposal supplies questions only. No earlier assertion
+or numerical example supplies a proof step.
+
+| ID | Version and scope | Depends | Proof and status | Remaining obligation |
+| --- | --- | --- | --- | --- |
+| P07.1 | v1, universal ordered cuts and tensor rule on all complexes | none | [Local rigidity](local.md#p071--local-rigidity), Proposed | Realize the input comparisons, choose indistinguishability, compare actual survivors. |
+
+The initial goal retains its open arithmetic and physical parts. P07.1
+addresses its local differential and signs. The next proof must give an
+actual degreewise comparison including the quotient by boundaries, with
+no choice of eigenvectors or equivariant splitting. Distinguish the basis
+of rational divisors, the symmetric variety and its open cochains. Determine
+where a support label would be lost under closure.
+
+No shared tests installed at this stretch. Staged whitespace and committed
+snapshot checked under the common lock. All claims await different-model
+review. No interface change requested.
