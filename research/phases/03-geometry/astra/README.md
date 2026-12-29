@@ -226,3 +226,15 @@ epimorphisms into all schemes. This would remove any need for Artin
 approximation, a chosen bound on witnesses or a Noetherian target in
 the descent step. First missing argument: write and check the purity
 and universal descent proof.
+
+**P03.12 · proposed.** [Finite detection of universal descent](witnesses.md#proof-of-the-finite-criterion),
+steps 1–10. Depends on P03.7 `8a71a82`, P03.1 `dee9d84`, [records
+A, B and D](sources.md#d--charts-and-descent). For *every* map of finite
+type integer schemes, admitting lifts after an injective finite local
+refinement at every finite local input is equivalent to being a universal
+effective epimorphism. Only finite local rings with perfect character
+pairing need be tested. The proof uses square-zero extensions and a direct
+argument for lifting specialisations under pure ring maps. The classical
+universal descent part is also in Mesablishvili, checked locally. Next
+use this to classify arbitrarily witnessed positive comparison circuits.
+17:18 UTC. No Artin approximation or completion-flatness hypothesis.

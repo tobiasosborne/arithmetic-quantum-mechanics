@@ -113,3 +113,48 @@ Same pinned local Stacks source and retrieval date as record A.
   the remaining variables give a differential basis, and base change
   preserves this presentation. These inputs identify the hypotheses
   for the finite nilpotent lifting argument.
+
+## D · Charts and descent
+
+Same local Stacks revision as record A.
+
+* [01I1](https://stacks.math.columbia.edu/tag/01I1) and
+  [01I4](https://stacks.math.columbia.edu/tag/01I4),
+  [Schemes, maps to affines and affine fibre products](https://github.com/stacks/stacks-project/blob/586f51c093142ccaf24ed4c9f1e85a2cf532451e/schemes.tex#L840-L1018).
+  Ring maps out of an affine target's coordinate ring into global
+  sections of the source specify exactly scheme maps to that target.
+  Affine fibre products use tensor products over the common ring,
+  with the two inclusions in the indicated direction.
+* [01JB](https://stacks.math.columbia.edu/tag/01JB) and
+  [01JC](https://stacks.math.columbia.edu/tag/01JC),
+  [Schemes, gluing](https://github.com/stacks/stacks-project/blob/586f51c093142ccaf24ed4c9f1e85a2cf532451e/schemes.tex#L2515-L2663).
+  Open parts with inverse changes of coordinates, matching domains
+  and triple compatibility glue to a scheme. Maps out glue by equality
+  on the specified overlaps. Maps in can be described on the inverse
+  images of the open parts.
+* [01JM](https://stacks.math.columbia.edu/tag/01JM),
+  [existence of finite limits](https://github.com/stacks/stacks-project/blob/586f51c093142ccaf24ed4c9f1e85a2cf532451e/schemes.tex#L3009-L3090),
+  [01JQ](https://stacks.math.columbia.edu/tag/01JQ) and
+  [01JR](https://stacks.math.columbia.edu/tag/01JR),
+  [fibre products of open pieces](https://github.com/stacks/stacks-project/blob/586f51c093142ccaf24ed4c9f1e85a2cf532451e/schemes.tex#L3181-L3221).
+  Inverse images of affine charts on two legs over an affine base chart
+  intersect in their fibre product. This is the chart convention in
+  the proofs.
+* [00WP](https://stacks.math.columbia.edu/tag/00WP),
+  [Sites, universal effective epimorphisms](https://github.com/stacks/stacks-project/blob/586f51c093142ccaf24ed4c9f1e85a2cf532451e/sites.tex#L2329-L2350).
+  Definition only. For a single arrow use the equalizer after every
+  base change.
+
+**Comparison only.** B. Mesablishvili, [More on descent theory for
+schemes](https://rmi.tsu.ge/geo/open_science/annex4_docs_geo/Mesablishvili-18.pdf#page=14),
+*Georgian Mathematical Journal* **11** (2004), 783–800, Theorems 5.7,
+5.9, 5.11 and 6.5, printed pp. 796–799 (PDF 14–17). Read in a local
+copy, 29 December 2026, SHA-256
+`ad37a008974786266d864b8a1504b6db1365300074f3718ea82f3a50da1ead8d`.
+The stable regular epimorphism and stable schematic dominance comparison
+for quasi-compact morphisms is established mathematics. In a category
+with pullbacks a regular epimorphism is a coequalizer of its kernel pair
+by the universal property. The P03 proof supplies its own affine
+and topological argument to expose the finite coefficient test. No
+priority is claimed. No assertion about effective descent of **objects**
+follows from the equalizer of maps alone.
