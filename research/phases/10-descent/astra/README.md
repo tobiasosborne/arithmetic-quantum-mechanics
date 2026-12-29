@@ -442,3 +442,22 @@ The first missing estimates are the integral lattice covolume and
 the existence of sufficiently many independent short vectors.
 No conclusion yet. Next derive both estimates and then compile the
 resulting finite local constraints.
+
+## 2026-12-29 · 17:31 UTC · Finite trace enumeration
+
+**P10.22 v1 · Proposed.** [Bounded trace tables](trace-bound.md#p1022--bounded-trace-tables).
+External finite-algebra definitions in Q, no programme dependencies.
+For finite étale algebras over the rational number or function field,
+explicit bounds on every discriminant exponent give finite ranges
+for pair and triple trace tables containing a presentation of every
+candidate. Mixed traces recover all unital maps between tables.
+The lattice argument handles products of fields, all characteristics
+and the infinite place in the function field case.
+
+**Restart.** The proof is at the arithmetic subroutine level.
+Next obtain the bounds from integral presentations of observed local
+fibres, and implement all the transition tests without preselecting a
+globally correct candidate. Audit the local-to-global lattice equality
+in ⟨1⟩2 and the infinite-place volume and spanning bounds in ⟨1⟩4.
+A table list may overcount, so every retained algebra and action will
+need its own validity equations.
