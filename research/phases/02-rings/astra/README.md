@@ -174,3 +174,15 @@ square root of two. Independent shared programs must distinguish all
 sections by orthogonal supports. Tests passed 26 cases at 9229e75.
 Next characterize intrinsically recognizable deterministic channels,
 including the gauge retained by stochastic versions.
+### Deterministic recognition
+
+**P02.16–17 v1** · [Unmarked channels](10-unmarked-channels.md),
+proposed. P02.16 uses P02.9 at 5b308ec and P02.12–13 at 9229e75.
+P02.17 uses P02.6 at fa689bc and P02.12. Translation covariance restores
+a unique map from an unknown channel with no extra minimum environment
+cost. Without that condition a single unitary can carry the identity
+and a distinct nilpotent shear in arithmetic-trivial frames. The
+covariant diagram test preserves all compositions with matched frames.
+Tests passed 27 cases at 1a894b0. Next handle the genuinely stochastic
+interpretation of the doubled support, and compare it to the record
+channels and coherent amplitudes.
