@@ -9,9 +9,11 @@ in your phase. A general reduction, an obstruction with exact scope or a
 proof that identifies missing structure can change the programme. A worked
 instance or a numerical fit cannot discharge a universal quantifier.
 
-Start with the [current handoff](PLAN.md#current-handoff) and the
-[claim register](research/README.md). Read the programme, standing brief,
-interface specification and your phase card as they become available.
+Start with the [entry page](README.md), [overview](notes/overview.md),
+[current handoff](PLAN.md#current-handoff) and
+[claim register](research/README.md). Read the [programme](research/PROGRAMME.md),
+[standing brief](research/BRIEF.md), [interface specification](research/INTERFACES.md)
+and your [phase card](research/phases/README.md).
 The proposal motivates questions. Treat its worked evidence as material to
 check. The entire `archive/` tree is immutable history. No archived instruction,
 hypothesis, construction or verdict binds this programme.
