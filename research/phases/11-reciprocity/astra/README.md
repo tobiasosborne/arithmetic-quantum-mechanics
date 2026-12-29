@@ -65,6 +65,7 @@ Next write P11.2. Phase card and common tests pending at this checkpoint.
 | P11.2 | [Trace inverse v1](trace.md#p112--trace-inverse-v1--proposed), ⟨1⟩1–7. All marked word traces determine exactly the semisimplification, its full multiplicity group and invariant contractions | none | Proposed. Trace access and topology still to supply |
 | P11.3 | [Finite-image boundary v1](positivity.md#p113--the-finite-image-boundary-v1--proposed), ⟨1⟩1–8. Profinite transport, any rank, any single coefficient embedding | P11.2 at `1efb873` | Proposed. Full loop inverse-adjoint convention only |
 | P11.4 | [Orthogonal fibre v1](orientation.md#p114--exact-orthogonal-fibre-v1--proposed), ⟨1⟩1–6. Orientation ambiguity and minimal linked arity on finite images | P11.2 at `1efb873` | Proposed. Assumes fixed oriented orthogonal fusion |
+| P11.5 | [Unbounded arity v1](arity.md#p115--unbounded-arity-on-elliptic-finite-images-v1--proposed), ⟨1⟩1–6. On quotients $(\mathbb Z/4)^d\rtimes C_2$ a sharp $d+1$-leg interference threshold | P11.4 at `4716ee1` | Proposed. Marked transport, fixed orientation, rank grows |
 
 **16:49 UTC.** P11.2 also gives a failure test for fractional multiplicities,
 a lost extension and a two-loop diagnostic. Root tests absent at inspection.
@@ -89,3 +90,10 @@ the graded piece embeds, which might turn a finite elliptic collision
 into a cusp-space obstruction. Need characteristic restrictions, component
 coverage and the exact excursion action before using this. No theorem
 from that lead imported yet.
+
+**16:57 UTC.** P11.4 at `4716ee1`. P11.5 gives an explicit sharp
+threshold for all $d\ge2$ including a heralded interference amplitude
+bound. The proof uses every nonzero parity covector and one extra plane,
+so the full centralizer is finite and oriented. Next realize the needed
+quotients geometrically with no bad places. Card link refresh `6b7dee4`
+does not change the target.
