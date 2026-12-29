@@ -73,6 +73,7 @@ Next write P11.2. Phase card and common tests pending at this checkpoint.
 | P11.10 | [Full-level compilation v1](modifications.md#p1110--full-level-compilation-v1--proposed), ⟨1⟩1–8. Locally compact weighted Hecke systems, base change and normalized branches | none | Proposed. Supplied group, subgroup, Haar and coherent refinement controls |
 | P11.11 | [All-level blindness v1](blindness.md#p1111--all-level-blindness-and-exact-replacement-v1--proposed), ⟨1⟩1–8. Exact one-wire algebra and indistinguishability for coherent controlled kernels at all levels | P11.10 at `297a524`, P11.9 at `086a822` for arithmetic only | Proposed. No noninvariant configuration markers or extra legs |
 | P11.12 | [Marked tower inverse v1](tower.md#p1112--recognition-of-a-marked-modification-tower-v1--proposed), ⟨1⟩1–7. Recover the discrete subgroup, phases and finite-index calculus | P11.10 at `297a524` | Proposed. Exposes configuration rays, relative positions and ambient group |
+| P11.13 | [Linear lattice transform v1](satake.md#p1113--linear-lattice-transform-v1--proposed), ⟨1⟩1–8. All nonarchimedean places and ranks, normalized constant term derived from flags | P11.10 at `297a524` | Proposed. Before global quotient. Does not assume dual group |
 
 **16:49 UTC.** P11.2 also gives a failure test for fractional multiplicities,
 a lost extension and a two-loop diagnostic. Root tests absent at inspection.
@@ -170,3 +171,11 @@ Next treat all-rank positive and algebraic reconstruction from
 unramified $GL_n$ modifications. The spherical counterexample for
 orthogonal groups does not apply to a faithful general linear trace
 with access to the actual Frobenius topology.
+
+**17:17 UTC.** P11.12 at `cb7fedd`. For actual linear lattices the
+elementary incidence columns give all symmetric Laurent coordinates
+after flag weighting, with the inverse from minor inequalities. The
+calibrated amplitude differs from its heralded probability. Next derive
+all dual probes from open flag cells and invariant exchanges, check
+the tensor operations visible in the ordinary counts and recover the
+genuine multi-leg operators.
