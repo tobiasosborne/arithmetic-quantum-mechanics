@@ -29,3 +29,25 @@ distribution from a trace with integer multiplicity, and testing the
 full domain and functorial transfer. Next read the live contracts, phase
 card, proposal and workflow, check the exact RH signatures and isolate
 the first independent positivity test. No tests yet. No signed review.
+
+## 2026-12-29 · 16:49 UTC · source check and design
+
+Opening at 16:46 UTC, commit `05339df`. Read the register, BRIEF.md,
+INTERFACES.md v1 (`3306a7d`), notes/formalisation.md, adjacent workflow
+and proposal pp. 1, 2, 7, 9, 10, 12–14. P12 implements fields of
+`P12.analytic@1` for later `J.norm@1` and `J.transfer@1`.
+[Sources S1–S2](sources.md) pin the five checked signatures,
+community edition, institutional reports and sign convention. P13
+provided the initial map. These sources will remain separate from any
+independent norm construction. Artin allows line poles. Deleting a
+factor can create boundary zeros. No suite installed yet.
+
+**Open design.** P12.1 will derive the local distribution using centered
+log tests. P12.2 will test a positive two-state experiment measuring the
+part of a varied gluing amplitude orthogonal to its original ray. Its
+squared response should integrate to the argument variation, with
+integer multiplicities. P12.3 will use higher derivatives of open
+amplitudes to split repeated modes. The decisive gap is to force unitary
+translations by an independent arithmetic comparison. No zero list
+is used in these proposed experiments. Next work out the comparison
+and its regulator limits before making a claim.
