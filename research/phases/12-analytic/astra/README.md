@@ -123,3 +123,18 @@ without using a zero-location conclusion. P12.3 at `6ee8c2b` passed
 S3–S4 at `88f0156` passed 26 tests. Next construct the real-time gluing
 from raw local pulses and prove the arithmetic bound comparison for
 labelled prime-power readings, starting with the scalar law.
+
+### 17:06 UTC · gluing test
+
+- **P12.5 v1 · Proposed.** [Pulse gluing](gluing.md), ⟨1⟩1–9.
+  Depends on P12.1 `598a78c`, G definition at `7cc7d8b`. Finite
+  symmetric powers and marked Gaussian profiles generate the raw
+  pulse. The annihilator of its left tail determines the minimal
+  polar polynomial. Its centered first moment fixes the conductor.
+  An ordinary reflected overlap is necessary and sufficient for
+  entire gluing with the stated growth. This criterion does not
+  imply stability. The test on ideal tails is not a finite algorithm.
+
+P12.4 at `ff281c5` passed 27 tests. Next prove direct gluing for
+zeta and primitive Dirichlet comparisons, and derive the independent
+one-sided bound from the labelled arithmetic comparison S3.D.
