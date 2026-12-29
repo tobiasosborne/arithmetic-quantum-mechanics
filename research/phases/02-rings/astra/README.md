@@ -161,3 +161,16 @@ The updated phase card adds an associative and nonunital extension.
 Keep it in a separate proposed port. Next quantify common recovery of
 arbitrary sections, identify shared memory costs and test channel
 recognition without assuming input and output frames.
+### Sharp recovery bounds
+
+**P02.14–15 v1** · [Common recovery of sections](09-recovery.md),
+proposed. P02.14 uses P02.7 at f10cf81 and P02.10 at 0cfa29a.
+P02.15 also uses P02.12 at 9229e75. For any finite family of sections
+the best common exact heralded probability is the reciprocal of the
+largest number of distinct images of one record. The optimal deterministic
+error against all references has a finite Gram optimization. For two
+different ring sections it is exactly half of one minus the inverse
+square root of two. Independent shared programs must distinguish all
+sections by orthogonal supports. Tests passed 26 cases at 9229e75.
+Next characterize intrinsically recognizable deterministic channels,
+including the gauge retained by stochastic versions.
