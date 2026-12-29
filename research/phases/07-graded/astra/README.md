@@ -164,3 +164,18 @@ locally free maps give fibre lengths, with no division by a ramification
 index. The power square need not be cartesian. Bijection of geometric
 lift sets suffices for this comparison. Next use finite pushforward to
 identify the divisor chain spaces, including collision strata.
+## 2026-12-29 17:08 UTC · Divisor scheme before closure
+
+P07.7 and the P07.6 reference correction landed at `a766a6a`. Twenty-seven
+shared tests and scoped links passed at that commit.
+
+| ID | Version and scope | Depends | Proof and status | Remaining obligation |
+| --- | --- | --- | --- | --- |
+| P07.8 | v1, finite orbit maps and the independent divisor schemes of all smooth proper geometrically connected curves | P07.6, P07.7, E1–E2, E6 | [Strict descent](quotient.md#p078--strict-descent-with-the-stabilizer-retained), Proposed | Compare Cartesian powers to tensor powers and lifts of rational support. |
+
+Strict invariants describe the whole cosimplicial diagram even before
+factorials become invertible. Multiplicity enters the merge through a
+stabilizer ratio, equal to local fibre length on curves. The bad
+characteristic issue is splitting, which is a separate operation. Next
+establish the tensor comparison and its signs with the order of limits
+kept fixed, then close the support-labelled wires.
