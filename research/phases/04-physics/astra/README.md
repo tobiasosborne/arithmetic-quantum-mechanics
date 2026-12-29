@@ -75,3 +75,7 @@ The [card](../README.md), [interface v1](../../../INTERFACES.md), [register](../
 ### P04.12 · Coherent recovery
 
 **2026-12-29 17:13 UTC.** [Full complementary matrix v1](recovery.md#proof). For any finite common encoding and noise dilation, necessary and sufficient equations, decoder, exact worst-reference root fidelity by a dual optimization and trace-distance conversions. Successive erasures, intermediate repairs and common recovery of mixtures are distinct. Depends on none. [KL and BO comparisons](sources.md#kl) were pinned at `30bc907`. Next quantify the general no-go for all proper *physical* marginals and construct the arithmetic orbit alternative.
+
+### P04.13 · Maximal physical privacy
+
+**2026-12-29 17:14 UTC.** [Simultaneous phase decomposition v1](privacy.md#proof). For any $d$ orthogonal pure alternatives on at least three sites with equal proper physical marginals, all nonempty proper erasures are measure-and-prepare and the optimal reference trace error is exactly $1-1/d$. Robust bounds and a one-site attaining decoder. Depends on P04.12 `de35bd0`. [FDY](sources.md#fdy) is a comparison. The completed workflow validator passed on `de35bd0`. Re-read the live card, [join test](../../../contracts/joins.md#jphysics1) and adapters. Explicit outstanding controls include the dimension-49 collision, anonymous fifth-ray test, instrument compilation, and the map from a classical gauge diagram to a physical encoding.

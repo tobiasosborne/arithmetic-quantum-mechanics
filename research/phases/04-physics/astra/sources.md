@@ -27,3 +27,7 @@ The input is the maximum number of strict subgroup inclusions from $S_n$ to the 
 ## DKLP
 
 **Comparison only.** Eric Dennis, Alexei Kitaev, Andrew Landahl and John Preskill, [Topological quantum memory](https://arxiv.org/pdf/quant-ph/0110143v1), v1, PDF pp. 19–20, equations (47)–(49) and (55). Local digest `1be59bbc46ec6abd33b1e9bf0ad2e2a5ed905e03337a3f46d89ceaa4e984db59`. The paper compares actual error chains and minimum-weight recovery chains, counting nontrivial self-avoiding paths with measurement noise. The single-round argument below uses its own graph count, assumes a perfect syndrome, and does not import their numerical threshold.
+
+## FDY
+
+**Comparison only.** Yuan Feng, Runyao Duan and Mingsheng Ying, [Locally undetermined states, generalized Schmidt decomposition, and an application in distributed computing](https://arxiv.org/pdf/0808.2938v2), v2, PDF p. 5 Theorem 1 equation (4), p. 10 Theorem 3 equations (24)–(25). Local digest `3acdf2cced64561258939df110dbced3cd2652f9a9fdedc832c88ce29ac19578`. Inspected the phase-block characterization and the fully decomposed case for at least three sites. [P04.13](privacy.md#proof) derives simultaneous blocks by commuting local actions on one fixed family, then computes optimal reference recovery on its entire coherent span.
