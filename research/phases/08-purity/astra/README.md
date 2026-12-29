@@ -31,3 +31,43 @@ limits of any obstruction and pursue the strongest surviving alternative.
 **Next step.** Read the live brief, proposal sections 01, 02, 07, 08, 09
 and 13 and the workflow. Type the cut data and the first missing comparison.
 Checks at opening cover the checkout and path only. No proof yet.
+
+## 16:47 UTC · First design
+
+Opening commit `2b849423589849eb57e2bee08c49764dfbf9f07d`. Read the
+standing brief, [interfaces](../../../INTERFACES.md) v1, register,
+formalisation notes, sister workflow read-only and proposal §§1–3, 5–9,
+13–14 at `5af2b68`. P08.purity@1 has no programme import. J.cut@1 and
+J.norm@1 require independent comparisons. The phase card is pending.
+
+**P08.2 (in progress).** For a family of finite two-differential codes
+indexed by a free abelian group, filter a common superposition by testing
+whether random cycles are boundaries. Translate by twice the desired label
+and take rescaled differences. A midpoint identity should give the additive
+cut and its norm. No evaluation of the code dimensions by the controller.
+Use a vanishing regulator to cover redundant lists.
+
+**P08.3 (open).** On a product of curves, encode tensor powers of separately
+degree-zero line bundles, twisted negatively along one curve and positively
+along the other. The intended code measures first coherent cohomology.
+Two vanishings and the Euler characteristic should give the midpoint
+identity with negative intersection. Need an independent finite presentation
+and proof of gauge invariance. A code is an additional physical resource
+until its construction from allowed comparisons is proved. A scalar cut is
+still short of indexed multiplicity and arrow recovery.
+
+
+## 16:48 UTC · Comparison contract and first proposed proof
+
+Read the installed [card](../README.md). [P08.2](code-cut.md#p082--translated-preparations--v1--proposed)
+v1 is **Proposed**, pending review. Dependencies none. The enlarged
+P08.code@1 needs coherent access to finite cycle and boundary predicates,
+translations, controlled filters and interference. Under base-independent
+second differences of the code dimension, ⟨1⟩1–6 construct one state per
+resolution and recover the additive marked cut by physical differences.
+No precomputed dimension, Gram entry or spectrum enters the circuit. Cost
+includes up to $N^{N(2s+8)}$ trials per branch and a herald. Review the
+probability-to-amplitude conversion, padding and order of limits first.
+The test suite was absent. The next step is P08.3, the geometric construction
+and proof of its midpoint law for all curves. The common raw cut does not
+by itself resolve multiplicities. Keep P08.1 open.
