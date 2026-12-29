@@ -94,3 +94,15 @@ and a composite chart change, ⟨1⟩1,6. The proof checks a hyperbolic
 splitting, full residual directions and generating subsets. There is no
 ring catalogue. Next replace the chart-dependent copy by an intrinsic
 centre and compute the whole symmetry kernel.
+### Canonical ring and all recalibrations
+
+| ID | Proposed v1 result in [04-symmetry.md](04-symmetry.md) | Depends | Failure and composition tests |
+| --- | --- | --- | --- |
+| P02.5 | The centre of the additive endomorphisms preserving every intrinsic diagonal group is the ring, without a chart. | P02.1–2 at 158b519, P02.3 at 9e0b952, P02.4 at 3483c97 | A noncentral projection is extraneous. Restriction across three charts cancels the middle choice, ⟨1⟩4–5. |
+| P02.6 | Full projective symmetry extension, its kernels and the generating-subset fibre. | P02.5 and its displayed pins | A nonfield affine chart cannot move the vertical. Compose a semilinear map and a coordinate change, ⟨1⟩5–6. |
+
+The next test is a completely unmarked transmission. Try projective
+conjugation of the displacement systems through an unknown nonzero
+linear map. Stabilizing its transmission subgroup by a pair of the
+intrinsic centres should recover the graph without first choosing a
+shared coordinate labelling. Prove the converse and the exact gauge cost.
