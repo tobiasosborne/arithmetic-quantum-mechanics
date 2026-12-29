@@ -305,3 +305,13 @@ criterion using finite Gram systems. For an anisotropic base ring test
 necessity by a square-zero extension of the degree-two part of a graded
 coefficient algebra. This may reduce every universal positive descent
 test to scalar order after base change.
+## 2026-12-29 17:31 UTC · Sharp positive cover repair
+
+| Claim and proof | Dependencies | Proposed output | Boundary |
+| --- | --- | --- | --- |
+| [P05.22 v1](positive-covers.md#p0522--universal-positivity-detection-from-scalar-tests) | P05.19–21 at b784f85, 615f31e, 2d1a330. P05.15 at 8154aa7 | HGram covers descend sectors and both positive calculi over every semiring. At an anisotropic ring base this is necessary already for scalar norm reflection after finite free changes. For finite presentations it amounts to a unital completely Gram-positive retraction. | Necessity from scalar tests uses anisotropy and allows nonreduced stages. |
+
+Shared suite and workflow pass at 2d1a330. Next complete the adapter
+from free coefficient probes to all finite projective Hermitian carriers,
+then derive the symmetric and alternating sectors and the operational
+field and Born boundaries. Revisit the universal tests for other bases.
