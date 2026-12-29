@@ -114,3 +114,20 @@ cohomology isomorphism, with higher comparison boundaries fillable. It
 does not supply the isomorphism or the pure weights. Next treat labelled
 divisors and geometric cochains as independent constructions, with exact
 information loss at closure. Check the installed snapshot validator.
+## 2026-12-29 17:02 UTC · Geometric source pins
+
+P07.5 landed at `89719db`. Twenty shared tests, scoped links and the
+complete snapshot validator passed for that revision. See
+[the external source log](sources.md) for E1–E7, V and W, inspected locally.
+A placeholder in the Stacks trace proof makes the direct local-term
+argument in V preferable for twisted closures. None of these sources
+describes a physical device.
+
+**Planned extra interface.** `P07.site@1 : PointedSiteLaw -> Complex`
+will take pointed étale neighbourhoods, coefficient refinements and
+open/closed supports as accessible data. The proposal does not supply
+this access from anonymous exchange. This option retains `P07.graded@1`
+and must specify the cost to P05 and `J.cut@1`. The proposed differential
+iterates germs. The first open implication is that such germs give
+comparison histories with all the stated maps. Test finite pushforward
+at the chain level and degree-zero support vectors before using any trace.
