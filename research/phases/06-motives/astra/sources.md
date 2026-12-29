@@ -197,3 +197,55 @@ p. 68, same PDF as A. Read both parts. Maximal residue fields of
 finite type algebras over a field are finite extensions and their
 closed points detect the radical. Used in P06.8 ⟨1⟩10 on a nonempty
 finite type chart.
+## D · Degrees and divisors on curves and their products
+
+The Stacks Project, 586f51c0, compiled 24 December 2026.
+Read the indicated statements and local proofs.
+
+* [Algebraic Curves](https://stacks.math.columbia.edu/download/curves.pdf),
+  7c5a9bfac508580ecd76d57169c551eb6dad4be4d3bc6cdaeb67e8d3dc04491f.
+  [Lemma 4.1 and Remark 4.3](https://stacks.math.columbia.edu/tag/0BS2),
+  pp. 7–8, and [§8 through Lemma 8.4](https://stacks.math.columbia.edu/tag/0C1A),
+  pp. 15–16. On smooth proper geometrically connected curves the
+  dualizing line is the differential line of degree $2g-2$. The genus
+  is $1-\chi(\mathcal O)$ and is stable under field extension.
+  For a line $B$, $h^1(B)=h^0(\Omega\otimes B^{-1})$.
+  The full duality formula in Remark 4.3 implies vanishing above one.
+* [Varieties](https://stacks.math.columbia.edu/download/varieties.pdf),
+  digest in C, [Lemma 26.2](https://stacks.math.columbia.edu/tag/04L2),
+  p. 49, [Lemma 43.4](https://stacks.math.columbia.edu/tag/0A26), p. 92
+  and [§44](https://stacks.math.columbia.edu/tag/0AYR), pp. 95–100,
+  especially 44.1, 44.3, 44.8, 44.10–11, 44.14, 44.16. Global functions
+  on a proper integral variety form a finite field extension, the
+  ground field in the geometrically integral case. Proper curves are
+  projective. Line degree is the coherent Euler difference, is additive
+  under tensor and unchanged by field extension. A nonzero section
+  has zero scheme of length over the field equal to the degree. A line
+  with such a section and degree zero is trivial. On an integral proper
+  curve ampleness is equivalent to positive degree.
+* [More on Algebra, Lemma 125.2](https://stacks.math.columbia.edu/tag/0AG0),
+  [PDF](https://stacks.math.columbia.edu/download/more-algebra.pdf)
+  p. 380, 7924fa1c491e694a765e630cb0752a1fb73873f189b836231eb6682df45168cc.
+  [Divisors, Lemmas 28.5–7](https://stacks.math.columbia.edu/tag/0BE9),
+  pp. 66–67, digest in C. Regular local rings are factorial and on
+  integral locally Noetherian schemes with this property the line bundle
+  classes map isomorphically to the Weil divisor class group. In
+  codimension one this last group is the Chow group by the definition
+  of rational equivalence on an integral scheme.
+* Chow chapter in K, [Definition 25.1 and Lemma 25.2](https://stacks.math.columbia.edu/tag/02SO),
+  pp. 44–45, [Lemma 41.3](https://stacks.math.columbia.edu/tag/0AZ3),
+  pp. 82–83, [§45](https://stacks.math.columbia.edu/tag/02UM), p. 91.
+  Intersecting with the line class on an integral subscheme uses its
+  restriction. On proper curves this computes degree. The character
+  of a line is the exponential of its first Chern class.
+* Cohomology chapter in C, [Lemma 5.2](https://stacks.math.columbia.edu/tag/02KH),
+  pp. 9–12 and [Lemma 16.2](https://stacks.math.columbia.edu/tag/02O1),
+  p. 43. Coherent cohomology commutes with extension of fields on
+  quasi-compact separated schemes. Positive twists of a coherent module
+  by an ample line on a proper scheme over a field have no higher
+  cohomology eventually.
+
+P06.9 uses the curve genus, degree and divisor descriptions. P06.10
+uses the line character and the vanishing statements, for smooth
+proper products and integral divisors in them. No surface index or
+purity theorem is imported.

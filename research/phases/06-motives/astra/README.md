@@ -45,6 +45,7 @@ Each note specifies its hypotheses, references, failures and adapter.
 | P06.6 | v1 · Signed comparison equals the degree of the leading support intersection | P06.5 at `500a657`, sources C and K | [Leading support](leading.md#leading-support-theorem). Closed words, smooth proper including excess intersections. |
 | P06.7 | v1 · All-context quotient equals the covariant numerical category | P06.6 at `8653fff`, C, K, I | [Correspondence theorem](numerical.md#correspondence-theorem). Signed rigid category on G charts, all shifts. No positive realization asserted. |
 | P06.8 | v1 · Finite field descent, equivariant updates and all signed geometric traces | P06.7 at `7182838`, I, F, A | [Field and update theorem](frobenius.md#field-and-update-theorem). Extension preserves nullity. Full-wire unchanged-label positive transpose obstructed. |
+| P06.9 | v1 · Natural curve splitting, trace and transpose | P06.7 at `7182838`, P06.8 at `84bdb19`, D | [Splitting theorem](curve-split.md#splitting-theorem). Signed trace only until positivity and realization. |
 
 ## 2026-12-29 · 16:47 UTC
 
@@ -174,3 +175,15 @@ sign and nondegeneracy on normalized divisors, and compare the resulting
 open category with Jacobian maps. The independent physical comparison
 remains to be built. Review the direction of conjugation and the residue
 degree multiplier before reusing the tower law.
+
+## 2026-12-29 · 17:11 UTC
+
+P06.8 at `84bdb19` passed 27 tests. On an arbitrary curve the two
+hyperplane-derived retracts are canonical modulo nullity. P06.9
+derives the diagonal self-reading from its conormal relation, the
+forced sign and all traces on the formal middle sector.
+[Source D](sources.md#d--degrees-and-divisors-on-curves-and-their-products)
+records the supporting curve and divisor facts. Next prove negativity
+of the intersection quadratic form with equality *only at torsion*
+on normalized rational divisors, using growth of local section ranks
+and finiteness of bounded divisors. No index inequality is an input.
