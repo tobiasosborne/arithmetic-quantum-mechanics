@@ -208,3 +208,19 @@ The unsigned crossing on geometric factors induces the signed exchange.
 The argument supplies higher merge homotopies by a separate calculation
 and does not require the separation test. Next assemble the geometric
 and tensor diagrams degreewise, retaining each support label on closure.
+## 2026-12-29 17:16 UTC · All groupings at once
+
+P07.10 landed at `39ac0b6`, with 27 shared tests, scoped links and
+complete snapshot validation passing.
+
+| ID | Version and scope | Depends | Proof and status | Remaining obligation |
+| --- | --- | --- | --- | --- |
+| P07.11 | v1, diagram of all groupings of all labelled powers, actual divisor schemes for all smooth proper geometrically connected curves | P07.2–3, P07.6–10 | [Simultaneous comparison](assembly.md#p0711--simultaneous-comparison-of-all-groupings), Proposed | Geometric source is the extra site. Still identify the even and odd sectors and prove the local closure. |
+
+The same equivariant map for $n$ labels compares every subgroup invariant
+complex. Inclusions and coset sums commute strictly on the common labelled
+product. Replacing it by a tensor product of blocks uses the separately
+proved exterior homotopies. The proof gives an actual natural isomorphism
+on survivor spaces with multiplicities. Next identify the one-slot
+cohomology, then match the labelled degree-zero and local-term
+descriptions of arithmetic closure in all dimensions.
