@@ -311,3 +311,15 @@ it is not closable, even for proper local field extensions on the
 integer rings. At e5e2bdf all 27 tests and the complete workflow
 passed. Next use compact windows to build the finite-place controls
 of P09 with the missing assumptions exposed.
+### RingModel.quotients · finite-place adapter
+
+**P02.39 v1** · [Finite window controls and duality](23-finite-places.md),
+proposed. Uses P02.34–35 at d675b41 and P02.38 at 4efafdb with its
+finite control pins. The finite-place part of the word vocabulary
+of P09.1 at f08e495 is realized by normalized finite windows. Fourier
+squares to reflection and the idèle action has the stated volume
+scale. Arbitrary scalar boxes may fail the commutant test. Selection
+on global models, archimedean controls and a joint lattice remain
+separate. At 4efafdb all 27 tests and the complete workflow passed.
+Next tackle uncalibrated readings and finite noise before the wider
+associative extension.
