@@ -214,3 +214,17 @@ Next classify graph-only deficiency through base changes, then test
 whether full finite-field span access removes the need for extra flags.
 The separate higher-weight direction is to examine Deligne's tensor
 amplification for an independent positive open implementation.
+
+## 17:14 UTC · Exact scalar loss
+
+P08.11 at `3629279a24b30b1015a2eaf5c9faa6d63985421e`
+passed 27 shared tests and scoped links.
+[P08.12](coalescence.md#p0812--exact-cyclic-defect-and-simultaneous-marks--v1--proposed)
+v1 is **Proposed**, using P08.10–11. The minimum simultaneous
+open probe count is the largest total multiplicity in a root-of-unity
+ratio class. Steps ⟨1⟩4–6 give a crude finite power, a rank-only
+selection and descent of every geometric arrow class to a bounded
+extension. No saturation theorem is needed for containment. Next prove
+the numerical kernel by bounded-degree sections, then compare with
+Jacobians and test fullness using only post-construction external
+algebra results.
