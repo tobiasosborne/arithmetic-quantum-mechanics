@@ -284,3 +284,14 @@ P08 comparison, including the quotient weights under extension.
 P12.13 passed 27 tests. Next prove the conditional comparison with
 the actual P08 forward graph law, retaining its input dependencies
 and the exact ambiguity on base-changing the labels.
+
+### 17:31 UTC · independent curve route
+
+P12.14 at `f263b0a` passed 27 tests. [S5 references](sources.md)
+pin the curve and finite-field tools for a separate P12 gluing
+proof. Plan P12.15: a positive success comparison between two
+multiplication maps bounds fixed points on all twists, first on
+a normal cover and then on the input curve by finite orbit
+averaging. P12.16 should derive the finite filter and eliminate
+gain by that bound, **before** comparing with P08. No borrowed
+finite-field RH. The pole-order and descent checks are next.

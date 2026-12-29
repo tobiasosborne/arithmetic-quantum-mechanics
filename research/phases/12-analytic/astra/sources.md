@@ -206,3 +206,65 @@ physics paper. No theorem in this exposition is imported here.
 [g-mit]: https://math.mit.edu/~drew/gln/
 [g-ma]: https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Results/Main.lean#L132-L137
 [g-ri]: https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Challenge.lean#L22041-L22074
+
+## References · S5 · finite curves without a purity input
+
+2026-12-29 UTC. Credit to [P08's geometry bibliography](../../08-purity/astra/sources.md)
+for Stacks locators. I downloaded chapter PDFs, hashed them, converted
+them locally and checked the following statements. Stacks Project
+Authors, version `586f51c0`, compiled 24 December 2026. All page numbers
+are within the chapter PDF.
+
+- **S5.C** [Algebraic Curves](https://stacks.math.columbia.edu/download/curves.pdf),
+  SHA-256 `7c5a9bfac508580ecd76d57169c551eb6dad4be4d3bc6cdaeb67e8d3dc04491f`.
+  [2.4](https://stacks.math.columbia.edu/tag/0CCL) p. 2,
+  [2.6](https://stacks.math.columbia.edu/tag/0BY1) p. 3 and
+  [2.8](https://stacks.math.columbia.edu/tag/0BY3) p. 4 identify
+  transcendence-degree-one function fields contravariantly with
+  nonsingular projective curves, smooth over perfect fields.
+  Nonconstant maps here are finite. [4.1(5–6)](https://stacks.math.columbia.edu/tag/0BS2)
+  pp. 7–8, [5.2](https://stacks.math.columbia.edu/tag/0BS6) p. 11,
+  [8.2](https://stacks.math.columbia.edu/tag/0BY9) and
+  [8.4](https://stacks.math.columbia.edu/tag/0C1A) p. 16 give
+  genus invariance, the canonical differential line of degree
+  $2g-2$ and Riemann–Roch with duality for a line bundle $L$,
+  $h^0(L)-h^0(\Omega^1\otimes L^{-1})=\deg L+1-g$.
+  The applications are to smooth integral projective curves over
+  finite fields or their algebraic closures with scalar global
+  functions. Smooth curves are Gorenstein as noted at Lemma 5.2.
+- **S5.V** [Varieties](https://stacks.math.columbia.edu/download/varieties.pdf),
+  SHA-256 `325b5eab5f54c280268c31566497e3270f61113eceacaedceb400d21aa6dbf12`.
+  [26.2(4)](https://stacks.math.columbia.edu/tag/04L2) p. 49
+  supplies scalar global functions for geometrically integral
+  proper curves. [43.8](https://stacks.math.columbia.edu/tag/0B8Y)
+  p. 93 gives discrete valuation rings at smooth closed points.
+  [44.8](https://stacks.math.columbia.edu/tag/0AYX),
+  [44.10](https://stacks.math.columbia.edu/tag/0AYY) and
+  [44.11](https://stacks.math.columbia.edu/tag/0HCR) p. 98 identify
+  the degree of a divisor with the sum of its local lengths weighted
+  by residue degree, make degrees additive, and identify nonzero
+  section zeros with the degree of their line. A negative-degree
+  line cannot have a nonzero section. A degree-zero line has a
+  nonzero section just when it is trivial, as the section is then
+  nowhere zero.
+- **S5.F** [Fields](https://stacks.math.columbia.edu/download/fields.pdf),
+  SHA-256 `3fde1674e6fb9a36978636b120189f3b8ecfdffd0b84862fff969bb5b83ff5d1`.
+  [10.5–6](https://stacks.math.columbia.edu/tag/09GU) pp. 12–13
+  give algebraic embedding extension into an algebraic closure,
+  [14.2](https://stacks.math.columbia.edu/tag/09HF) p. 18 and
+  [14.6](https://stacks.math.columbia.edu/tag/030K) p. 19 give
+  irreducibility of $X^p-t$ for $t$ not a $p$th power and the
+  separable/purely inseparable tower. [16.3](https://stacks.math.columbia.edu/tag/09DT)
+  p. 23 and [21.4–5](https://stacks.math.columbia.edu/tag/0EXM)
+  p. 29 give the finite Galois normal closure of a finite separable
+  extension and its Galois property over intermediate fields.
+  [21.7](https://stacks.math.columbia.edu/tag/09DW) p. 30 identifies
+  the fixed fields. [§18](https://stacks.math.columbia.edu/tag/09HY)
+  p. 25 recalls cyclicity of a finite field's unit group.
+- **S5.B** The [S2 Dedekind paper][p], §2.2 pp. 7–8, (2.2),
+  gives the two-multiplication comparison for a square cardinality.
+  Credit to the Stepanov–Bombieri argument there. The proof here
+  varies the two parameters for nonsquare cardinalities, works over
+  geometric places with twisted updates, and obtains a reverse bound
+  by counting fibre stabilizers. No external point bound, zero
+  localization or P08 interpretation enters this calculation.
