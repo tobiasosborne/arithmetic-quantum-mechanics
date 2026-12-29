@@ -129,3 +129,19 @@ multilinear vanishing proof by weighting each coordinate in both
 Abel maps and extracting one coefficient. No P06 or P07 output is
 imported. Review the geometric alphabet and all limit normalizations
 before using these proposals.
+
+## 17:02 UTC · Finite span inputs
+
+The graph note at `99257f2ebe90f16cd45b17057edc88c80b92d536`
+passed 20 shared tests, scoped links and the complete committed workflow
+check. [P08.7](spans.md#p087--finite-spans-with-scheme-lengths--v1--proposed)
+v1 is **Proposed**, using P08.3, P08.4 and
+[finite span sources](sources.md#finite-span-gluing). It gives an
+effective arrow label on supplied finite algebra tables, with a proof
+that these span every projected numerical divisor space on curves,
+including over each finite base. Step ⟨1⟩2 uses the zeroth Fitting
+ideal and ⟨1⟩3 keeps its generic lengths. Review the local presentation
+and tensor-product gluing. The remaining composition obligation is to
+descend from raw spans to the null quotient. Next prove the contraction
+identity on products with spectator curves and then the integer rank
+law by weighted Jacobian maps.

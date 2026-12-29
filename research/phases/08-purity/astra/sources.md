@@ -100,3 +100,36 @@ or proof replay are claimed.
   Used in P08.5 with smooth integral target. A finite flat module in
   the resulting local calculation is free over a discrete valuation
   ring by choosing lifts of a residue basis and using torsion-freeness.
+
+## Finite span gluing
+
+**External inputs.** Stacks Project, same build, date and local read
+procedure as above. The field case uses dimension of varieties as
+dimension function.
+
+- **C3.** [Algebraic Curves](https://stacks.math.columbia.edu/tag/0CCL)
+  Lemma 2.4 p. 2 in C above. A map from a proper scheme of dimension
+  at most one to a separated scheme, nonconstant on every curve
+  component, is finite. Together with C2 this applies to each
+  non-ruling integral curve on a product of the given curves.
+- **M1.** [Morphisms of Schemes](https://stacks.math.columbia.edu/download/morphisms.pdf),
+  SHA-256 `c8eac564398d19a797446fdbda7efa4a52fb9707cb04ac0c237e30e952b859eb`.
+  Lemma 49.2 [02KB](https://stacks.math.columbia.edu/tag/02KB) p. 121.
+  Over locally Noetherian schemes finite flat is equivalent to finite
+  locally free.
+- **CH1.** [Chow Homology and Chern Classes](https://stacks.math.columbia.edu/download/chow.pdf),
+  SHA-256 `5e14be8e49e6e9a46fe18ace3ebf0f3c5b21fcdb5345045f298d9eb49e810251`.
+  Definition 12.1 [02R4](https://stacks.math.columbia.edu/tag/02R4)
+  and Lemma 12.2 [02R5](https://stacks.math.columbia.edu/tag/02R5)
+  p. 20, Definition 14.1 [02RB](https://stacks.math.columbia.edu/tag/02RB)
+  p. 23 and Lemmas 14.4 [02RE](https://stacks.math.columbia.edu/tag/02RE)
+  pp. 24–25 and 15.1 [02RG](https://stacks.math.columbia.edu/tag/02RG)
+  p. 25. Proper pushforward weights equal-dimensional images by
+  generic degrees, is functorial and commutes with flat change of
+  base of fixed relative dimension. Such flat pullback takes a top
+  cycle to the top cycle of the scheme inverse image.
+  P08.7–8 use this with projections of products over a field and
+  finite locally free maps. Their numerical evaluation uses V3–4.
+  Lemma 41.4 [0BFI](https://stacks.math.columbia.edu/tag/0BFI)
+  pp. 83–84 identifies V3 with the degree of the corresponding
+  iterated first Chern class operations on proper schemes.
