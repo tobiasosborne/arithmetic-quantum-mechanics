@@ -71,3 +71,7 @@ The [card](../README.md), [interface v1](../../../INTERFACES.md), [register](../
 ### Source checkpoint and next obligation
 
 **2026-12-29 17:11 UTC.** P04.11 at `acea56b`, 27 tests passed. [KL, BO, K and DKLP](sources.md#kl) now record the inspected primary statements for comparison. No quantum recovery assertion follows from a gauge match yet. The next proof must start with an actual encoding isometry and calculate the whole complementary channel. Perturbative phase stability needs a separate quantitative source and verification of its locality and consistency hypotheses.
+
+### P04.12 · Coherent recovery
+
+**2026-12-29 17:13 UTC.** [Full complementary matrix v1](recovery.md#proof). For any finite common encoding and noise dilation, necessary and sufficient equations, decoder, exact worst-reference root fidelity by a dual optimization and trace-distance conversions. Successive erasures, intermediate repairs and common recovery of mixtures are distinct. Depends on none. [KL and BO comparisons](sources.md#kl) were pinned at `30bc907`. Next quantify the general no-go for all proper *physical* marginals and construct the arithmetic orbit alternative.
