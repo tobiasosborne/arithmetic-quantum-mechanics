@@ -138,3 +138,18 @@ labelled prime-power readings, starting with the scalar law.
 P12.4 at `ff281c5` passed 27 tests. Next prove direct gluing for
 zeta and primitive Dirichlet comparisons, and derive the independent
 one-sided bound from the labelled arithmetic comparison S3.D.
+
+### 17:07 UTC · rational Fourier comparison
+
+- **P12.6 v1 · Proposed.** [Finite and real Fourier gluing](theta.md),
+  ⟨1⟩1–6. P12.1 `598a78c`, P12.5 `5697d58` feed data G to
+  P12.2 `7cc7d8b` and P12.3 `6ee8c2b`. This directly supplies
+  gluing, minimal conductor and both boundary modes for all primitive
+  Dirichlet inputs, including the trivial conductor. The cleared
+  zeta pulse has no real-control cancellation by a pointwise test.
+  It does not by itself control nonreal frequencies.
+
+P12.5 passed 27 tests. Next combine the scalar mean calculation with
+a one-interval overlap bound. Need to connect the character labels
+and ramified factors to the same measurements, and check the full
+number-field and constant-field laws.
