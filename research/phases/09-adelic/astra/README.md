@@ -400,3 +400,17 @@ $(cb)^{-1}K$. Reversing only one local sign in characteristic other
 than two preserves local perfection and spoils global triviality.
 Next fix self-dual Haar measures and prove the Fourier and Poisson
 identities with their full domains and limits.
+
+## 2026-12-29 · 17:29 UTC · Actual Fourier and displacement operators
+
+**P09.18 v1 · Proposed.** [Haar and Fourier](fourier.md#statement-and-domain),
+[domains](fourier.md#operators-domains-and-composition). Uses P09.11
+`2c57a1b`, P09.12 `e941c55` and P09.17 `0af29ce`.
+The normaliser application uses P09.1 `f08e495` and P09.14
+`b0c67e5`. The character conductor fixes the self-dual Haar
+weights. Inversion and Plancherel, the regular unitary comparisons
+and the self-adjoint translation and modulation domains are proved
+on a common Schwartz–Bruhat core. A coordinate change by idèle $a$
+multiplies the measure by $|a|^{1/2}$. Next prove Poisson summation
+on that domain, including the lattice mass, and give physical
+preparations with controlled limits.
