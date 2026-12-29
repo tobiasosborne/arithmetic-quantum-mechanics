@@ -427,3 +427,38 @@ the two zero-mode corrections. The comb is unbounded on the test
 space in the Hilbert norm. This does not construct the P12 norm.
 Next separate the normalised vector limit of the displacement words
 from renormalised test amplitudes giving the comb.
+
+## 2026-12-29 · 17:33 UTC · Owner stop handoff
+
+**Stopped. P09 remains Open. All work is unreviewed.** No new proof
+started after the stop. Last saved result is P09.19 at `c2d2328`,
+[Poisson and the two subtraction modes](poisson.md#the-two-subtraction-modes),
+through ⟨1⟩4 and QED. At that commit 27 unit tests and the complete
+workflow check passed. These checks cover the notebook, not the proofs.
+Review queue includes the globality chain P09.6–9, P09.4, P09.11–13,
+the control and arrow tests, and the analytic chain P09.17–19.
+Only a different model can provide the required signed review.
+
+**Exact gap and restart.** P09.10 at `7802db2` assumes an exact
+continuous joint contrast. P09.2–3 assume a limiting word law.
+P09.18 at `677626d` supplies the regular operators and P09.19 a
+distribution. There is still no proved preparation sequence tying
+those hypotheses to finite physical resources. On resumption start
+with the continuous reading, then the sharp word and comb limits.
+The anonymous P02 quotient adapter, relative filtration and full
+trace, norm and downstream comparison records also remain unfinished.
+
+**Unproved scratch saved at stop.** For a positive definite contrast
+try Gram vectors $u_x$ on increasing boxes $B_n$ and the normalised
+field $1_{B_n}(z)u_{-z}/\sqrt{\mu(B_n)}$. Check compact-uniform
+translation overlap, finite cell approximation and ancilla cost.
+For a separate forward construction try translates of a common pulse
+over finite Følner subsets of the response line. First hold the pulse
+width fixed, then compare with shrinking supports. Distinguish the
+normalised Weyl limit from the amplitude rescaling by the square root
+of the number of centres divided by the integral of a unit pulse.
+Check Fourier insertions on open words separately from conjugation.
+A possible refinement averages densities over the countable
+multiplicative stabiliser and tests a scaled Fourier projection.
+Countably many sharp queries may miss all peaks after unknown scaling.
+None of these ideas is a result or an instruction to resume now.
