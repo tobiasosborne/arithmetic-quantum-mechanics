@@ -91,3 +91,13 @@ The full programme and P11 contract have appeared and are read. Next
 rearrange the four groups of indices of a linear process, isolate the
 pairings that violate support, and test the surviving coefficient arrays
 for CP. Research comparisons downloaded to scratch carry no proof step.
+## 2026-12-29 16:54 UTC · Open process normal form
+
+| Claim and proof | Dependencies | Proposed output | Boundary |
+| --- | --- | --- | --- |
+| [P05.4 v1](processes.md#p054--normal-form-with-all-charge-coherences) | P05.3 v1 at fa9e531, P05.2 on linked sites | All linear state-direction maps natural under isometries are simultaneous suffix orbits of two permutations. A single rank bounded by the maximum input degree extracts the full arrays. | CP and normalization require further tests. |
+
+Check the suffix convention in P05.4 ⟨1⟩6 on a mixed-charge example.
+Next exploit its principal submatrix to prove the CP criterion and
+separate positivity without external ancillas. Then prove an affine
+universal property with an explicit converse for the environmental gauge.
