@@ -305,3 +305,13 @@ systems of linear equations. Algebras, affine objects, finite covers,
 finite locally free families and ranks descend on all passing refinements
 without flatness. Next prove the saturated-open criterion for schemes and
 the projective line-data criterion. 17:30 UTC.
+
+**P03.18 · proposed.** [Exact scheme effectiveness](object-descent.md#proof)
+depends on P03.12 `3fec2be`, P03.16 `e8816e9`, P03.17
+`93fe3cd`. All descent data over the detected refinements are
+effective as schemes exactly when there is a stable cover by affine
+objects locally on the original base. The doubled-origin involution
+over the nine-element field gives a noneffective datum. All arrow and
+twist fibres included. Next remove the stable-open hypothesis for
+polarized projective data using high sections on the actual overlaps.
+17:31 UTC.
