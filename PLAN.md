@@ -27,3 +27,11 @@ comparisons extend.
 3. Validate a committed snapshot and leave the commands, remaining gaps and next
    decisions here. Commit explicit owned paths under the common Git lock.
    No pushes.
+
+## Review queue
+
+No signed different-model verdict has been registered. The first review
+should identify a claim and revision, check the exact inputs, proof and
+source applications, and record any obstructions before accepting a
+downstream use. See the [register](research/README.md) and
+[review record](notes/formalisation.md#review-record).
