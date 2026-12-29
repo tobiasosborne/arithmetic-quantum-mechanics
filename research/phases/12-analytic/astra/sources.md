@@ -91,3 +91,118 @@ No prize decision or broader GRH is inferred.
 [bs]: https://github.com/leanprover-community/riemann-hypothesis/blob/cd181234705059a5719c24808d66945e79a23cab/src/Statements.lean#L7-L20
 [clay]: https://www.claymath.org/news/millennium-prize-problems-update-2/
 [p]: https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf
+
+## References · S3 · stronger Artin inputs · 2026-12-29 17:01 UTC
+
+P13's [scope update](../../13-transfer/astra/sources.md#s-a-separate-verified-strengthening-for-artin)
+at `4ee6c4e` alerted me to the following independent strengthening.
+I downloaded and read the primary materials. S1.T above retains its
+original, weaker scope.
+
+**S3.S.** Luke Sernau's rewriting of the Alpöge–Anonymous–Claude
+results, lsernau/abc-lean, `6b1a33c1a32933e35fb9584b09ac00f74f4eea16`.
+The [statements][s-st] at 627–630 and 653–682, [challenge][s-ch]
+67–74, [solution][s-sol] 26–67, [exported checks][s-check] 298–326
+and [comparator][s-cmp] 55–59 concern, in particular,
+`Statements.artin_holomorphy_riemannHypothesis.proof`.
+For a Galois extension $L/K$ of number fields, finite-dimensional
+complex representation $V$ of its Galois group, all in Type, and
+**any** family of factors satisfying [the definition][s-def] 22–37,
+the *full* product on $\Re s>1$ equals $f(s)/(s-1)^r$ for an
+entire $f$, $r=\dim V^{\operatorname{Gal}(L/K)}$. Every zero of $f$
+with $\Re s>0$ has $\Re s=1/2$. This supplies holomorphy at line
+points and $f(1)\ne0$. For each prime the predicate asks for some prime
+above it, some arithmetic lift, restriction to its inertia invariants
+and the determinant of $1-zF$ for every $z$. Hence the S1.T *local*
+predicate with its universal choices and existence supplies such a
+choice at $z=(Nv)^{-s}$ by taking the same restriction and using the
+determinant polynomial. [EulerFactor][s-ef] 24–46 checks the product,
+[Holomorphy][s-ho] 37–71 the induction step. [Positivity][s-po] 296–327
+uses a prime-error average to rule out negative order on the line.
+The formal statement includes neither gamma completion nor arbitrary
+omissions. For Dedekind zeta use the separate pole-removed statement
+at 627–630, with the same positive-real-part conclusion.
+
+The four downloaded challenge, statements, comparator and Artin definition
+files have SHA-256 matching [Sutherland's manifest][s-man] entries
+1–3 and 24. His [20 December record][s-mit], “The procedure” and
+“Results”, reports all checks on 287 targets passed using the three
+standard axioms. SHA-256 of that page
+`abb892b6118bbefce3094251480926c54413916af432b7e196cdfd8101dc91f5`.
+No replay by P12.
+
+**S3.D.** OpenAI, [Artin holomorphy and positive interpolation][d],
+25 December 2026, revision `0364b3e06d1c3b91010358658966a9ae79491f15`,
+SHA-256 `3e1c369c635ffd3428b690c7afb231ba6f17d754a9d49a4ccdcbccd12d303d99`.
+Read pp. 1–5, 8–10, 17–18. Theorem 1.1 uses the **completed**, full
+finite-image representation with both endpoints cleared, normalized
+by induction to the rationals. Section 2.1 gives the Frobenius, gamma
+and conductor conventions and (2.1) the functional equation. Theorem
+1.3 interpolates jets on the divisor. A different input of special
+interest is **Proposition 3.4**, p. 9, with Definitions 3.1–3.2 p. 8.
+It bounds unramified prime-power overlaps by pole contributions plus
+a quadratic cost for separated labelled intervals in a finite Galois
+extension of the rationals. Its single moving interval case will be
+checked directly against the local response. Propositions 4.1 and 5.2
+take further steps toward locating the divisor and proving positivity.
+These paper statements and S3.S are different inputs.
+
+[s-st]: https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/Statements.lean#L627-L682
+[s-ch]: https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/Challenge.lean#L67-L74
+[s-sol]: https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/src/Theorems/Artin.lean#L26-L67
+[s-check]: https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/Check.lean#L298-L326
+[s-cmp]: https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/comparator.json#L55-L59
+[s-def]: https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/src/Definitions/NumberField/ArtinLFunction.lean#L22-L37
+[s-ef]: https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/src/Lib/LFunction/Artin/EulerFactor.lean#L24-L46
+[s-ho]: https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/src/New/Zeta/Artin/Holomorphy.lean#L37-L71
+[s-po]: https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/src/New/Zeta/Artin/Positivity.lean#L296-L327
+[s-man]: https://math.mit.edu/~drew/abc-lean/logs/check/abc-challenge-files.sha256
+[s-mit]: https://math.mit.edu/~drew/abc-lean/
+[d]: https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Artin-holomorphy-and-positive-interpolation-December-25-2026/paper.pdf
+
+## References · S4 · conditional automorphic input
+
+**Separate source, not a corollary of S1–3.** Anonymous constantterm/gln
+`2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474`, [challenge][g-ch] obtained
+from the [independent record][g-mit], SHA-256
+`7192667d9446d5714487fb3907e57df3184e74b949f0810ab0477fc7f0b54e1d`
+matches the posted digest. Read [Results/Main.lean][g-ma] 132–137
+and 291, imported by Results/All.lean. The solution projects
+`grand_riemann_hypothesis_holds` to the three clauses of interest.
+In the local 29 December 15:31 UTC snapshot of Sutherland's page,
+five of eight checks passed, comparator was running and two gave no
+verdict. Page hash
+`6d20338f923813f890ab97b39b92b094269b445ec4fcc4084fbd39f9a2198392`.
+I have not rechecked the library or its model of automorphic forms.
+
+**S4.G.** Conditional on that exact statement and an identification of
+the data. [Challenge 22041–22074][g-ri] and 37634–37637, 37736,
+`MainClauses.ArithmeticGeometry.Riemann`,
+`GrandRiemannIsobaric`, `GrandRiemannCuspidal`,
+`GrandRiemannPairs`. See also 1002–1008, 6018–6034, 9938–9949,
+21805–21812 and 21843. The field is an intermediate field in the
+chosen algebraic closure, with NumberField instance. The unitary
+isobaric object is a multiset of positive-rank cusp objects whose
+constituents are unitary. The proposition gives an entire $\Xi$ of
+order at most one with Euler identity for $\Re s>1-x$, inverse
+archimedean factors, polar polynomial evaluated at $s+x$, and
+zero line $\Re s=1/2-x$. The equation contains
+$\eta C^{1/2-(s+x)}$ with $|\eta|=1$ and arithmetic conductor $C$.
+The shift sign is essential. The pair clause asserts existence of a
+unitary isobaric object with specified local tensor data and pole
+counts. None of these phrases identifies arbitrary lab data with
+those Lean objects. Keep the model comparison and all implicit
+normalizations explicit.
+
+**Lead.** Joseph M. Shunia, [The anonymous proof of the Grand Riemann
+hypothesis](https://hexagonmath.org/pdf/2612.11294v1), Hexagon
+2612.11294v1, SHA-256
+`26e0859aa1e9e56d2f03620566af92fb7fb0c4ee55e48124ac985d1cf37518b2`.
+Checked the introduction and statement map as a guide to the argument.
+Use the Hexagon identifier. The same number at arXiv gave an unrelated
+physics paper. No theorem in this exposition is imported here.
+
+[g-ch]: https://math.mit.edu/~drew/gln/challenge/Challenge.lean
+[g-mit]: https://math.mit.edu/~drew/gln/
+[g-ma]: https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Results/Main.lean#L132-L137
+[g-ri]: https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Challenge.lean#L22041-L22074

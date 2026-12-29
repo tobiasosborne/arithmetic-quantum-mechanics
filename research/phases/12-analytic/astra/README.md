@@ -101,3 +101,12 @@ P12.2 passed 20 tests and the scoped diff check. Next seek an
 independent stability test using local operations. Need a proof for
 the gluing G from actual arithmetic comparisons, plus signed and
 functorial extensions.
+
+### 17:01 UTC · new source branches
+
+[Sources S3–S4](sources.md) include a separate stronger completed
+Artin result and a distinct conditional isobaric formal input. P13
+flagged the Artin theorem. S1.T remains signed. The single-interval
+arithmetic overlap bound of S3.D may remove the reflection in P12.2
+without using a zero-location conclusion. P12.3 at `6ee8c2b` passed
+20 tests. Next prove the local stability principle and its converse.
