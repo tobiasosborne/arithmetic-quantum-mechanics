@@ -78,6 +78,7 @@ Next write P11.2. Phase card and common tests pending at this checkpoint.
 | P11.15 | [Transport inverse v1](transport.md#p1115--common-transport-and-coefficient-towers-v1--proposed), ⟨1⟩1–9. Finite-fibre recognition, full coefficient towers, common word access | S in that note, P11.2 at `1efb873` for scalar inverse | Proposed. Actual cover arrows, common finite restrictions and module readout supplied |
 | P11.16 | [Bounded powers v1](frobenius.md#p1116--bounded-frobenius-powers-v1--proposed), ⟨1⟩1–5. Uniform word addressing and finite common quotient for bounded rank and wild depth | P11.15 at `c9be96c`, EK Proposition 5.2 in note | Proposed. No general enumeration cost asserted |
 | P11.17 | [Finite torsion test v1](finite-image.md#p1117--finite-torsion-test-by-a-power-and-a-conjugate-v1--proposed), ⟨1⟩1–8. Exact bounded-degree test for full-loop positivity on pure semisimple systems, improved bound with companions | P11.16 at `ab97543`, P11.2–3 | Proposed. Needs degree, weight and upper inertia bounds. No finite precision claim |
+| P11.18 | [Word precision v1](precision.md#p1118--one-quotient-for-every-trace-of-bounded-coefficient-degree-v1--proposed), ⟨1⟩1–6. Uniform all-word approximation, with matrix norm and denominator cost | P11.2 at `1efb873` and P11.16 at `ab97543` | Proposed. Needs complete bounded quotient or its refinement |
 
 **16:49 UTC.** P11.2 also gives a failure test for fractional multiplicities,
 a lost extension and a two-loop diagnostic. Root tests absent at inspection.
@@ -218,3 +219,10 @@ EK. Without companions the larger factorial bound remains. Review
 steps ⟨1⟩3–6 (one automorphism, formal power sums and semisimplification).
 Next apply the test to actual modification eigenspaces and sharpen
 the quantitative bound.
+
+**17:30 UTC.** P11.17 at `3b518a9`. P11.18 uses a trace-coordinate
+order, so the degree of the matrix splitting field need not be bounded.
+One finite quotient suffices for all words at precision $\ell^{-a}$,
+with an explicit matrix-frame correction. Next give a finite polynomial
+recipe for a large enough quotient, and audit the classical comparisons
+that supply the degree and break bounds.
