@@ -164,3 +164,14 @@ is the signed higher homology at each frequency. The previous tower
 commit passed 27 tests and the workflow check. Next seek an actual
 arithmetic failure of naive inclusion–exclusion and a universal
 obstruction to making the fusion table itself a Gram.
+
+### Completed local distribution
+
+2026-12-29 17:16 UTC. **P13.16 v1** [Signed local formula](formula.md).
+No phase input. With a reflected finite-order quotient and the stated
+right-half-plane control, derives the full corrected distribution and
+compares exactly to the P12.1 conventions at 598a78c and P13.3 at
+324ab3b, including the archimedean constant and endpoint masks.
+P13.14–15 at 691c7a2 passed 27 tests and both workflow snapshots.
+Next isolate the degree and conductor of arbitrary signed products
+by short modulated tests and use them for arithmetic obstructions.
