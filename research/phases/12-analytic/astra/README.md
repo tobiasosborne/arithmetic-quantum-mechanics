@@ -153,3 +153,23 @@ P12.5 passed 27 tests. Next combine the scalar mean calculation with
 a one-interval overlap bound. Need to connect the character labels
 and ramified factors to the same measurements, and check the full
 number-field and constant-field laws.
+
+### 17:11 UTC · one arithmetic interval suffices for unsigned data
+
+- **P12.7 v1 · Proposed.** [Labelled prime comparison](overlap.md)
+  ⟨1⟩1–9. P12.1 `598a78c`, P12.2 `7cc7d8b`, P12.3 `6ee8c2b`,
+  P12.4 `ff281c5`, P12.6 `34e470b` and **external S3.D Proposition
+  3.4**, p. 9, single moving interval. The local prime bound forces
+  vanishing gain for every compatible unsigned channel with the
+  stated edge condition. All primitive Dirichlet comparisons including
+  ordinary zeta satisfy the pulsed gluing and edge conditions. This
+  yields the full polarized formula, without using a theorem locating
+  zeros. The arithmetic comparison itself is supplied, as are the
+  rational Fourier and Frobenius laws. A signed return needs a separate
+  sign estimate.
+
+P12.6 passed 27 tests, scoped diff and committed complete workflow check.
+Next remove the assumption of an entire return in the finite image
+case by deriving the missing sign and then constructing the apparatus
+directly from the finite and infinite pulses. Also need full transfer
+and the function-field bridge.
