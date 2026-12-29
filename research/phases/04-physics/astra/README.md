@@ -91,3 +91,7 @@ The [card](../README.md), [interface v1](../../../INTERFACES.md), [register](../
 ### P04.16 · Additive information law
 
 **2026-12-29 17:20 UTC.** [Subgroup support and entropy v1](additive-code.md#proof). For every finite abelian subgroup gauge, two explicit orders count detectable classes and coherent shifts on each mask. Their product equals the dimension of the compressed observable algebra and the exponential of reference mutual information. Depends on P04.14 `09ca7a1`, P04.12 `de35bd0` and P04.5 `e70f9ff`. P04.15 `2756838` passed its pinned workflow and 27 tests. Next prove the optimal recovery error from these orders, including correlated shift and phase noise.
+
+### P04.17 · Exact optimal loss and support tradeoff
+
+**2026-12-29 17:21 UTC.** [Optimal decoder v1](noise.md#proof). For arbitrary correlated shift and phase errors, the sum of maximum joint logical weights per syndrome equals both optimal squared worst-reference fidelity and one minus optimal reference trace error. For any erasure it equals the reciprocal of P04.16's order. Includes every error-pair test, flagged masks and asymmetric size bound. Depends on P04.16 `da6cf05` and P04.12 `de35bd0`. Next use bounded local checks on a connected family and check perturbative stability separately from exact correction.
