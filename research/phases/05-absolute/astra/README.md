@@ -294,3 +294,14 @@ positive retraction condition that avoids losing real order.
 Shared suite and workflow pass at b784f85. Next glue the state-map calculus
 and prove what happens to positivity, including the split double as a
 universal collapsing test and the need for positive reflection on covers.
+## 2026-12-29 17:29 UTC · Exact positivity failure
+
+| Claim and proof | Dependencies | Proposed output | Boundary |
+| --- | --- | --- | --- |
+| [P05.21 v1](local-positivity.md#p0521--exact-local-image-of-the-gram-cones) | P05.14–16 at c42f357, 8154aa7, 58fd863. P05.19–20 at b784f85, 615f31e. Contrast P05.17 at 2412d77 | After unrestricted covers the locally uniform positive maps are exactly Hermitian orbit maps. Local pointwise positivity is exactly Hermiticity. Even a normalized two-branch scalar instrument can fail descent. | Operational equality of local maps omits the witness and order. |
+
+Shared suite and workflow pass at 615f31e. Next derive a positive cover
+criterion using finite Gram systems. For an anisotropic base ring test
+necessity by a square-zero extension of the degree-two part of a graded
+coefficient algebra. This may reduce every universal positive descent
+test to scalar order after base change.
