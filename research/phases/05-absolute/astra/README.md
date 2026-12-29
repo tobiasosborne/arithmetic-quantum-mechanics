@@ -250,3 +250,27 @@ Shared suite and workflow pass at 2412d77. Next build exact local
 diagnostics of the principal blocks, Gram obstruction, Bell laws and
 semiring exceptions. Then attack effective descent and the missing
 physical inputs. No proof is reviewed.
+## 2026-12-29 17:20 UTC · Independent diagnostics
+
+[diagnostics.py](diagnostics.py) is a standard-library exact finite check.
+Run with
+
+```sh
+python3 -B research/phases/05-absolute/astra/diagnostics.py
+```
+
+Seven tests passed. They compare explicit mixed-degree environment
+entries and orbit sums through grade four, both failures in P05.8, the
+integer sign projector and logical weights at five size pairs through
+$(3,3)$, spectator traces through degree five, swap Gram factors through
+size five, and the prime threshold split equations through prime eleven.
+All 75, 2 and 102 split pairs over the capped semiring at $(1,3),(2,2)$
+and $(2,3)$ pass. The same multiset rule fails over the two-element field
+for ket columns $(0,1),(1,1)$ and bra columns $(1,1),(1,0)$. These
+tests use integers, finite quotients and rational arithmetic. They do
+not exhaust coefficient extensions, the universal quantifiers or circuit
+synthesis, and no diagnostic discharges a proof premise.
+
+The workflow and 27 shared tests passed at 5a079ee. Next prove effective
+descent on coefficient covers with all overlap arrows and scalars. Retain
+the difference between gluing a process and gluing its presentation.
