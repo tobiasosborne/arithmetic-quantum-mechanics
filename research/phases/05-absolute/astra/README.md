@@ -315,3 +315,35 @@ Shared suite and workflow pass at 2d1a330. Next complete the adapter
 from free coefficient probes to all finite projective Hermitian carriers,
 then derive the symmetric and alternating sectors and the operational
 field and Born boundaries. Revisit the universal tests for other bases.
+## 2026-12-29 17:33 UTC · Owner stop handoff
+
+**Stopped on instruction. P05 remains Open. All P05.1–22 are Proposed,
+incomplete as a programme and unreviewed.** Last completed proof draft
+[P05.22](positive-covers.md#p0522--universal-positivity-detection-from-scalar-tests)
+at 33cbddd, through ⟨1⟩5 and QED. The 27 shared tests and complete
+workflow passed there. The seven independent exact diagnostics at
+10b10ee passed earlier. No push, delegation or review.
+
+**Exact restart point, incomplete.** P05.14–18 classify comparison on
+finite free anonymous carriers over all scalar extensions. P05.20–22
+concern gluing the system objects and arrows on these charts. I had
+started asking whether a non-orbit balanced residual table of P05.16–17
+necessarily extends to every finite projective nonsingular Hermitian
+anonymous carrier. No implication or counterexample established. In
+split coordinates test whether the residual functional satisfies
+$\ell_m(U^{\otimes r}\otimes N^{\otimes r})=
+\ell_n(p^{\otimes r}\otimes(p^t)^{\otimes r})$ for rectangular $U,N$
+with $p=N^tU=p^2$, $Up=U$, $pN^t=N^t$. P05.16 proves only the free
+comparison case $p=1$. A retract over a semiring need not have an
+additive orthogonal complement. Unchecked scratch candidate for testing
+that gap was a zero together with tagged field elements $(1,a)$,
+$a\in\mathbb F_p$, retaining the tag under sums and products of tagged
+elements. No claims about this candidate.
+
+**Other remaining obligations.** The exact smaller alphabet/Fourier
+sites, a dedicated symmetric/alternating and modular replacement adapter
+to P07, precise one-element corollary, derivability of the scalar,
+probability and locality assumptions, and external joins to P01, P04,
+P07 and P11 remain unfinished. P05.22's converse uses anisotropy.
+Sources are pinned in [sources](sources.md). No source files or private
+scratch are part of the checkout. Resume only on new instruction.
