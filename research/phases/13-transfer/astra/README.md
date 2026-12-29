@@ -89,3 +89,18 @@ action. No zero count enters this proof. 2026-12-29 16:59 UTC. The last
 source check passed 20 unit tests. Next prove an exact criterion for
 when imperfect positive experiments force every multiplicity block to
 be positive. Then match D's completion and prime formula to the quotient.
+
+### Estimate transfer
+
+**P13.5 v1** [One-sided pairs and separated lists](estimates.md).
+An independent estimate criterion on arbitrary observable Hilbert blocks,
+with compact group labels and a real structure. Pair bounds and a
+real-axis sign for the mean force localization. A common absence of
+invariant zero-frequency launch modes then makes lossy separated tests
+sufficient to detect all matrix directions. No RH or phase import.
+Motivated by C.criterion, D §§4–5 and S's line-order argument.
+2026-12-29 17:03 UTC. P13.4 at 427e27d. A historical complete workflow
+check at 427e27d met missing shared input projections during setup.
+Rechecking 9229e75 passed after the architecture update. Next prove an
+exact obstruction with costs, specialize to D, and assemble one
+multiplicity-bearing absolute Galois representation through all levels.
