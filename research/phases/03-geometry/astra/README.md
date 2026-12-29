@@ -190,3 +190,26 @@ projective presentations, after dividing out their respective kernels.
 17:11 UTC. Next realise comparison couplings on arbitrary address ports
 and obtain all affine schemes and their effective overlap descent.
 Retain finite blind, pencil and cost obligations.
+
+## New proof obligation · 17:14 UTC
+
+The bounded list test suggests a stronger arrow theorem. On **every**
+finite local coefficient ring allow a fixed finite disjunction of finite
+positive diagrams with hidden scalar witnesses and no bound on their
+multiplicity. Atomic operations are addition, multiplication, constants
+and equality. A unit is witnessed by an inverse. Require totality and
+one projective **output**, independently of witnesses. Aim to prove that
+these two operational conditions already force a unique regular map
+for arbitrary finite type integer schemes. Conversely generate all maps
+in the fixed grammar. Infinite unions should recover all of P03.7 and
+give the sharp obstruction.
+
+Last justified step is P03.7 separation applied to the two outputs on
+the double fibre of the incidence presentation. First new step needed:
+a section over each completed local ring from finite branching of all
+witness lifts. Then descend the unique output by faithful flatness,
+spread the local maps and the equality on the whole witness scheme,
+and glue. Need to check the sources and prevent the syntax from testing
+negative predicates. This is independent of the P01 affine apparatus.
+Read the P01.1 definition at `28371cc` and the live P02/P06 ledgers
+for later conditional adapters only.
