@@ -55,7 +55,7 @@ $$
 for $v$ over $p$, $I_v$ inertia and $h_v$ an arithmetic lift, including
 at ramification. The archimedean pulses have $\lambda=1$ and
 $b=1/2$ or $3/2$ on the $+1$ and $-1$ eigenspaces of complex
-conjugation. There is one pulse per basis direction; a zero-dimensional
+conjugation. There is one pulse per basis direction. A zero-dimensional
 representation uses the separate empty record. These are marked
 instances of GlobalField.measures and Matching.local of
 [INTERFACES](../../../INTERFACES.md) at `c5b5d92`. Recovery from

@@ -241,3 +241,17 @@ P12.10 passed 27 tests and the complete workflow check at `304124a`.
 Next compare the normalized induce/restrict operations with arithmetic
 place changes, then construct the constant-field clock. P13.12–14
 provide independent choices to compare, not physical inputs.
+
+### 17:23 UTC · number fields and normalization
+
+- **P12.12 v1 · Proposed.** [Field change](fields.md), ⟨1⟩1–8.
+  Depends on P12.1 `598a78c`, P12.3 `6ee8c2b`, P12.5 `5697d58`,
+  P12.10 `304124a` with its external inputs, P12.11 `657fd02` and
+  the S3.D §2.1 orbital dictionary. On all actual finite-image
+  number-field probes this gives the full pulse by induction,
+  including ramified invariant wires, normalized extension, adjoint
+  and base-change amplitudes. P13.12 and P13.14 are comparisons.
+
+P12.11 passed 27 tests. Next derive the function-field bridge
+with both the discrete and continuous tests and base change on
+each, retaining the P08 independent cut as a named hypothesis.
