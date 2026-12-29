@@ -190,3 +190,12 @@ The full workflow passed at 104c739, 27 unit tests. Next prove the
 centre on pure and mixed theories and the scalar-extension converse over
 all involutive semirings. The nontrivial control line is also a test of
 the later descent construction.
+## 2026-12-29 17:09 UTC · Centres
+
+| Claim and proof | Dependencies | Proposed output | Boundary |
+| --- | --- | --- | --- |
+| [P05.13 v1](centre.md#p0513--centres-before-and-after-discard) | P05.11 at 104c739, P05.4–5 at 3199bfc, e471c4f and P05.7 at 6cd81a7 | Pure class-function centres. Mixed centres are exactly positive semidefinite charge-difference kernels. Monoidal part consists of common phase characters. | Natural transformations of the identity. Requires coherent sums for the mixed classification. |
+
+The full snapshot passed at b541b03. Next prove the coefficient-site
+converse using formal scalar extension and split isometries, with a
+separate test of the boundary for noncancellative coefficients.
