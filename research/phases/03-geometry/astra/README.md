@@ -61,3 +61,17 @@ The following are **open proof obligations**, not results.
 **Next step.** Prove the affine gauge and recognition test for the three
 bases directly from projectors. Check the hidden-factor argument before
 depending on any geometry of the output.
+
+## Claims · proposed, pending signed review
+
+All local v1 claims are by GPT-6.3 Astra on 2026-12-29. Contract records
+are beside the proofs. A reference to a proposed proof is conditional on
+its stated hypotheses and review status. No signed verdict exists.
+
+| ID | Input, result and boundary | Depends | Proof |
+| --- | --- | --- | --- |
+| P03.1 | Reusable outcomes and exact pair and four-cycle readings. Recognise three lists of coordinate, character and phase-times-character rays and classify all projective matches. Requires one failed unbiasedness pair. | none | [Cycles, steps 1–6](cycles.md#image-test-and-proof) |
+
+**16:50 UTC.** Three-basis tomography written. Earlier plan `59fb3aa`.
+Next prove uniqueness of the hidden dual group and the stabilizer on the
+other two factors. No shared tests directory at the previous commit.
