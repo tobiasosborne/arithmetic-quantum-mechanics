@@ -414,3 +414,16 @@ on a common Schwartz–Bruhat core. A coordinate change by idèle $a$
 multiplies the measure by $|a|^{1/2}$. Next prove Poisson summation
 on that domain, including the lattice mass, and give physical
 preparations with controlled limits.
+
+## 2026-12-29 · 17:31 UTC · Poisson comparison and the two modes
+
+**P09.19 v1 · Proposed.** [Comb and covolume](poisson.md#statement),
+[zero terms and uniform tails](poisson.md#the-two-subtraction-modes).
+Uses P09.9 `c813add`, P09.11 `2c57a1b`, P09.13 `7754df1`,
+P09.17 `0af29ce` and P09.18 `677626d`. Proves the Poisson
+identity and absolute convergence with fixed-stage uniformity, the
+covolume for every orientation and line, and uniform rapid decay after
+the two zero-mode corrections. The comb is unbounded on the test
+space in the Hilbert norm. This does not construct the P12 norm.
+Next separate the normalised vector limit of the displacement words
+from renormalised test amplitudes giving the comb.
