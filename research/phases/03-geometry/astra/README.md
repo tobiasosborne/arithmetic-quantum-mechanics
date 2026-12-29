@@ -75,3 +75,13 @@ its stated hypotheses and review status. No signed verdict exists.
 **16:50 UTC.** Three-basis tomography written. Earlier plan `59fb3aa`.
 Next prove uniqueness of the hidden dual group and the stabilizer on the
 other two factors. No shared tests directory at the previous commit.
+
+**P03.2 · proposed.** [Isolation](isolation.md#isolation-and-proof-of-equivariance),
+steps 1–7. Depends on P03.1 `dee9d84`. A third difference locates the
+hidden dual subgroup uniquely with three redundant rows and columns. A
+polynomial convolution proves expansion (E) for all finite groups of
+generating sections. The two-row version of this criterion fails on the
+dual numbers. These are necessary tests. Remaining ambiguity includes
+unidentified copies and lower phases. Next use adjoint and idealizer rings
+to recover the unamplified product and classify the remaining gauge.
+16:51 UTC.
