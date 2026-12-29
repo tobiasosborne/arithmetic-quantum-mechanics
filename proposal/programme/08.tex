@@ -1,0 +1,27 @@
+\chap{08}{Where the signs come from}{A mechanism to try}
+\lead{The same exchange operators that compare four laboratories also distinguish symmetric and antisymmetric sectors. Use that fact twice. First read the arithmetic of a world, then ask whether its zeta function is the graded trace of a physical construction.}
+
+\sub{Begin with two descriptions of a curve}
+Let $C$ be as on page 7. On one side count effective divisors $D$ defined over the base field. They are multisets of closed points, each point contributing its orbit length. On the other side assume, for the moment, a successful construction of $K_C,U_C$ and write $F=\sqrt q\,U_C$. The desired identity of formal series is
+\[
+  \sum_{D\ge0}T^{\deg D}
+   =\prod_{x\in |C|}\frac{1}{1-T^{\deg x}}
+   =\frac{\displaystyle\sum_{j=0}^{2g}(-T)^j\Tr(\wedge^j F)}
+          {(1-T)(1-qT)} .
+\]
+The product expands by independent choices of multiplicity. For the last equality take formal logarithms. The degree-$r$ coefficient is $(1+q^r-\Tr F^r)/r$ by the determinant identity. A closed point of degree $d$ contributes $d$ fixed points over the degree-$r$ extension when $d$ divides $r$ and zero otherwise.
+
+\sub{Turn the identity into an experiment}
+The exterior coefficient uses a concrete operation from page 6. On $j$ copies apply
+\[
+              A_j=\frac{1}{j!}\sum_{\pi\in S_j}\mathrm{sgn}(\pi)P_\pi ,
+ \qquad  \Tr(A_j U_C^{\otimes j})=\Tr(\wedge^j U_C).
+\]
+The two denominator modes have weights $1,q$. The remaining modes carry weight $\sqrt q$ per copy and odd parity. These are arithmetic weights. The normalized $U_C$ is the candidate physical evolution.
+
+\begin{claimbox}
+\textbf{The proposal.} At each total degree build a complex of open comparison histories. Seek a local differential $Q$ with $Q^2=0$ commuting with the weighted update. Paired even and odd histories then cancel in the supertrace. Derive the two universal even modes and the primitive odd space from the surviving histories. Require the construction to commute with correspondences.
+\end{claimbox}
+
+The numbers alone do not select a differential. The decisive test is to give the local rule for adding or merging a point, exhibit the cancellations on actual vectors, and carry the rule through a change of equation. If the construction needs the eigenvalues as input, discard it.
+\evid{\textbf{Background.} \href{https://kskedlaya.org/weil-cohom/chapter-4.html}{Kedlaya on curves, effective divisors and zeta functions}. The series calculation is conditional on the trace law from page 7. The complex of quantum histories is a research proposal.}

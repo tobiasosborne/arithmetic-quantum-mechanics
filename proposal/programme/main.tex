@@ -1,0 +1,92 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=24mm,top=23mm,bottom=23mm,headheight=22pt,headsep=13pt,footskip=30pt]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{newpxtext,newpxmath}
+\usepackage[scale=0.93]{sourcesanspro}
+\usepackage[scaled=0.91]{inconsolata}
+\usepackage{microtype,booktabs,tabularx,array,enumitem,xcolor,fancyhdr}
+\usepackage[most]{tcolorbox}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{162D3A}
+\definecolor{dark}{HTML}{0D2433}
+\definecolor{sea}{HTML}{006D69}
+\definecolor{pale}{HTML}{ECF5F2}
+\definecolor{rust}{HTML}{A14623}
+\definecolor{grey}{HTML}{526471}
+\definecolor{ruleblue}{HTML}{BECFD2}
+\definecolor{paper}{HTML}{F3F5F7}
+\hypersetup{colorlinks,urlcolor=sea,linkcolor=sea,pdftitle={Arithmetic from interference},pdfsubject={A proposal for arithmetic reconstruction, reciprocity and positivity},pdfauthor={Research proposal prepared for Tobias J. Osborne}}
+\setlength{\parskip}{5.5pt plus .6pt minus .4pt}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{1.2em}
+\setlist[itemize]{leftmargin=1em,itemsep=3pt,topsep=2pt,label=\textcolor{sea}{\raisebox{.18ex}{\scriptsize$\blacktriangleright$}}}
+\setlist[enumerate]{leftmargin=1.5em,itemsep=3pt,topsep=2pt,label=\textcolor{sea}{\sffamily\bfseries\arabic*.}}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\sffamily\footnotesize\bfseries\color{sea}ARITHMETIC FROM INTERFERENCE}
+\rhead{\sffamily\footnotesize\color{grey}RESEARCH PROPOSAL \enspace / \enspace 29 DEC 2026}
+\lfoot{\sffamily\footnotesize\color{grey}A programme for arithmetic quantum mechanics}
+\rfoot{\sffamily\footnotesize\color{grey}\hyperlink{map}{Outline}\enspace\textcolor{ruleblue}{/}\enspace\bfseries\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{ruleblue}\leaders\hrule height .35pt\hfill}}
+\renewcommand{\footrulewidth}{0pt}
+\newcommand{\F}{\mathbb F}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\A}{\mathbb A}
+\newcommand{\op}{\mathrm{op}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\arx}[2]{\href{https://arxiv.org/abs/#1}{#2}}
+\newcommand{\Pj}{\mathbb P}
+\newcommand{\chap}[3]{\clearpage\pdfbookmark[1]{#2}{ch#1}\hypertarget{p#1}{}%
+{\sffamily\bfseries\small\color{sea}#1\quad\MakeUppercase{#3}\par}\vspace{2pt}
+{\raggedright\sffamily\bfseries\fontsize{24}{26}\selectfont\color{dark}#2\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\addvspace{7pt}{\sffamily\bfseries\large\color{sea}#1\par}\nobreak\vspace{-1pt}}
+\newcommand{\lead}[1]{{\fontsize{12.1}{15.8}\selectfont\color{dark}#1\par}}
+\newcommand{\evid}[1]{\par\vfill\noindent\textcolor{ruleblue}{\rule{\linewidth}{.4pt}}\par\vspace{-3pt}%
+{\sffamily\fontsize{9.35}{11.4}\selectfont\color{grey}#1\par}}
+\newcommand{\tagline}[1]{{\small\sffamily\bfseries\color{rust}#1}\enspace}
+\newcommand{\jump}[2]{\hyperlink{p#1}{\textbf{#1}\enspace #2}}
+\newtcolorbox{claimbox}[1][]{enhanced,colframe=sea,colback=pale,coltext=ink,sharp corners,boxrule=0pt,borderline west={2pt}{0pt}{sea},left=10pt,right=10pt,top=7pt,bottom=7pt,before skip=7pt,after skip=7pt,parbox=false,#1}
+\newtcolorbox{riskbox}{enhanced,colframe=rust,colback=paper,coltext=ink,sharp corners,boxrule=0pt,borderline west={2pt}{0pt}{rust},left=10pt,right=10pt,top=7pt,bottom=7pt,before skip=7pt,after skip=7pt,parbox=false}
+\newcommand{\arheader}[1]{{\sffamily\bfseries\color{sea}#1}}
+\newcommand{\efile}[1]{{\ttfamily\color{grey}\detokenize{#1}}}
+\newcommand{\smallrow}{\renewcommand\arraystretch{1.15}}
+\linespread{1.035}
+\raggedbottom
+\begin{document}
+\color{ink}
+\setlength{\abovedisplayskip}{5pt plus 1pt minus 1pt}
+\setlength{\belowdisplayskip}{5pt plus 1pt minus 1pt}
+\setlength{\abovedisplayshortskip}{2pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\input{01}
+\input{02}
+\input{03}
+\input{04}
+\input{05}
+\input{06}
+\input{07}
+\input{08}
+\input{09}
+\input{10}
+\input{11}
+\input{12}
+\input{13}
+\input{14}
+\input{15}
+\input{16}
+\input{17}
+\input{18}
+\end{document}

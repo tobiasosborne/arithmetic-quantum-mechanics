@@ -1,0 +1,34 @@
+\chap{16}{What the fourth laboratory knows}{Evidence B / Two exact separations}
+\lead{It is possible for every corresponding three-laboratory experiment to agree over every odd prime, with one and the same change of variables for each triple. The complete comparison can still see different Frobenius traces.}
+
+Use $f_a=t^3+at^2-(a+1)t+1$. Each triple reduces by a diagonal quadratic phase and Fourier transform to coordinate, Fourier and a single quadratic setting. The four forms obtained are $B,C,C-B,B^{-1}-C^{-1}$. Each splits integrally as a hyperbolic plane and a line of fixed sign, independent of $a$. The companion gives the changes of basis. Each triple gets its own matching unitary.
+
+{\smallrow\begin{center}\small
+\begin{tabular}{@{}lrrrrl@{}}
+\toprule
+$D=27$ & $\#E(\F_3)$ & $\#E(\F_9)$ & $\#E(\F_{27})$ & $a_3$ & Local numerator\\
+\midrule
+$t^3-t+1$     & 7&7&28&$-3$&$1+3T+3T^2$\\
+$t^3-t^2+1$   & 5&15&20&$-1$&$1+T+3T^2$\\
+\bottomrule
+\end{tabular}\end{center}}
+Both hidden quotient algebras at 3 are $\F_{27}$. The trace $a_3=4-\#E(\F_3)$ separates the ordered experiments. In each case $Z(T)$ is the numerator divided by $(1-T)(1-3T)$. The two cubics are reciprocal. An explicit permutation of the settings makes the two quantum diagrams equivalent at 3. Erasing roles therefore changes the question.
+
+\sub{Erase even the names of the four laboratories}
+Over $\F_5$ use $f=t^3+2t^2+1$ and $g=t^3+4t^2+3t+1$. Both give the field $\F_{125}$. Again the triples match. Now changing the four roles changes the spectrum of $B^{-1}C$ by a fractional linear transformation permuting $0,1,\infty$. Keep all three points together with the three roots.
+
+For a cubic $h$ with homogenization $h_{\rm hom}$ form
+\[
+ F(X,Y)=XY(X-Y)h_{\rm hom}(X,Y),\quad
+ L(F)=F(2,1)+F(-1,1)+F(1,2).
+\]
+Use the smooth projective model of the double cover $y^2=F(x,1)/L(F)$ wherever $L(F)\ne0$ and all six branch points are distinct. The generators $(X,Y)\mapsto(Y,X),(Y-X,Y)$ permute the three evaluation vectors up to sign. Degree six removes those signs. Dividing by $L$ cancels the scalar from monic normalization. This is a specified rule for constructing an invariant curve.
+
+\begin{claimbox}
+\textbf{Both curves have three points over $\F_5$.} Over $\F_{25}$ they have \textbf{25 and 33}. The genus-two zeta numerators are respectively
+\[
+  1-3T+4T^2-15T^3+25T^4,\qquad 1-3T+8T^2-15T^3+25T^4 .
+\]
+All 24 assignments of the settings and all four additive characters give the same answer within each world.
+\end{claimbox}
+\evid{\textbf{Checks.} \efile{global_pair}, \efile{curve_experiment} and \efile{intrinsic_limit}. Triple certificates for the second pair work away from 2 and 3. The second construction is an invariant of the diagram with its reference points. It need not descend to the original abstract elliptic curve. \href{https://math.mit.edu/\string~drew/Definitions.html}{Zeta conventions}.}

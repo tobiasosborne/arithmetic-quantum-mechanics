@@ -1,0 +1,5 @@
+field  uniform quadruples 5,764,801  exponent histogram [924385, 806736, 806736, 806736, 806736, 806736, 806736]  Re mean 1/49
+split  uniform quadruples 5,764,801  exponent histogram [722701, 840350, 840350, 840350, 840350, 840350, 840350]  Re mean -1/49
+dual   uniform quadruples 5,764,801  exponent histogram [823543, 705894, 705894, 941192, 705894, 941192, 941192]  Re mean 0
+All pairs unbiased. All four triangle histograms in all three worlds agree.
+Minimum edge count with nonzero flow mod 7 on all six edges = 10.

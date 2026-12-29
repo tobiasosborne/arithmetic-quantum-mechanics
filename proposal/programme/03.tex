@@ -1,0 +1,29 @@
+\chap{03}{Four laboratories, one comparison}{Operational starting point}
+\lead{Every laboratory has a $D$-dimensional register and a single maximal measurement. It can supply another copy of a chosen outcome state. There is no shared alphabet, basis, phase convention or arithmetic table.}
+
+A link $U_{ji}\colon H_i\to H_j$ transfers a register reversibly. In the first model even the transport is flat, $U_{kj}U_{ji}=U_{ki}$, up to a physically irrelevant common phase. Transport all the rays to any one laboratory. The resulting data are sets of rank-one projectors on a common space, up to simultaneous unitary conjugation and independent relabelling within each set. Flat links by themselves can all be trivialized. Their positions relative to the local readouts carry the information.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm, every node/.style={font=\sffamily\small},lab/.style={rounded corners=3pt,draw=ruleblue,fill=paper,minimum width=2.2cm,minimum height=.76cm,inner sep=3pt}]
+\foreach \i/\x/\letter in {1/0/A,2/4/B,3/8/C,4/12/D}{
+\node[lab] (l\i) at (\x,0) {\textbf{Lab \letter}\ \ $\rho_{\i}$};
+\draw[-{Stealth[length=2mm]},line width=.75pt,sea] (\x,-.4) -- (\x,-1.03);}
+\draw[rounded corners=3pt,fill=pale,draw=sea] (-1.1,-1.09) rectangle (13.1,-1.92);
+\node at (6,-1.5) {\color{sea}\textbf{Exchange the four copies cyclically}\quad $\longrightarrow$\quad $\Tr(\rho_1\rho_2\rho_3\rho_4)$};
+\end{tikzpicture}
+\end{center}
+
+\sub{The apparatus is the same in every arithmetic world}
+Let $S$ shift the copies one place to the left. Direct contraction of indices gives
+\[
+  \Tr\!\big(S(\rho_1\otimes\cdots\otimes\rho_m)\big)=\Tr(\rho_1\cdots\rho_m).
+\]
+Measure the two Hermitian parts of $S$, or use a control qubit and its two quadratures. For pure inputs the answer is the product of successive overlaps around a closed path. Every individual ray phase cancels. These are Bargmann invariants. This protocol requires coherent access to copies. Repeated destructive tests of mutually unbiased settings on a maximally mixed input have only the uniform transitions and the deterministic repeats.
+
+\sub{The first object of study is a failure of simultaneous calibration}
+For each subset $I$ of laboratories form the space of unitaries matching two candidate worlds on $I$, allowing the stated relabellings. Every proper subset may admit a match even though there is no compatible family of matches. Record the spaces of matches and their restriction maps. A single yes-or-no answer for each subset discards the obstruction.
+
+\begin{claimbox}
+\textbf{The reversal.} Fix the comparison apparatus once. Vary only the supplied preparations and the ways laboratories exchange them. Seek arithmetic in the resulting laws of the same experiment. Page 6 explains why the apparatus itself is a candidate for the part of quantum mechanics that precedes a choice of field.
+\end{claimbox}
+\evid{\textbf{Precedents.} \arx{2109.10006}{Oszmaniec, Brod and Galvão, cycle tests} and \arx{1312.5393}{Chien and Waldron, projective equivalence} give the relevant relational language. \arx{1104.3370}{Kantor} describes the geometry of inequivalent complete families of mutually unbiased bases. The inverse arithmetic questions here are proposals.}

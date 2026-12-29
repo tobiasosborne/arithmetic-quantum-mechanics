@@ -1,0 +1,24 @@
+\chap{07}{The first great theorem to aim for}{A quantum realization of motives}
+\lead{Recovering an equation would already give a way to count its points. I would set a much higher bar. Open up the experiment and find the part of its quantum state space that accounts for those counts, together with all the maps it can carry.}
+
+\begin{claimbox}
+\textbf{Target for curves.} For a smooth projective geometrically connected curve $C/\F_q$ of genus $g$, construct from comparison diagrams a Hilbert space $K_C$ of dimension $2g$ and a unitary $U_C$ such that, for every $r\ge1$,
+\[
+ \#C(\F_{q^r})=1+q^r-q^{r/2}\Tr(U_C^r).
+\]
+Demand independence of the equation, covariance for correspondences and $U_{C_{\F_{q^s}}}\simeq U_C^s$ under extension. The zeta numerator and the point counts are forbidden as inputs to the construction.
+\end{claimbox}
+
+\sub{Cutting as a proposed construction}
+An open experiment has a boundary of unpaired wires. Span the possible fillings $A$ and set $\langle A,B\rangle=W(A^\dagger B)$ by closing two fillings and evaluating their joint amplitude. For a physical realization the Gram form is positive. Divide by the null space. A local rule for adding one layer must induce the same operator whatever lies beyond the cut. Derive which boundary sectors survive after the constant and volume contributions are separated. A raw subtraction of probabilities gives no positivity guarantee. The essential experiment must compare two open histories coherently, with an independent calculation of what closes them into the primitive trace.
+
+\sub{Demand a correspondence theorem}
+For curves $C,D$ ask for an intrinsic space of admissible interfaces between their primitive sectors. On the first test class the proposed answer is
+\[
+  \Hom_{\F_q}(J_C,J_D)\otimes_{\Z}\C
+          \ \overset{?}{\cong}\ \Hom_{\rm op}(K_C,K_D),
+\]
+with covariant conventions for Jacobians $J_C,J_D$. Define the right side by physically specified open diagrams, modulo equality in every surrounding experiment. It must include composition, extension of scalars and the adjoint dictated by polarizations. Compare it with the space of Frobenius intertwiners. The target is a quantum analogue of the finite-field Tate theorem.
+
+\textbf{A stringent test.} A change of equation should leave the primitive space unchanged even if the raw measurements change. A nontrivial isogeny should supply an interface. Two curves with matching point counts are a poor test unless the construction also recovers the dimensions and composition of their endomorphism spaces.
+\evid{\textbf{Classical benchmarks.} \href{https://stacks.math.columbia.edu/tag/03UU}{The Stacks Project, L-functions}, \href{https://math.stanford.edu/\string~conrad/mordellsem/Notes/L03.pdf}{Tate's theorem, statement 1.1} and \arx{quant-ph/0405081}{van Dam on quantum realizations of zeta zeros}. Tate's comparison uses $\ell$-adic modules. The complex operational comparison above is an open target.}

@@ -1,0 +1,4 @@
+field recovered (s,d)=(2,2) under 6 trials including complex conjugation
+split recovered (s,d)=(1,1) under 6 trials including complex conjugation
+dual  recovered (s,d)=(4,4) under 6 trials including complex conjugation
+All outcome alignment and mixed second-difference checks passed.

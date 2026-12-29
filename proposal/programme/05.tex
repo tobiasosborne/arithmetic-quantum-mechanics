@@ -1,0 +1,20 @@
+\chap{05}{When is a quantum world arithmetic?}{The inverse problem}
+\lead{It is easy to encode a polynomial in a quantum state. A reconstruction programme earns its name only when it can start with unknown devices, recognize the image of the construction and explain the entire ambiguity of the answer.}
+
+\sub{Begin with a recognition theorem one could actually prove}
+Give the observer four maximal measurements, access to complex projector cycles and a Hilbert dimension $p^n$ for an odd prime $p$. First check mutual unbiasedness. No algebraic description of the apparatus is provided. For each trial choice of reference pair, impose the following tests.
+\begin{enumerate}
+\item Normalize against one reference ray on each side. Require the ratio rows to be closed under multiplication and to form an elementary abelian group of order $p^n$. The columns then give its characters.
+\item Require that the second multiplicative differences of rays in each other setting are common symmetric bicharacters. In odd characteristic dividing by the half-diagonal quadratic phase leaves a character. Orthogonality fills out the whole character basis.
+\item Require that the first recovered form be perfect. Check cyclicity of $T=B^{-1}C$ by the equality of minimal and characteristic polynomial degrees. Test separability and transversality separately. Multiple roots are a different geometry.
+\end{enumerate}
+
+For a fixed cyclic polynomial $f$, identify the module with $R=\F_p[t]/f$. Self-adjointness of $T$ says $B(x,y)=\ell(xy)$. The top-coefficient pairing is perfect, so $\ell(z)=[t^{n-1}](uz)$ for a unique unit $u$. A module change multiplies $u$ by a unit square. This predicts a residual $R^\times/(R^\times)^2$ at fixed phase unit and ordered roles. Computing only $f$ forgets some of the quantum experiment.
+
+\sub{The conjecture worth scaling}
+\begin{claimbox}
+\textbf{Recognition and descent.} Characterize the arithmetic systems among positive laws of closed quantum networks by intrinsic identities, bounds on the ranks of comparison spaces, and compatibility under changes of resolution. Reconstruct the represented geometry, its allowed changes of presentation and its symmetries. Conversely, determine which such laws are realized and how many realizations each has.
+\end{claimbox}
+
+Start with finite rings and their modules. Move to families over finite local thickenings and then to covers of curves. A test set restricted to fields misses nilpotents. Passing to every finite probe still leaves a global descent problem. The admissible diagrams must be specified independently of the object being sought. Supplying an operation labelled by every polynomial relation would make recognition vacuous.
+\evid{\textbf{Models for this ambition.} \arx{math/0404468}{Freedman, Lovász and Schrijver} characterize particular graph laws by positivity and rank conditions. \href{https://stacks.math.columbia.edu/tag/0BMQ}{Galois categories} and \href{https://www.math.columbia.edu/\string~dejong/tannakian/Deligne-Milne-Tannakian-Categories.pdf}{Tannakian reconstruction, Theorem 2.11} supply distinct models for reconstructing symmetries. None implies the proposed recognition theorem.}

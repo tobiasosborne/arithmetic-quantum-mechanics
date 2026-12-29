@@ -1,0 +1,17 @@
+reciprocal p = 3
+  integral J polynomial verified for both cubics
+  phase equalities verified = 2187
+  corresponding ordered triples matched = 2 of 4
+  ordered cubic (constant to quadratic) = (2, 0, 1) points = 3 trace = 1
+  ordered cubic (constant to quadratic) = (2, 2, 0) points = 1 trace = 3
+  24 orders, trace packet = [(-3, 4), (-1, 8), (1, 8), (3, 4)]
+  J characteristic polynomial = (2, 2, 2) points, trace = (5, -1)
+cyclic p = 5
+  integral J polynomial verified for both cubics
+  phase equalities verified = 46875
+  corresponding ordered triples matched = 4 of 4
+  ordered cubic (constant to quadratic) = (4, 0, 4) points = 5 trace = 1
+  ordered cubic (constant to quadratic) = (1, 3, 1) points = 9 trace = -3
+  24 orders, trace packet = [(-3, 16), (1, 8)]
+  J characteristic polynomial = (3, 1, 2) points, trace = (5, 1)
+PASS

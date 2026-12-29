@@ -1,0 +1,16 @@
+p=3 signs [-1, -1, -1], det H=3, traces [2, -3, 3, 0, -9, 27, -54]
+p=3 signs [-1, -1, 1], det H=11, traces [2, -1, -5, 8, 7, -31, 10]
+F_3 counts (7, 5)
+F_9 counts (7, 15)
+F_27 counts (28, 20)
+F_5 counts (6, 6, 6)
+F_25 counts (46, 36, 36)
+F_125 counts (126, 126, 126)
+F_625 counts (526, 576, 576)
+Repeated roots: scalar cyclic rank 2, multiplicities 2+2.
+p=5 P=[1, -1, -6, -5, 25], traces [4, 1, 13, 34, 17, 261], counts [5, 13, 92, 609, 2865], orbits [5, 4, 29, 149, 572]
+  leading H minors [4, 79, 4550, -422500], scalar first failure at r=5
+  v=(-7, -3, 1, 1), v^t H v=-10
+p=19 P=[1, -7, 23, -133, 361], traces [4, 7, 3, 259, 1231, 532], counts [13, 359, 6601, 129091, 2475568], orbits [13, 173, 2196, 32183, 495111]
+  leading H minors [4, 255, 302366, -12867123], scalar first failure at r=25
+PASS. Exact finite diagnostics, no inferred geometric positivity.

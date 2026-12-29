@@ -1,0 +1,32 @@
+\chap{13}{The analytic wager}{What would count as an attack on RH}
+\lead{The sharpest possible bet is that global arithmetic reciprocity has a positive realization on open experiments. Its norm identity, if established, would imply the Riemann hypothesis. The identity itself is the hard problem.}
+
+Use the unshifted Mellin convention of Connes and Consani. Let $g\in C_c^\infty(\R_{>0})$, with $\widetilde g(0)=\widetilde g(1)=0$, and put
+\[
+  \widetilde g(s)=\int_0^\infty g(x)x^{s-1}\,dx,\qquad
+  f_g(x)=\int_0^\infty g(xy)\overline{g(y)}\,dy.
+\]
+Write $\mathcal W_v$ for the local terms with
+$\sum_v\mathcal W_v(f)=\widetilde f(0)+\widetilde f(1)-\sum_\rho\widetilde f(\rho)$.
+The zeros are the nontrivial ones counted with multiplicity. Weil's criterion asks for nonnegativity on the entire indicated test space.
+
+\begin{claimbox}
+\textbf{The proposed target is a construction of $\Psi$ from local quantum data with}
+\[
+ \boxed{\quad \norm{\Psi(g)}^2
+       =-\sum_{v\leq\infty}\mathcal W_v(f_g)
+       =\sum_\rho \widetilde g(\rho)\,
+                   \overline{\widetilde g(1-\bar\rho)} .\quad}
+\]
+The right equality is the explicit formula. The left equality is the wager. No zero may be used to define $\Psi$, its inner product or the space into which it maps.
+\end{claimbox}
+
+\sub{How to make this a succession of research problems}
+\textbf{Finite geometry.} Derive the projected-graph Gram of page 9 from physical cuts for a family of curves. Construct the extra boundary probes needed when a Frobenius root repeats. A uniform derivation is the minimum reason to take the analogy further.
+
+\textbf{Function fields.} Derive the local contributions from an adelic experiment, identify the two modes responsible for the subtractions, and prove that its gluing pairing agrees with the geometric construction. The two sides must be defined independently.
+
+\textbf{Number fields.} Construct the archimedean comparison and one finite place first. Require compatibility as places are added and support windows grow. Control changes of regulator, the domain of every operator and the constants in the measure. A limit of positive forms remains useful only if it exists and equals the required distribution.
+
+\textbf{Keep three spectra separate.} A Gibbs trace $\sum_{n\ge1}e^{-\beta\log n}=\zeta(\beta)$ for $\beta>1$ has supplied energies $\log n$. Eigenvalues of a quantum channel and zeros in an explicit formula are separate objects. The proposal above specifies an exact test of any claimed link.
+\evid{\textbf{Source and sign.} \arx{2006.13771}{Connes and Consani, Weil positivity and Trace formula, the archimedean place}, introduction, explicit formula and Weil criterion. The proposed global Gram realization is open. No result on the Riemann hypothesis is claimed here.}

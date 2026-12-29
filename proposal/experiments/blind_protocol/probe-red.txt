@@ -1,0 +1,5 @@
+p=7 monic low-to-high [2, -2], affine counts [6, 48]
+p=7 monic low-to-high [1, -1], affine counts [6, 48]
+p=7 monic low-to-high [4, -4], affine counts [13, 97]
+p=3 monic low-to-high [1, -1, 0], smooth projective counts [7, 7, 28]
+FAIL: p=5 f=[1, 0, 1, 0, 0] m=1 z=(0,) blind -1 != control 1

@@ -1,0 +1,27 @@
+\chap{06}{Quantum mechanics before a field}{A proposed absolute theory}
+\lead{Ask which laboratory operations are available before anybody chooses the coefficient field. The readings of those operations can depend strongly on that choice. This separates the universal apparatus from the arithmetic of its inputs.}
+
+\sub{A concrete answer under two comparison axioms}
+Supply registers $H_q=\C[\F_q]$ with anonymous alphabets. Require amplitudes to be natural under \emph{all} injections of alphabets, including padding across characteristics, and under the Fourier change of basis at every prime dimension. On $n$ copies apply the same comparison to all slots. Complex amplitudes and the Born rule are retained.
+\[
+ \operatorname{Nat}(H^{\otimes m},H^{\otimes n})
+ \ \cong\
+ \begin{cases}
+     \C[S_n] &m=n,\\
+     0 &m\ne n.
+ \end{cases}
+\]
+This is a statement about families. Evaluation on an individual small register can have a kernel. At a large prime, commuting with relabellings and Fourier forces preservation of letter multiplicities. On a word of distinct letters only permutations remain. Fourier conjugation of diagonal operators supplies collective matrix units that extend the same coefficients to repeated letters. Padding brings the result back to every size. The companion gives the argument and a proposed extension to positive processes by coherent exchanges followed by discard.
+
+\sub{A prediction one can test without knowing either local dimension}
+On three copies the two-dimensional irreducible sector of $S_3$ supports a logical qubit. More generally the sum-zero representation on $n+1$ wires gives a logical $M_n(\C)$ in every local dimension at least two. Give two laboratories three registers each, of respective dimensions $d,e\ge2$. With $c=(123)$, let $z=(2I-c-c^{-1})/3$ and jointly herald the projector
+\[
+ P=(z\otimes z)\frac{1}{6}\sum_{\sigma\in S_3}\mathrm{sgn}(\sigma)
+                  \,P_\sigma\otimes P_\sigma
+\]
+before separation and before choosing settings. In its range, equal swaps have correlation $-1$ and unequal swaps $1/2$. Using $(12),(23)$ against $(13),(23)$ gives CHSH $=5/2$. From maximally mixed inputs success is $(1-d^{-2})(1-e^{-2})/9$. The entangling preparation needs coherent joint control.
+
+\begin{claimbox}
+\textbf{Candidate interpretation of $\F_1$.} Take the theory of coherent exchange and its logical sectors, with a realization on each supplied alphabet. Its four-cycle already reads the phases on page 15. There is no universal preparation from the vacuum under these rules. Evaluation on a one-dimensional carrier kills the Bell sector. The choice of comparisons is the substantive hypothesis still to justify by descent.
+\end{claimbox}
+\evid{\textbf{Scope.} \efile{absolute_fibre/README.md} includes the proof, process hypotheses and matrix units for arbitrary logical dimension. For context see \arx{quant-ph/0610030}{Bartlett, Rudolph and Spekkens}. Compare other starting points in \arx{1312.4191}{Chang et al.} and \arx{1808.09694}{Thas}. This proposal does not claim uniqueness among theories of $\F_1$.}

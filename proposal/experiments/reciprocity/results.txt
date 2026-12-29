@@ -1,0 +1,7 @@
+(3,5)  N=15  s= 8  matched= 8  W=+1  corrected_pairs= 1800  CRT_inherited=+1  global_only(+/-)=4/4  local_free(+/-)=4/4
+(3,7)  N=21  s=10  matched=12  W=-1  corrected_pairs= 5292  CRT_inherited=+1  global_only(+/-)=6/6  local_free(+/-)=6/6
+(5,7)  N=35  s=12  matched=24  W=+1  corrected_pairs=29400  CRT_inherited=+1  global_only(+/-)=12/12  local_free(+/-)=12/12
+PASS  44 matched primitive characters, 36492 corrected joint outcomes.
+Six-state X mean = W/N^4. Without feed-forward the control X mean is 1/N.
+All root sums use integers in Z[z]/Phi_N. No tolerance or sampling.
+Rephased raw trace ratio = +1 for every pair. Projector signs unchanged.

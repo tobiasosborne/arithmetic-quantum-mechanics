@@ -1,0 +1,49 @@
+p  k  symbol-orbits  phase-compatible  commutant  exchange-rank
+2  1              2                 2          1              1
+2  2              8                 8          3              2
+2  3             32                32         10              5
+3  1              2                 1          1              1
+3  2             14                 5          3              2
+3  3            122                41         21              6
+5  1              2                 1          1              1
+5  2             15                 3          2              2
+5  3            202                16          6              6
+7  1              2                 1          1              1
+7  2             15                 3          2              2
+7  3            203                16          6              6
+Dimension of the linear space of natural maps
+rows k = 0,...,4, columns l = 0,...,4
+0     1     0     0     0     0
+1     1     1     0     0     0
+2     2     4     4     0     0
+3     6    18    36    36     0
+4    24    96   288   576   576
+G1 PASS: padding support excludes exactly the creation diagrams
+G2 PASS: trace diagram coverage, fibre multiplicities and dimensions
+G3 PASS: Gaussian-integer principal block recovers the orbit coefficients
+k=2: M_1 with trace rank 1 on 2 qubits
+k=3: M_2 with trace rank 4 on 3 qubits
+k=4: M_3 with trace rank 9 on 4 qubits
+k=5: M_4 with trace rank 16 on 5 qubits
+k=6: M_5 with trace rank 25 on 6 qubits
+k=7: M_6 with trace rank 36 on 7 qubits
+G1+G2+G3 PASS: simplex Gram, orthogonalized matrix units, corner ranks
+G1+G2 PASS: exact nonzero Hermitian idempotents in Q[S3 x S3]
+G3 PASS: marginals zero, diagonal correlations -1, off diagonal +1/2
+G4 PASS: CHSH = 5/2 on all heralded states, deterministic local bound 2
+G5 PASS: rank = (d^3-d)(e^3-e)/9, success = (1-d^-2)(1-e^-2)/9
+G6 PASS: d=1 e=3 rank=0 success=0 CHSH=undefined
+G6 PASS: d=2 e=2 rank=4 success=1/16 CHSH=5/2
+G6 PASS: d=2 e=3 rank=16 success=2/27 CHSH=5/2
+G6 PASS: d=3 e=3 rank=64 success=64/729 CHSH=5/2
+G7 PASS: at loop parameter t=3/2 the antisymmetrizer weight is -1/54
+Rejected exchange_naturality.py --red-small at G0
+Rejected natural_processes.py --red-creation at G1
+Rejected natural_processes.py --red-transpose at G3
+Rejected matrix_sectors.py --red-central at G1
+Rejected matrix_sectors.py --red-row at G2
+Rejected absolute_fibre.py --red-inverse at G2
+Rejected absolute_fibre.py --red-trivial at G3
+Rejected absolute_fibre.py --red-local at G3
+Rejected absolute_fibre.py --red-setting at G4
+Rejected absolute_fibre.py --red-positive at G7

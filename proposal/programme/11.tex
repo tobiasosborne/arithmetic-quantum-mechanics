@@ -1,0 +1,25 @@
+\chap{11}{Local possibilities, global obstruction}{An arithmetic marginal problem}
+\lead{Suppose that every local laboratory can prepare a state satisfying its instructions. Can a single global preparation explain them all? Arithmetic geometry offers examples where every local test passes and one residual phase excludes every rational point.}
+
+\sub{A hard benchmark with a single sign}
+Take a smooth proper model $X$ of the surface over $\Q$ given by
+\[
+                 y^2+z^2=(3-x^2)(x^2-2).
+\]
+In this example of Iskovskikh, $X$ has points over every completion of $\Q$, yet no rational point. In the account by Poonen, a quaternion algebra class $\alpha=(3-x^2,-1)$ extends to $X$. For every family of local points $x_v$ its local invariants vanish except at 2, where the invariant is $1/2$. Consequently
+\[
+       \prod_v \exp\!\big(2\pi i\,\mathrm{inv}_v(\alpha(x_v))\big)=-1 .
+\]
+A global rational point would force the product to be $+1$ by reciprocity. This is a classical Brauer--Manin obstruction. The minus sign has an arithmetic proof independent of the programme.
+
+\sub{The proposed physics problem}
+A local matrix algebra can be identified with a standard matrix algebra in many ways. Changes of such identifications act projectively. Choosing linear implementers of a family of projective changes can leave a scalar discrepancy on triple overlaps. That discrepancy, and its behaviour under refinement, is a natural place to search for a physical representation of the arithmetic obstruction.
+
+\begin{claimbox}
+\textbf{Demand a construction.} Give universal rules for the local systems, their comparisons and a closed interference experiment whose output recovers the product above. The construction must never accept a local invariant or its sign as input. Then derive why a single compatible realization forces trivial total phase.
+\end{claimbox}
+
+This is a demanding test of the arrow side of the conjecture. The arithmetic cocycle takes values in a separable closure, while laboratory phases lie in $U(1)$. A comparison needs an actual realization of the local invariant map. The Brauer group of ordinary complex matrices supplies no such map by itself.
+
+\textbf{The larger question.} Classify failures of global realizability invisible to tests at individual places. Determine which are exhausted by scalar phases and which require noncommuting probes. A general equivalence between rational points and compatible marginal states would need much stronger conditions than this single necessary test.
+\evid{\textbf{Sources.} \href{https://math.mit.edu/\string~poonen/papers/Qpoints.pdf\#page=248}{Poonen, Rational points on varieties, §8.2, especially Propositions 8.2.14--15} and \href{https://stacks.math.columbia.edu/tag/03R1}{The Stacks Project, Brauer groups, equation 59.61.5.1}. The proposed operational realization is open.}

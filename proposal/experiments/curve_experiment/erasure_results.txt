@@ -1,0 +1,20 @@
+Certificates M, one per triple, M^t Q_second M = Q_first
+D0B [[1, 0, 4], [0, 1, 2], [0, 0, 1]]
+D0C [[0, 4, 2], [1, 1, 3], [3, 2, 0]]
+DBC [[0, 0, 2], [1, 4, 3], [0, 3, 0]]
+0BC [[0, 0, 2], [2, 1, 1], [0, 4, 4]]
+f = X^3+2X^2+1
+  All 24 setting assignments, all four characters and shuffled outcomes agree.
+  Elliptic point counts over F5 and F25: 7, 35
+  Genus-2 (monic) point counts over F5 and F25: 9, 25
+  Genus-2 numerator coefficients: [1, 3, 4, 15, 25]
+  Genus-2 (harmonically normalized) point counts over F5 and F25: 3, 25
+  Genus-2 numerator coefficients: [1, -3, 4, -15, 25]
+g = X^3+4X^2+3X+1
+  All 24 setting assignments, all four characters and shuffled outcomes agree.
+  Elliptic point counts over F5 and F25: 9, 27
+  Genus-2 (monic) point counts over F5 and F25: 3, 33
+  Genus-2 numerator coefficients: [1, -3, 8, -15, 25]
+  Genus-2 (harmonically normalized) point counts over F5 and F25: 3, 33
+  Genus-2 numerator coefficients: [1, -3, 8, -15, 25]
+PASS. Exact finite check. The two examples differ after full setting erasure.

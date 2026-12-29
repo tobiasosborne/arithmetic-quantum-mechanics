@@ -1,0 +1,35 @@
+\chap{15}{A curve inside the experiment}{Evidence A / First proof target}
+\lead{The strongest small example reconstructs a projective variety directly from measured phases. Only four setting roles are marked. The observer never receives the generating polynomial.}
+
+\sub{How to manufacture a test case}
+Over $k=\F_p$ for $p$ odd, choose a monic separable cubic $f=t^3+a t^2+b t+c$ with $f(0)f(1)\ne0$. Let $V=k[t]/(f)$, $D=p^3$, and set
+\[
+ B(x,y)=[t^2](xy),\qquad C(x,y)=[t^2](txy)
+\]
+using remainders. Make one coordinate basis $\infty$ of $\ell^2(V)$ and three more bases with vectors
+\[
+   \langle x|S,j\rangle=D^{-1/2}\psi\big(S(x,x)/2+j(x)\big),
+   \qquad S=0,B,C,\quad j\in V^*,
+\]
+for a common nontrivial additive character $\psi$. Erase all labels inside the bases. Their pairwise transition probabilities are $1/D$. Indeed, $B,C,C-B$ have determinants $-1,c,f(1)$ in the power basis, and orthogonality of characters applied to the squared quadratic sum gives the result.
+
+\sub{How to recover the geometry}
+Choose any coordinate outcome $P_o$ and Fourier outcome $F$. For a ray projector $G$ from a finite setting, use the four-copy observable
+\[
+ h_G(x)=D^2\Tr(P_xG P_oF).
+\]
+As $G$ runs through the Fourier basis, the rows indexed by $x$ form a character table. Pointwise row multiplication recovers addition with origin $o$. In these displacement coordinates, polarization cancels the remaining linear phases,
+\[
+  \frac{h_G(v+w)}{h_G(v)h_G(w)}=\psi(S(v,w)),
+\]
+so we recover $B,C$ in a common phase unit. Their ratio $T=B^{-1}C$ is multiplication by $t$ in hidden coordinates.
+
+\begin{claimbox}
+\textbf{The geometric answer.} In projective coordinates $[v:Y]$ take
+\[
+                    B(v,v)=0,\qquad Y^2=\det(B)\,C(v,v).
+\]
+Replacing $B,C$ by $\lambda A^\top B A,\lambda A^\top C A$ changes the right side, after the coordinate change, by the square $(\lambda^2\det A)^2$. The curve is independent of these calibration choices.
+\end{claimbox}
+In the original coordinates $v=(u,z,w)$ put $r=z-aw$ and $s=bw-2u$. The equations become $r^2=ws$ and $Y^2=rs+ar^2+brw+cw^2$. Setting $w=1$ gives $Y^2=f(r)$. At $w=0$ there is exactly one point, smooth in the chart $s=1$.
+\evid{\textbf{Direct derivation.} \efile{global_pair/geometry.md}, with a symbolic cubic identity and 27 scrambled decodings in \efile{geometry.py}. For the broader geometry of pencils of quadrics see \arx{1302.2385}{Xiaoheng Wang}.}

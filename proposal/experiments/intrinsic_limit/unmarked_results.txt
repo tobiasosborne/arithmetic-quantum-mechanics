@@ -1,0 +1,11 @@
+p = 7 input curves: points 12 trace -4 base roots 1
+  all four corresponding ordered triples matched by congruence
+  24 orders. H = (6, 6, 0) points 4 trace 4 base roots 1
+  24 orders. H = (0, 6, 3) points 6 trace 2 base roots 1
+  both corrupted-loop controls were detected
+p = 13 input curves: points 19 trace -5 base roots 0
+  all four corresponding ordered triples matched by congruence
+  24 orders. H = (12, 12, 6) points 21 trace -7 base roots 0
+  24 orders. H = (8, 11, 1) points 15 trace -1 base roots 0
+  both corrupted-loop controls were detected
+PASS

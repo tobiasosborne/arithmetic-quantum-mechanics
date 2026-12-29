@@ -1,0 +1,13 @@
+Shared rational triple certificates M^t Q_second M = Q_first
+  D0B   det M = 1   [[1, 2, -9/2], [0, 1, 0], [0, 0, 1]]
+  D0C   det M = 1   [[1, 1, 1], [0, 1, 2], [0, 0, 1]]
+  DBC   det M = 2/3   [[1, 1, -2/3], [0, 1, 1/3], [0, 0, 2/3]]
+  0BC   det M = -2/3   [[-2/3, 0, 0], [1/3, -1, 0], [1/3, 2, -1]]
+Every denominator and determinant is invertible away from 2 and 3.
+Cubic coefficients (1, 0, 2), leading one implicit, disc=-59
+  harmonic scalar 12, normalized binary sextic X*Y*(X - Y)*(X**3 + 2*X**2*Y + Y**3)/12
+  all 24 setting orders covered; 6 distinct transformed forms
+Cubic coefficients (1, 3, 4), leading one implicit, disc=-31
+  harmonic scalar 6, normalized binary sextic X*Y*(X - Y)*(X**3 + 4*X**2*Y + 3*X*Y**2 + Y**3)/6
+  all 24 setting orders covered; 6 distinct transformed forms
+PASS. These are identities over Q. See README for reduction hypotheses.

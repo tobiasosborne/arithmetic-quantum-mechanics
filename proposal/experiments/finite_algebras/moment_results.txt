@@ -1,0 +1,8 @@
+D=49. Each row gives the integer u, support size and measured collision probability.
+field  1: 49 @ 1/49 2: 49 @ 1/49 3: 49 @ 1/49 4: 49 @ 1/49 5: 49 @ 1/49 6: 49 @ 1/49
+split  1: 49 @ 1/49 2: 49 @ 1/49 3: 7 @ 1/7 4: 49 @ 1/49 5: 7 @ 1/7 6: 49 @ 1/49
+dual   1: 49 @ 1/49 2: 7 @ 1/7 3: 49 @ 1/49 4: 49 @ 1/49 5: 49 @ 1/49 6: 49 @ 1/49
+The collision probabilities at u=2 and u=3 distinguish all three.
+The deterministic two-copy wires for u=2,3 use (a,b)=(1,1),(1,3).
+Only the optional equality-projection control uses postselection, with one-shot successes 1/2401 1/5764801
+Gauge blinding, Born normalization, kernel formula and selection tests passed.

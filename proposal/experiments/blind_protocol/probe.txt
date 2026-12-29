@@ -1,0 +1,10 @@
+p=7 monic low-to-high [2, -2], affine counts [6, 48]
+p=7 monic low-to-high [1, -1], affine counts [6, 48]
+p=7 monic low-to-high [4, -4], affine counts [13, 97]
+p=3 monic low-to-high [1, -1, 0], smooth projective counts [7, 7, 28]
+p=5 monic low-to-high [1, 0, 1, 0, 0], smooth projective counts [5, 25, 110, 705]
+  degree-four zeta numerator, low-to-high [1, -1, 0, -5, 25]
+p=5 monic low-to-high [1, 2, 0, 0, 0, 0], smooth projective counts [11, 31]
+p=7 monic low-to-high [1, 2, 0, 0, 0], smooth projective counts [10, 46, 394, 2470]
+  degree-four zeta numerator, low-to-high [1, 2, 0, 14, 49]
+3817 pointwise quadratic characters agree with the independent square census.

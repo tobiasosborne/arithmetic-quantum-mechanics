@@ -1,0 +1,12 @@
+p=3  a= 0  decoded=[7, 7, 7]  direct=7
+p=3  a= 1  decoded=[6, 6, 6]  direct=6
+p=3  a=-1  decoded=[5, 5, 5]  direct=5
+p=5  a= 0  decoded=[8, 8, 8]  direct=8
+p=5  a= 1  decoded=[9, 9, 9]  direct=9
+p=5  a=-1  decoded=[10, 10, 10]  direct=10
+p=7  a= 0  decoded=[12, 12, 12]  direct=12
+p=7  a= 1  decoded=[9, 9, 9]  direct=9
+p=7  a=-1  decoded=[6, 6, 6]  direct=6
+All 27 independent scramblings agree.
+Symbolic identity for every monic cubic: PASS
+Projective counts at all odd good primes through 47: PASS

@@ -1,0 +1,14 @@
+Checked 16 distinct ordered finite-slope differences, all 49 frequencies each.
+All pairs are mutually unbiased, with squared overlap 1/49.
+field  10 scrambles recover (s,d) = (2, 2)   supports t=0,...,6  [49, 49, 49, 49, 49, 49, 49]
+split  10 scrambles recover (s,d) = (1, 1)   supports t=0,...,6  [49, 49, 49, 7, 49, 7, 49]
+dual   10 scrambles recover (s,d) = (4, 4)   supports t=0,...,6  [49, 49, 7, 49, 49, 49, 49]
+All 72 ordered triples are congruent after normalization, 12 witnesses in GL(2,7) each.
+All 72 orderings retain the number of support drops.
+field  conjugate=False matching measurement permutations {'field': 8, 'split': 0, 'dual': 0}
+field  conjugate=True  matching measurement permutations {'field': 8, 'split': 0, 'dual': 0}
+split  conjugate=False matching measurement permutations {'field': 0, 'split': 24, 'dual': 0}
+split  conjugate=True  matching measurement permutations {'field': 0, 'split': 0, 'dual': 0}
+dual   conjugate=False matching measurement permutations {'field': 0, 'split': 0, 'dual': 4}
+dual   conjugate=True  matching measurement permutations {'field': 0, 'split': 0, 'dual': 4}
+PASS. Proper subtuples agree. No cross-world quadruple equivalence.

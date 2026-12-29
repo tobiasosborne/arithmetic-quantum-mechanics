@@ -1,0 +1,11 @@
+# Preserve the exact release bytes even on checkouts with core.autocrlf.
+Arithmetic-from-interference.pdf binary
+READING-GUIDE.md -text
+SOURCES.md -text
+SHA256SUMS -text
+programme/*.tex -text
+experiments/** -text
+
+# These two original notes end in a blank line covered by SHA256SUMS.
+experiments/absolute_fibre/README.md whitespace=-blank-at-eof
+experiments/blind_protocol/DERIVATION.md whitespace=-blank-at-eof

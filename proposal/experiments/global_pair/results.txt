@@ -1,0 +1,41 @@
+Integral certificates at 49 parameters, four triples each: PASS
+a= 0  cubic discriminant=-23  f(0)=1  f(1)=1
+a= 1  cubic discriminant=-31  f(0)=1  f(1)=1
+a=-1  cubic discriminant=-23  f(0)=1  f(1)=1
+Changes A with A^T Q_1 A = Q_0 for B,C,C-B,B^(-1)-C^(-1):
+   [[1, 1, -1], [0, 1, 0], [0, 0, 1]]
+   [[1, -1, 0], [0, 2, 1], [0, 1, 1]]
+   [[1, 1, -2], [0, -1, 3], [0, -1, 2]]
+   [[1, 0, 0], [0, 1, 0], [1, -1, 1]]
+Changes A with A^T Q_-1 A = Q_0 for B,C,C-B,B^(-1)-C^(-1):
+   [[1, -1, 0], [0, 1, 0], [0, 0, 1]]
+   [[1, 0, 2], [0, 0, -1], [0, 1, 1]]
+   [[1, 0, -1], [0, 1, -1], [0, -1, 2]]
+   [[1, 0, 0], [0, 1, 0], [-1, 1, 1]]
+a= 0  F3 eigenvalue counts over 24 reorderings: {0: 24}
+a= 1  F3 eigenvalue counts over 24 reorderings: {1: 24}
+a=-1  F3 eigenvalue counts over 24 reorderings: {0: 24}
+a=-1 agrees with a=0 over F3 if settings may be reordered.
+  Reorder (2,3,1,0), congruence [[1, 0, 1], [0, 1, 0], [0, 0, 1]]
+a= 0  loop sums in basis (1,z): control=(81, 162), signal=(-81, -162)  trace=-3  #E(F3)=7
+a= 1  loop sums in basis (1,z): control=(81, 162), signal=(243, 0)  trace=-2  #E(F3)=6
+a=-1  loop sums in basis (1,z): control=(81, 162), signal=(81, 162)  trace=-1  #E(F3)=5
+Direct counts over extensions of F3, including the point at infinity
+  r=1 traces by a: {0: -3, 1: -2, -1: -1}
+  r=2 traces by a: {0: 3, 1: -2, -1: -5}
+  r=3 traces by a: {0: 0, 1: 10, -1: 8}
+  r=4 traces by a: {0: -9, 1: -14, -1: 7}
+  r=5 traces by a: {0: 27, 1: -2, -1: -31}
+  r=6 traces by a: {0: -54, 1: 46, -1: 10}
+  r=7 traces by a: {0: 81, 1: -86, -1: 83}
+Direct point counts at good primes, in a=0,1,-1 order
+  p= 3   [7, 6, 5]
+  p= 5   [8, 9, 10]
+  p= 7   [12, 9, 6]
+  p=11   [10, 18, 16]
+  p=13   [19, 12, 19]
+  p=17   [14, 12, 20]
+  p=19   [22, 21, 14]
+  p=23   ['bad', 30, 'bad']
+  p=29   [37, 30, 29]
+  p=31   [35, 'bad', 41]

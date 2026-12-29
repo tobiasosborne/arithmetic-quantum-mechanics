@@ -1,0 +1,30 @@
+\chap{17}{How many relationships are necessary?}{Evidence C / Arity, copies and noise}
+\lead{The number of settings, the number of copies and the number of repetitions are three different resources. The arithmetic can hide independently in each.}
+
+\sub{Four settings, one elementary physical test}
+In dimension 49 compare three quadratic algebras over $\F_7$. Use the construction of page 15 with top coefficient $[t]$. The settings are pairwise mutually unbiased, and all corresponding triples are unitarily equivalent. Calibrate only the coordinate and Fourier pair. Two copies of a ray from the $B$ setting suffice to synthesize a ray with quadratic part $uB$ for $u=2,3$.
+
+Use the reversible change of variables
+\[
+  (x_1,x_2)=(am+by,bm-ay),\qquad a^2+b^2=u .
+\]
+Use $(a,b)=(1,1)$ or $(1,3)$. The cross terms cancel, so the two output factors are independent. Repeat, measure the two $m$ outputs in $C$, and ask only whether their results coincide. Fourier orthogonality gives collision probability $|\ker(C-uB)|/49$.
+
+{\smallrow\begin{center}\small
+\begin{tabular}{@{}llcc@{}}
+\toprule
+Algebra & Defining polynomial & $u=2$ & $u=3$ \\
+\midrule
+Field $\F_{49}$ & $t^2-2t+2$ & $1/49$ & $1/49$\\
+Split $\F_7\times\F_7$ & $t^2-t+1$ & $1/49$ & $1/7$\\
+Double point $\F_7[\epsilon]/\epsilon^2$ & $(t-2)^2$ & $1/7$ & $1/49$\\
+\bottomrule
+\end{tabular}\end{center}}
+The calibration is shared across the three worlds. The two-copy gates require coherent control in that calibration. No postselection is needed.
+
+\sub{There may be no universal bound on the number of settings}
+A construction in the companion starts with two Frobenius-stable point sets. Every proper coordinate projection agrees with multiplicity. Their full rational point counts differ. Realizing coordinates by quadratic phases transfers the agreement to unitaries matching every proper subfamily. Cross-ratios of the full configuration separate the points. The argument works for each arity $r\ge4$ with growing alphabets. The unmarked four-setting certificate recovers $9$ versus $7$ rational factors in equal degree $23$ over $\F_{67}$. It uses very large, disconnected examples.
+
+\sub{Which measurements are economical?}
+An independent genus-two test gives identical joint phase statistics for one uniformly sampled ray from each of four settings. A fifth ray exposes the difference. Its tested signal is only $\pm5^{-9}$. The first complexity problem is to relate the minimum copy count and signal strength to geometric invariants. Require a noise model, calibration cost and matching lower bounds.
+\evid{\textbf{Evidence.} \efile{finite_algebras/moments.py}, \efile{four_bases}, \efile{depth} and \efile{blind_protocol}. The fifth-ray claim concerns uniformly sampled rays without persistent outcome identities. Its two monic sextics are $t^6+2$ and $t^6+t^5-t+2$ over $\F_5$.}

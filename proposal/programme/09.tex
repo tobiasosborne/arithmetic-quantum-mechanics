@@ -1,0 +1,24 @@
+\chap{09}{Can a quantum norm force purity?}{A falsifiable criterion}
+\lead{A way to manufacture the right number of points is much weaker than a positive theory of the primitive responses. There is a small matrix that makes the gap explicit.}
+
+Write $a_0=2g$, $a_r=q^r+1-\#C(\F_{q^r})$ for $r>0$. If page 7 succeeds, the responses at times $i,j$ have a natural Gram matrix
+\[
+ H_{ij}=q^{\min(i,j)}a_{|i-j|}
+       =\left\langle q^{i/2} U_C^i,q^{j/2} U_C^j\right\rangle_{\rm HS}.
+\]
+\textbf{The challenge is to derive the left side as a physical pairing before constructing $U_C$.} For comparison, in $C\times C$ the graphs of the iterated $q$-power Frobenius morphism, after projection off the two ruling classes, have this pairing under \emph{negative} intersection. A quantum derivation must explain the sign, the self-intersections and the multiplicity $q^{\min(i,j)}$.
+
+\sub{Why this would be a genuine proof}
+Suppose separately that the $a_r$ are power sums of $2g$ reciprocal roots with the usual conjugation and functional-equation symmetry. Divide each root by $\sqrt q$. For the $D$ distinct normalized roots $z_a$ let $w_a$ denote multiplicity. On $0\le i,j<D$, rescale $H_{ij}$ by $q^{-(i+j)/2}$. The resulting matrix is
+\[
+  V^*\,J\,\mathrm{diag}(w_a)\, V,\qquad V_{aj}=z_a^j ,
+\]
+where $J$ permutes $z\mapsto1/\bar z$. The Vandermonde matrix is invertible. Every two-cycle of $J$ contributes a negative direction. Thus a positive realization forces all the roots onto the unit circle after normalization. Assuming the Gram inequality at the outset would insert the conclusion.
+
+\begin{riskbox}
+\textbf{A system that must be rejected.} Take the formal genus-two numerator
+$1-T-6T^2-5T^3+25T^4$ at $q=5$. It gives positive integral orbit counts in every degree. Its first point counts are $5,13,92,609$. The leading Gram determinants are $4,79,4550,-422500$. For $v=(-7,-3,1,1)$ the purported squared norm is $v^\top H v=-10$. Which physical law rules out this example before any root is computed?
+\end{riskbox}
+
+\textbf{A second trap.} The curve $y^2=x^6+2$ over $\F_5$ gives $(1+5T^2)^2$. Its scalar cyclic Gram has rank two. Its primitive space needs four dimensions. The two elliptic quotients under the involutions above $x\mapsto-x$ supply a concrete way to look for independent open probes.
+\evid{\textbf{Sources.} \arx{1409.2357}{Hallouin and Perret, Lemma 3 and §2.1} give the geometric Gram matrix with an additional normalization. \efile{primitive_cut} gives the finite checks, the quotient calculations and a second impostor. The physical pairing remains open.}

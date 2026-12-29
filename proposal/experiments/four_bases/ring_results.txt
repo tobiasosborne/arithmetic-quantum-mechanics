@@ -1,0 +1,7 @@
+algebra   order  universal  ordered-anchor-pairs  char  idempotents  nonzero-square-zero
+F4            4          5                    12     2            2                    0
+split         4          1                     4     2            4                    0
+dual          4          1                     8     2            2                    1
+Z4            4          1                     8     4            2                    1
+two_jets      8          1                    32     2            2                    3
+PASS. Recovered both ring operations exactly for every tested anchor pair.

@@ -1,0 +1,27 @@
+\chap{18}{Recover the ring. Then recover its maps.}{Evidence D / Arithmetic reconstruction}
+\lead{A first general theorem should recover every finite commutative ring, including nilpotents and mixed characteristic. A more demanding theorem should recognize exactly which physical interfaces implement its homomorphisms.}
+
+\sub{An elementary candidate for the object theorem}
+For a nonzero finite commutative ring $R$ with unit, write $A=(R,+)$, $V=A\oplus\widehat A$ and $H=\ell^2(V)$. Give the observer the coordinate measurement together with the unordered settings
+\[
+   \frac{1}{\sqrt{|V|}}\,\chi(ax)\,k(x,\chi),
+   \qquad a\in R,\quad k\in\widehat V,\quad (x,\chi)\in V .
+\]
+Here $a$ chooses a measurement and $k$ a ray. This removes any need to divide by two or choose a generating character on the ring.
+
+For a nonfield, the coordinate measurement is the unique one unbiased to every other. Two finite settings are unbiased precisely when their difference is a unit. Choose a transverse pair as zero and one. The loop calculation of page 15 now gives bicharacters. In the corresponding chart they have the form
+\[
+ B_a((x,\chi),(y,\eta))=\chi(ay)\eta(ax),\qquad
+ B_1^{-1}B_a=L_a\oplus\widehat L_a ,
+\]
+where $L_a$ multiplies by $a$ and the dual pulls back characters. Changing the pair replaces $a$ by $(a-a_0)/(a_1-a_0)$. The recovered set of additive operators is the same ring under pointwise addition and composition. Faithfulness follows by applying $L_a$ to $1$. In the field case all pairs are unbiased and the order determines the field. The companion also gives a projective-line version with no preferred chart.
+
+\sub{Why maps are harder than objects}
+For $f\colon R\to S$ take the relation $((x,f^*\eta),(f(x),\eta))$ on the two doubled additive registers. Its zero-one amplitude matrix composes exactly because the intermediate character is forced. The pairs $(T_a,T_b)$ preserving this relation are precisely those with $b=f(a)$. Thus transmission of an observable can identify a homomorphism.
+
+\begin{riskbox}
+\textbf{A trap for a theory of channels.} The inclusion $\F_2\to\F_2[\epsilon]/\epsilon^2$ followed by its residue map is the identity. Both amplitude matrices have norm $\sqrt2$. Rescaling them separately to contractions gives a composite with success probability at most $1/4$. The lost scalar is physical.
+\end{riskbox}
+
+Build a calculus of coherent correspondences, with their witnesses and weights. Ask separately when such a correspondence has a deterministic implementation, a heralded one, or needs a shared environment.
+\evid{\textbf{Checks and proofs.} \efile{finite_algebras/README.md} and \efile{four_bases/finite_rings.md}. Nine small rings were checked in the projective-line model. The number of settings can grow with the ring. For background see \arx{0709.2623}{Planat and Baboin on projective ring geometry}.}

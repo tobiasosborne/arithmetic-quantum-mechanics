@@ -1,0 +1,7 @@
+p=5: all 125 joint harmonics equal, (rank,sign) census: {(0, 1): 1, (6, -1): 8, (12, 1): 44, (6, 1): 8, (12, -1): 64}
+  monic low-to-high [2, 0, 0, 0, 0, 0] smooth counts [6, 46, 126, 526] zeta numerator [1, 0, 10, 0, 25]
+  monic low-to-high [2, 4, 0, 0, 0, 1] smooth counts [6, 16, 126, 676] zeta numerator [1, 0, -5, 0, 25]
+p=3: all 27 joint harmonics equal, (rank,sign) census: {(0, 1): 1, (5, -1): 4, (5, 1): 4, (10, 1): 10, (10, -1): 8}
+  monic low-to-high [1, 0, 0, 0, 2] smooth counts [5, 15, 29, 99] zeta numerator [1, 1, 3, 3, 9]
+  monic low-to-high [1, 2, 0, 1, 2] smooth counts [5, 17, 26, 89] zeta numerator [1, 1, 4, 3, 9]
+Both pairs separate at the quadratic extension. All pointwise controls agree.

@@ -1,0 +1,9 @@
+Codes Dp = Fp[e]/e², T2 = F2[t]/t³, N2 = F2[u,v]/(u,v)²
+Rings 11 unital additive maps 557 rejected nonmultiplicative controls 455
+Transport selects precisely 102 unital ring maps.
+Every one of 1387 composable pairs has unit witness multiplicity on its composite relation.
+Every identity, phase equality, cardinality, rank and norm test passed.
+F2 -> D2 -> F2 identity retraction has squared operator norms 2,2 and composite squared norm 1.
+Optimal scalar contraction representatives of the two kernels compose to I/2; success 1/4.
+D2 -> N2 -> D2 has two tested sections whose isometries overlap in a rank-4 projector on dimension 16.
+Exact checks passed.

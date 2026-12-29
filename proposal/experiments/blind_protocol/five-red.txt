@@ -1,0 +1,3 @@
+p=5, monic low-to-high [2, 0, 0, 0, 0, 0], ordered weights a=(1,-1) c=(-1,-2) b=1: raw mean -1/5^9
+p=5, monic low-to-high [2, 4, 0, 0, 0, 1], ordered weights a=(1,-1) c=(-1,-2) b=1: raw mean +1/5^9
+FAIL: p=5, f=[2, 0, 0, 0, 0, 0], P=(1, 4), got -1 vs 1
