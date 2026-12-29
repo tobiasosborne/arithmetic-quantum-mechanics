@@ -179,3 +179,18 @@ stabilizer ratio, equal to local fibre length on curves. The bad
 characteristic issue is splitting, which is a separate operation. Next
 establish the tensor comparison and its signs with the order of limits
 kept fixed, then close the support-labelled wires.
+## 2026-12-29 17:12 UTC · Cartesian and tensor powers
+
+P07.8 landed at `80997e7`. Twenty-seven shared tests and scoped links
+passed there. The tensor map below uses the field-level geometric
+Künneth theorem in E3 and a separate integral proof.
+
+| ID | Version and scope | Depends | Proof and status | Remaining obligation |
+| --- | --- | --- | --- | --- |
+| P07.9 | v1, ordered exterior products on all the pointed compactified pairs, including finite outgoing transfers | P07.6, P07.7, E1–E4 | [Adic tensor comparison](tensor.md#p079--exterior-map-through-the-adic-limit), Proposed | Make the permutation comparison before taking invariants. |
+
+The ordered exterior product is a strict map and an ordinary homotopy
+equivalence. Its proof supplies a bounded finite free model after choices.
+No strict equivariant inverse or interchange of inverse limits with tensor
+is claimed. Next show that the geometric crossings induce the graded
+signs and pass the comparison through the actual divisor scheme.
