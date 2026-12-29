@@ -25,3 +25,18 @@ programme and tests are still being installed. [Draft interface](interface.md)
 names the control, closure, comparison, refinement and trace types. Next
 prove the local inverse and determine exactly which comparison law forces
 the obstruction. No cited external mathematical input yet.
+
+## Proposed claim index
+
+| ID | Version, proof and scope | Depends | Remaining boundary |
+| --- | --- | --- | --- |
+| P01.1 | [v1, local inverse](local.md#local-inverse-theorem). Positive word laws, all small unital commutative rings, full marked calibration groupoid. Length 25 under the scalar and positivity promise. | none | A specific programmable interaction is supplied. Strict directed comparisons and presentation changes require more. |
+
+2026-12-29 16:50 UTC. The [draft interface](interface.md) was committed at
+`2b56823`. Read the installed root instructions, register, formalisation
+guide, [phase card](../README.md), [brief](../../../BRIEF.md) and
+[shared contracts](../../../INTERFACES.md). Programme and tests are pending.
+Next attack the obstruction for strict arrows by deriving all positive
+coarsenings from this **one** local law. Seek an indexed reading preserving
+every closure under pullback with no list of maps. Then prove descent of
+laws and comparisons by an intrinsic local criterion.
