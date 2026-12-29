@@ -258,3 +258,19 @@ one tempting identification while explaining which two spaces the next
 comparison must connect. The P06 ledger now supplies a proposed
 covariant Jacobian comparison. Its forward graph convention must be
 matched with the P07 pullback, including the direction of the dual.
+## 2026-12-29 17:25 UTC · Uniform local terms
+
+P07.13 and V2 landed at `1c35efa`, with 27 shared tests and 15 scoped
+link checks. V3 pins the actual contraction hypothesis.
+
+| ID | Version and scope | Depends | Proof and status | Remaining obligation |
+| --- | --- | --- | --- | --- |
+| P07.14 | v1, all tensor degrees of finite weighted outgoing correspondences on proper pairs, $q^r>d$ with one-slot fibre exponent $d$ | P07.6–7, P07.9, P07.11, P07.13, E1–E4, E7, V, V2–V3 | [Uniform localization](localization.md#p0714--uniform-localization-on-products), Proposed | Geometric localization is an explicit external theorem. Match the retained labelled vectors. |
+
+A coordinatewise ideal estimate, with auxiliary exponent $n(d-1)+1$,
+keeps the threshold independent of the number of copies. At equality the
+whole line can be fixed. The identity outgoing leg has threshold one, so
+the ordinary trace covers all positive extension degrees. Next identify
+the trace-class vector with the finite label comparison and generalize it
+to balanced lists for correspondences. Keep the two sorts of trace and
+the perfect-complex reduction distinct.

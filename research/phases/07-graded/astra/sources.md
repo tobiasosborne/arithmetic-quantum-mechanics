@@ -202,3 +202,16 @@ component separately to its restricted stalk calculation when the
 contraction test holds. The boundary convention is Definition 1.5.1,
 p. 14. We use a finite reduced fixed scheme for the permutation
 application so that each component really is a point.
+### V3 · The contraction criterion
+
+Same Varshavsky v2 PDF as [V](#v--local-terms-for-twisted-crossings).
+Read Definition 2.1.1 and Theorem 2.1.3, p. 17, and the argument of
+Corollary 2.2.4, p. 19, locally on 29 December 2026. For a closed subscheme
+of the target with ideal $J$, near the fixed scheme require inclusion
+of first-leg pullback ideals in second-leg ones and, for some positive
+$N$, inclusion of the former $N$th power in the latter $(N+1)$st power.
+Then the trace class on each open connected fixed component over that
+subscheme can be computed by restriction there. Theorem 2.1.3(b) also
+gives the equality of integrated local terms for proper components.
+Our product bound checks this definition itself for each point. We do
+not replace the ramification of a product by that of one factor.
