@@ -211,3 +211,14 @@ proportional. A two-probe real combination already has infinite sign
 defects. P13.18 at 76eb2e4 passed 27 tests and the snapshot checks.
 Next prove the arithmetic inclusion–exclusion failure and construct the
 positive replacement from endpoint readings.
+
+### An arithmetic three-field failure
+
+2026-12-29 17:24 UTC. **P13.22 v1** [Higher fields and their correction](intersections.md)
+uses P13.10, P13.13, P13.15–17 and the separate S boundary theorem.
+A general negative-degree test is attained by the three conjugate
+cubic subfields in the splitting field of X³−2. The naive survivor
+subtracts the entire standard multiplicity space from the true sign
+survivor and has infinitely many negative directions. P13.19–21 at
+519e85e passed 27 tests and the complete workflow check. Next identify
+the full comparison algebra and the independent positive endpoint law.
