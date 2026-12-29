@@ -71,3 +71,19 @@ probability-to-amplitude conversion, padding and order of limits first.
 The test suite was absent. The next step is P08.3, the geometric construction
 and proof of its midpoint law for all curves. The common raw cut does not
 by itself resolve multiplicities. Keep P08.1 open.
+
+## 16:52 UTC · Geometry compiler
+
+P08.2 pinned at `22ee654f65d660f362685cf8d07429d7a5adfa6a`.
+[P08.4](compiler.md#p084--homogeneous-polynomial-compiler--v1--proposed)
+v1 is **Proposed**, using [CS1–CS3](sources.md#coherent-geometry).
+Given projective equations and graded module presentations, steps ⟨1⟩1–5
+generate the predicates by finite polynomial operations. Step ⟨1⟩6
+explains the invariant dimension through extensions. No dimension oracle.
+This replaces a preliminary idea involving an unspecified large twist
+and its full section spaces. The resolution identifies a computable finite
+complex in every positive degree. Review the top-row indices and kernel
+elimination. The test directory is still absent. The first staged
+whitespace check for P08.2 caught a trailing blank line, repaired before
+commit. Read the [programme](../../../PROGRAMME.md) as installed.
+Next prove P08.3 using the pinned [coherent sources](sources.md).
