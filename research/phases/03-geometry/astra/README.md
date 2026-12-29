@@ -22,3 +22,42 @@ families and higher geometry where the data support them.
    to P01/P06/P07/P11, and diagnostics distinguishable.
 4. Check references at source, audit proofs, and run the shared tests when
    available. Record exact remaining gaps here after each milestone.
+
+## Attack · 16:48 UTC
+
+I have read the card, brief, interfaces v1, register, handoff, workflow,
+proposal pp. 1–18 and the two cubic geometry leads. Initial ledger `291fe2c`.
+The programme guide and tests have yet to appear. No other phase imported.
+The following are **open proof obligations**, not results.
+
+* **P03.1–3.** Start from three unmarked maximal measurements with reusable
+  anonymous outcomes and complex cycles. Look for an intrinsic additive
+  displacement group and a third difference. In the forward law use
+  $V=H^0(X,L)$, $U=H^0(X,L^2)$ and multiplication $m$. Put
+  $A=V^3\oplus V^3\oplus\widehat{U^{3\times3}}$. Supply coordinate, character
+  and character-times-phase bases. The sole extra phase evaluates the last
+  coordinate on $(m(x_i,y_j))_{ij}$. No bases of sections, multiplication
+  tables, divisors, charts, ground field or tensor factors are marked.
+  First hard step: isolate the last group as the unique largest subgroup
+  annihilating the trilinear difference in two slots. Try bounding image
+  size by convolution against a polynomial whose coefficients generate
+  the line bundle. Next split the two sides by adjoints and cancel the
+  three copies by matrix corners. Classify all residual gauges.
+* **P03.4–5.** Recover intrinsic projective geometry, including nonreduced
+  schemes, via the graded response to repeated products. Aim for all maps
+  by testing finite families of additive phase couplings of a common
+  degree. Factorisation of squares, vanishing minors and coverage should
+  implement partial outputs which agree on overlaps. Prove the converse
+  by globally generating a suitably twisted pullback line. Recover the
+  abstract scheme by allowing invertible comparisons between polarizations.
+* **Further obligations.** Separate finite local point transport from
+  regular transport, extend to infinite alphabets with finite experiments,
+  handle descent, base change and zero objects, and provide adapters to
+  P01, P02, P04, P06, P07 and P11. Prove the cyclic pencil theorem separately
+  with full erasure fibres and blind controls in dimensions 27 and 125.
+  The proposed new law is a change of apparatus. It cannot retroactively
+  recover forgotten data of a different law.
+
+**Next step.** Prove the affine gauge and recognition test for the three
+bases directly from projectors. Check the hidden-factor argument before
+depending on any geometry of the output.
