@@ -139,3 +139,16 @@ Hecke and their norm twists via the explicit A character correspondence.
 P13.9 at 30f5539 passed 27 tests and the workflow check. Next construct
 the absolute Galois representation and its natural maps, and test the
 tempting but stronger tensor-pair Gram law against the conductor term.
+
+### One unitary representation through all levels
+
+2026-12-29 17:11 UTC. **P13.12 v1** [Image and uniqueness](tower.md)
+uses P13.1–2 and elementary representation theory. It classifies
+commuting profinite and time actions with trace-class tests on all
+finite-image probes, including the full gauge group and the normalization
+of induction. **P13.13 v1** applies it via P13.10–11 at 0b985fa to all
+number fields at once. Growth and induction passed 27 tests and the
+committed workflow check. The tower uses analytic readings. Physical
+origin, mixed comparison and positive interpolation remain separate.
+Next prove weighted change of level and reciprocity identities and the
+obstruction to making the fusion table itself a Gram.
