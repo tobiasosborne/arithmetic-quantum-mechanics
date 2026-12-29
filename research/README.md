@@ -12,8 +12,11 @@ questions and exploratory evidence. No inherited result has standing here.
 are **hypotheses for applications**. Read the
 [versioned contract graph](INTERFACES.md#contract-graph) for their input
 and output types. A dash means the phase declares no upstream programme
-port. Every phase can start independently. A matching port name proves
-nothing about existence, identification or compatibility.
+port. The [twelve input fields](INTERFACES.md#what-each-consumer-actually-needs)
+identify which part a consumer needs and which conversion it must prove.
+Every phase can start independently. Each proposed theorem has its
+own dependencies, recorded [below](#integrated-claims) when it enters
+the review queue.
 
 The [seven integration joins](INTERFACES.md#integration-schedule) are open
 comparisons. They connect space, physics, cuts, transport, the norm,
@@ -59,13 +62,18 @@ Source reports and diagnostics stay distinct from proof status.
 
 ## Integrated claims
 
-No individual claim has been accepted. The [review queue](../PLAN.md#review-queue)
-tracks what needs checking. For individual claims use the following columns instead.
-Give the exact conclusion, scope and retained hypotheses. List internal
-claims actually used as theorems under **Depends on**, separated by commas,
-or write `none`. Every such dependency must have its own row. A Reviewed
-entry can depend as a theorem only on Reviewed entries. Record an unproved
-premise under **Scope and supplied inputs** and give its local ID there.
+**No individual claim has been accepted.** These first entries index
+proposals for the [analytic comparison](contracts/joins.md#jtransfer1)
+and the local-factor dictionary for P11 and P12. The
+[review queue](../PLAN.md#review-queue) gives their next checks.
+Other drafts remain indexed in the phase ledgers.
+
+**Depends on** lists internal claims actually used in the draft, with
+`none` for no such dependency. A Reviewed entry may depend as a theorem
+only on Reviewed entries. Keep unproved premises under **Scope and supplied
+inputs** with their local IDs. The short revisions below locate the v1
+drafts. Use `git show REV:research/PATH` to read the pinned text if a
+linked study has since changed.
 
 Link the study using `[proof](phases/NN-slug/astra/file.md#heading)` and
 the signed report using `[review](phases/NN-slug/reviews/file.md)`. Keep
@@ -75,3 +83,8 @@ the review history.
 
 | ID | Claim | Scope and supplied inputs | Depends on | Status | Evidence |
 | --- | --- | --- | --- | --- | --- |
+| P12.1 | Local readings give a Hermitian distribution, cutoff bounds and a log-scale comparison. | Supplied data L. The contour identity also requires the boundary symbol hypotheses. Recovery, positive gluing and physical implementation remain open. | none | Proposed | [proof](phases/12-analytic/astra/local.md#result-and-proof--p121) · `598a78c` |
+| P13.1 | Determine the radical, positive and negative indices, and the criterion for a minimal Hilbert quotient. | Supplied strip divisor and paired matrix weights with polynomial summability, on a translation-stable space of smooth compact tests. Multiplicity depends on visible rank. | none | Proposed | [proof](phases/13-transfer/astra/divisor.md#inputs-and-result) · `e016f51` |
+| P13.2 | Determine the evaluation spaces after finitely many vanishing conditions and a sharp summability test. | Full smooth compact tests subject to finite vanishing orders. The growth equivalence uses nonnegative scalar weights. | P13.1 | Proposed | [proof](phases/13-transfer/astra/divisor.md#p132-v1--sharp-growth-and-polar-masks) · `e016f51` |
+| P13.3 | Match the centred tests and Mellin tests, including the polar terms of the ordinary zeta identity. | Requires the cited explicit formula for the identity and A.R for external positivity. The scalar quotient sees one direction per distinct ordinate. No independent physical construction. | P13.1, P13.2 | Proposed | [proof](phases/13-transfer/astra/mellin.md#dictionary-and-conclusion) · `324ab3b` |
+| P13.4 | Compare the Artin factor conventions on inertia invariants and account for finite omissions. | Actual finite Galois representations over number fields. The effective strip conclusion uses S.T. A.T alone allows signed orders. Separate Hecke and Dirichlet inputs are stated in the study. | none | Proposed | [proof](phases/13-transfer/astra/euler.md#inputs-allowed-arrows-and-output) · `427e27d` |
