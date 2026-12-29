@@ -280,3 +280,14 @@ carry different information. Tests include non-surjective stages and
 composition through finite representatives. The 27 tests and pinned
 workflow passed at 47903b6. Next recover primitive compact factors and
 their discrete valuation ring towers.
+### RingModel.quotients · primitive compact directions
+
+**P02.34–35 v1** · [Unmarked local products and valuation towers](20-local-towers.md),
+proposed. Uses P02.20 at c08d73e and P02.33 at 91c8166. Recover all
+minimal idempotents of the compact limit, local factors and every
+continuous map on them. Unbounded principal local lengths characterize
+complete discrete valuation rings with finite residue fields. The
+absolute valuation scale composes. Bounded and non-principal controls
+fail distinct tests. All 27 tests and the pinned workflow passed at
+91c8166. Next construct the physical cylinder spaces, duality and
+filtration tests with their actual weights.
