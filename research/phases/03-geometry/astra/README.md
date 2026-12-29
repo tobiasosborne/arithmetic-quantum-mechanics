@@ -297,3 +297,11 @@ links**. Unit, counit, triangles, chart and raw fibres, incidence and
 base change. Without the links even two affine lines can give different
 spaces. Next prove module descent under pure refinements, then arbitrary
 and projective object effectiveness. 17:27 UTC.
+
+**P03.17 · proposed.** [Module and affine object descent](modules.md#direct-affine-proof)
+uses P03.12 `3fec2be`, P03.16 `e8816e9` for operational charts
+and records D–F. Classical effective module descent rederived by finite
+systems of linear equations. Algebras, affine objects, finite covers,
+finite locally free families and ranks descend on all passing refinements
+without flatness. Next prove the saturated-open criterion for schemes and
+the projective line-data criterion. 17:30 UTC.

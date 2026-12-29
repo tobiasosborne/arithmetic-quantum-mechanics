@@ -177,3 +177,38 @@ Same local Stacks revision as record A.
   The contravariant equivalence of schemes affine over $S$ and
   quasi-coherent algebras on $S$ carries arbitrary base changes to
   pullback of algebras.
+
+## F · Modules and finite covers
+
+Same pinned local Stacks source and retrieval date as record A.
+
+* [01I9](https://stacks.math.columbia.edu/tag/01I9) and
+  [01IB](https://stacks.math.columbia.edu/tag/01IB),
+  [Schemes, pullback on affine schemes](https://github.com/stacks/stacks-project/blob/586f51c093142ccaf24ed4c9f1e85a2cf532451e/schemes.tex#L1241-L1275)
+  and [the quasi-coherent equivalence](https://github.com/stacks/stacks-project/blob/586f51c093142ccaf24ed4c9f1e85a2cf532451e/schemes.tex#L1389-L1413).
+  On affines, quasi-coherent modules are modules over the coordinate
+  ring and pullback is extension of scalars.
+* [00NX](https://stacks.math.columbia.edu/tag/00NX) (2, 3, 7),
+  [Algebra, finite projective modules](https://github.com/stacks/stacks-project/blob/586f51c093142ccaf24ed4c9f1e85a2cf532451e/algebra.tex#L19038-L19147).
+  Finite locally free modules are precisely summands of finite free
+  modules over any commutative ring.
+* [01WH](https://stacks.math.columbia.edu/tag/01WH),
+  [01WI](https://stacks.math.columbia.edu/tag/01WI),
+  [Morphisms, finite morphisms](https://github.com/stacks/stacks-project/blob/586f51c093142ccaf24ed4c9f1e85a2cf532451e/morphisms.tex#L10974-L11038)
+  and [02KA](https://stacks.math.columbia.edu/tag/02KA),
+  [finite locally free definition](https://github.com/stacks/stacks-project/blob/586f51c093142ccaf24ed4c9f1e85a2cf532451e/morphisms.tex#L12377-L12389).
+  Test on a target affine cover by requiring affine inverse images and
+  module finiteness of the algebras. Keep the extra locally free
+  hypothesis for degree. No identification of arbitrary finite flat
+  morphisms with finite locally free ones is made without hypotheses.
+
+**Comparison only.** B. Mesablishvili,
+[Pure morphisms are effective for modules](https://arxiv.org/pdf/1206.3439#page=5),
+arXiv:1206.3439v1, Theorem 2.4, pp. 5–6, read in a local copy on
+29 December 2026, SHA-256
+`71fcd511a8f05581e4acf175bf75da38495e164d8ba7a8758454bccec16eb090`.
+The theorem already proves the equivalence of purity and effective
+module descent for commutative rings. P03 gives a direct finite
+linear-system proof to connect the equivalence to the measured
+refinement criterion. None of the cited literature is treated as
+supplying the quantum address inputs.
