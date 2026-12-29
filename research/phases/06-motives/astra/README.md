@@ -41,6 +41,7 @@ Each note specifies its hypotheses, references, failures and adapter.
 | P06.2 | v1 · Finite dagger realization iff positivity and termination | none | [Column construction](columns.md#the-criterion). Additive only. Establish P and E on the intended category. |
 | P06.3 | v1 · Centralizer, sharp power-test kernel and completeness certificate | P06.2 at `2f44064` | [Central updates](detectors.md#central-updates). Finite certificate conditional on independent dimension and equality tests. |
 | P06.4 | v1 · Effective finite local matrix comparisons | P06.matrix@1 at `8ee1108`, source A | [Finite local calculus](finite.md#finite-local-calculus). Every fixed stage, no general stopping claim. |
+| P06.5 | v1 · Intrinsic closing and finite projective interference | P06.4 at `0b3cf7c`, source C | [Closing theorem](closing.md#closing-theorem). Two ordered limits for proper schemes. Projective exact compiler, normalization explicit. |
 
 ## 2026-12-29 · 16:47 UTC
 
@@ -115,3 +116,14 @@ of the two limits and remove them on projective charts. Verify that
 the total signed reading is the degree of the leading support product.
 Review should check elimination orders, unbounded searches versus
 individual flags, and any change in the promise on geometry.
+
+## 2026-12-29 · 17:00 UTC
+
+P06.4 at `0b3cf7c` passed 21 tests. [Source C](sources.md#c--local-resolutions-and-ranks)
+records the regularity, Čech, finiteness and graded-module facts for
+P06.5. The local rule gives an alternating Euler characteristic without
+any such invariant in the input. Projective charts have a terminating
+finite procedure and a signed interference readout. Equality with degree
+of the leading support is the first missing implication. Review step 5
+of P06.5 on the graded presentation search and polynomial continuation
+to zero. Any physical comparison must keep the normalization in step 6.

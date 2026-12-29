@@ -44,3 +44,54 @@ p. 276. Dimension of a finite type integral domain over a field equals
 the transcendence degree of its fraction field. Read the lemma and
 argument. In P06.4 ⟨1⟩3 / ⟨2⟩2 the quotients are by primes in a
 finite polynomial algebra over the input field.
+## C · Local resolutions and ranks
+
+All Stacks chapter PDFs in this section are version 586f51c0,
+compiled 24 December 2026. Tags identify statements if pages shift.
+The displayed SHA-256 values refer to that version.
+
+* [Divisors](https://stacks.math.columbia.edu/download/divisors.pdf),
+   31f48d774dd6694b864e26f5c1ee5d76b1d5553368e61c9970d5315d65f331b8.
+   [Lemma 23.8](https://stacks.math.columbia.edu/tag/067R), pp. 53–54
+   and [Lemma 22.2](https://stacks.math.columbia.edu/tag/063K), p. 47.
+   A section of a smooth map is regular, hence Koszul-regular.
+   [Morphisms](https://stacks.math.columbia.edu/download/morphisms.pdf),
+   c8eac564398d19a797446fdbda7efa4a52fb9707cb04ac0c237e30e952b859eb.
+   [Lemmas 33.7](https://stacks.math.columbia.edu/tag/08S2), pp. 63–64
+   and [35.12](https://stacks.math.columbia.edu/tag/02G1), p. 70
+   identify the diagonal conormal with differentials, of rank the
+   relative dimension for a smooth map. Application in P06.5 ⟨1⟩2 to
+   the diagonal of the product of the edge schemes over the field.
+* [Cohomology of Schemes](https://stacks.math.columbia.edu/download/coherent.pdf),
+   65622acbeb58cc5c03af55222febaa540b5477d73e1a02eb91fdbaa2c159906a.
+   [Lemma 9.1](https://stacks.math.columbia.edu/tag/01XZ), p. 22
+   identifies finite presentations with coherent sheaves locally on
+   Noetherian schemes. [Lemmas 2.5–6](https://stacks.math.columbia.edu/tag/01XD),
+   p. 3, [4.2 second proof](https://stacks.math.columbia.edu/tag/01XI),
+   pp. 6–7, and [19.2](https://stacks.math.columbia.edu/tag/02O6), p. 50.
+   Affine intersections on separated schemes, computation by alternating
+   Čech cochains for quasi-coherent modules and finiteness for proper
+   schemes over a Noetherian affine. P06.5 ⟨1⟩1–3 uses finite type proper
+   products over $k$. [Lemma 9.8](https://stacks.math.columbia.edu/tag/087T),
+   p. 24, and [2.4](https://stacks.math.columbia.edu/tag/089W), p. 3,
+   give coherent direct image and equal cohomology for a closed embedding.
+   [Lemma 14.3](https://stacks.math.columbia.edu/tag/0AG7), pp. 37–38,
+   and [Proposition 14.4](https://stacks.math.columbia.edu/tag/0BXD),
+   pp. 38–39. On Proj of a degree-one generated finite graded algebra
+   over a Noetherian ring every coherent sheaf is represented by a finite
+   graded module. Its pieces compute sections of sufficiently high twists.
+   In P06.5 ⟨1⟩5 use the standard polynomial ring over $k$.
+* [Varieties](https://stacks.math.columbia.edu/download/varieties.pdf),
+   325b5eab5f54c280268c31566497e3270f61113eceacaedceb400d21aa6dbf12.
+   [Lemma 25.3](https://stacks.math.columbia.edu/tag/056S), p. 46,
+   smooth over a field implies regular. [Lemmas 33.2–4](https://stacks.math.columbia.edu/tag/08AA),
+   pp. 62–63. On proper schemes over $k$ the coherent Euler characteristic
+   is additive, equals dimension of global sections for zero-dimensional
+   support and is invariant under field extension. P06.5 ⟨1⟩4 and the
+   comparison with degree use these facts. [Lemmas 35.14](https://stacks.math.columbia.edu/tag/08AC)
+   and [35.16](https://stacks.math.columbia.edu/tag/08AE), pp. 67–68
+   give polynomiality at *all* integral twists on projective space and
+   equality with section dimension for large twists. P06.5 ⟨1⟩5.
+
+Read the indicated statements and surrounding arguments locally.
+No supplied basis of any of these groups is used.
