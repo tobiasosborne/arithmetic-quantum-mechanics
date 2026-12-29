@@ -274,3 +274,26 @@ the ordinary trace covers all positive extension degrees. Next identify
 the trace-class vector with the finite label comparison and generalize it
 to balanced lists for correspondences. Keep the two sorts of trace and
 the perfect-complex reduction distinct.
+## 2026-12-29 17:27 UTC · The labelled trace class
+
+P07.14 landed at `ae71ec8` with 27 shared tests and 16 scoped link checks.
+For arbitrary admissibly weighted finite legs, lists of outgoing edges
+replace ordinary multisets.
+
+| ID | Version and scope | Depends | Proof and status | Remaining obligation |
+| --- | --- | --- | --- | --- |
+| P07.15 | v1, balanced lists for all P07.14 closures and the full local trace vector for every curve divisor scheme | P07.8, P07.13–14, E1–E2, V, V2 | [Balanced histories](balanced.md#p0715--balanced-histories-and-the-localized-vector), Proposed | Distinguish the richer record from the closed survivor operator. |
+
+The marked-slot reading has $n!$ lifts per balanced list. In the identity
+case the mark disappears and the isomorphism identifies each divisor's
+own local coefficient. For a general weighted span no map interleaving
+lists is assumed under collapse of vertices.
+
+**Orientation request.** Read P08.16 at `8c65429`,
+[comparison](../../08-purity/astra/joins.md#proof) ⟨1⟩2–6, as comparison
+only. Its proposed reversal of spans followed by linear dual and its
+group-order factors agree with the issue recorded above. The P07
+construction still uses pullback time. Keep that variance in `J.cut@1`
+and ask for an explicit contragredient adapter, including the two
+even labels. Next prove the determinant and obstruction statements and
+supply an independent comparison through the actual primitive characters.
