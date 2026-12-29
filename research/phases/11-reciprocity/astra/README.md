@@ -28,3 +28,42 @@ algebras, and test which comparisons survive independent relabelling.
 No mathematical claim yet. Only the opening ledger and whitespace checked.
 Every future proof is Proposed pending signed independent review by a
 different model.
+
+## 2026-12-29 · 16:48 UTC · Working order
+
+Opening ledger committed at `f16a708` (16:45 UTC). Using the standing brief
+`bd10e0c`, interfaces `3306a7d`, register and proof conventions `3f17da2`,
+proposal §12 at `5af2b68`. Read the adjacent project's proof workflow as a
+style reference only. The official imports for `P11.reciprocity@1` are
+`P03.geometry@1` and `P09.adelic@1`. P05, P06, P10 are comparison partners.
+P12 consumes a restriction, P13 has independent hypotheses. No cycle
+through a comparison is allowed.
+
+1. P11.2. Invert all word traces over a general marked loop group and test
+   the image by finite linear algebra after a rank bound. Separate missing
+   words and invisible extensions.
+2. P11.3. Test the stronger obstruction that even Hermitian symmetry of
+   *all* inverse word traces after one field embedding forces finite image
+   on semisimplification. Intended argument uses additive spans of analytic
+   arcs over local fields. Complex continuity is unavailable.
+3. Build the actual weighted modification algebra and the linked operator
+   from its action, without importing a diagonalization. Compare separately
+   with the Laurent and Vincent Lafforgue theorems. Local copies obtained,
+   theorem audit pending.
+4. Check the arithmetic Frobenius adapter to the finite-image case of the
+   P13 source pins (`ce2bf49`, `sources.md` §A). Read local comparator and
+   main statements. The Artin conclusion allows poles on the line. No
+   inference to positivity or a global norm construction.
+
+Next write P11.2. Phase card and common tests pending at this checkpoint.
+
+## Claim index
+
+| ID | Version, proof and scope | Depends | Status and remaining gap |
+| --- | --- | --- | --- |
+| P11.1 | Opening goal above, all ranks and both constructions | P03 and P09 fields as hypotheses for arithmetic reconstruction | Open |
+| P11.2 | [Trace inverse v1](trace.md#p112--trace-inverse-v1--proposed), ⟨1⟩1–7. All marked word traces determine exactly the semisimplification, its full multiplicity group and invariant contractions | none | Proposed. Trace access and topology still to supply |
+
+**16:49 UTC.** P11.2 also gives a failure test for fractional multiplicities,
+a lost extension and a two-loop diagnostic. Root tests absent at inspection.
+Next prove P11.3 including discontinuous changes of coefficient field.
