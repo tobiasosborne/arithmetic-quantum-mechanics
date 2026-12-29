@@ -106,3 +106,12 @@ group. Geometric connectedness was checked after extending constants.
 Review the simultaneous use of the extra branch and the double-cover
 involution. Next pin the exact hypothesis needed for cusp occurrence,
 then return to all-rank constructive Hecke inversion.
+
+**17:02 UTC.** P11.6 at `749b5b4` passed 21 tests and the complete
+workflow checker. [Geometric source audit v1](geometric-sources.md)
+pins the four positive-characteristic conditions, separates full support F
+from an upper bound, and distinguishes geometric and shtuka actions.
+Plan for the cusp collision without assuming their identity: count lines
+using the zero-orbit filtration and finite-dimensional Hecke action,
+then interchange the two possible genuine parameters by the pinned
+diagram involution in V, Proposition 12.5. Next check all four Lie conditions.
