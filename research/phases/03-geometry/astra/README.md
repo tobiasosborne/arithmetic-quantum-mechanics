@@ -259,3 +259,14 @@ refinements and successful outputs agree. Witness multiplicities are
 forgotten. Point-indexed open contexts compare exactly before closure.
 Remaining tasks include the sharp unrestricted-list obstruction, the
 global atlas and physical costs. 17:23 UTC.
+
+**P03.15 · proposed.** [Unbounded alternatives](unbounded.md#proof),
+steps 1–6. P03.14 `bd2b6de`, P03.12 `3fec2be`, P03.7
+`8a71a82`, P03.1 `dee9d84`. Infinite unions of finite
+positive circuits recover exactly **all** natural transformations on
+finite test rings, even when liftability is imposed only after injective
+extension. This loses the geometric compatibility by P03.7–9.
+Refinement can be chosen module-split. A single additional nonunit gate
+also defeats the finite theorem. Next prove the chart descent theorem
+for arbitrary schemes and compare the signatures on common objects.
+17:24 UTC.
