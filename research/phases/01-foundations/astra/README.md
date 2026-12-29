@@ -103,3 +103,24 @@ check passed. Next prove base change and witness-preserving span composition,
 then strengthen the inverse to use only anonymous preparations and fixed
 copy comparisons. The requested trace and spectrum separation remains
 a distinct problem.
+
+### Removing the marked displacement hardware
+
+2026-12-29 17:06 UTC. The scheme comparison theorem is at `ec8ac96`
+with 27 tests and complete workflow validation passing. A stronger pending
+route to the common interface is now under investigation.
+
+* P01.7 candidate. Blind one- and two-wire preparation families,
+  compared by exchange. Read parallel displacements from coherent supports
+  of pairs, without named translations. Recover an anonymous regular group
+  and joint comparisons.
+* P01.8 candidate. Recover a ring canonically from the centroid of the
+  commutator on a central extension. Require a splitting test, prove
+  exactly what class of groups occurs, and derive all unital maps from
+  nondegenerate transmissions.
+* P01.9 candidate. Compile the P01.1 moves from these passive readings
+  under explicit reversible access, account for weight and infinite
+  support, and distinguish the symmetry quotient from raw calibrations.
+
+These are not yet imported by P01.2 or P01.3. Base change, span
+composition and the trace and spectral questions still follow.
