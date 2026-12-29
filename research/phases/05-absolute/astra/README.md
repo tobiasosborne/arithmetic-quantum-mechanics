@@ -27,3 +27,34 @@ tests. No alphabet padding or fixed-dimension stability is assumed.
 Use P05.n claim identifiers, hierarchical proofs, direct source checks and
 path-scoped commits under the common commit lock. Run local validation and
 the shared tests when installed.
+
+## 2026-12-29 16:44 UTC · First obligation
+
+**Proposed target.** For a variable anonymous register and a fixed visible
+control, compute the category of families on all finite tensor powers that
+respect change of laboratory. Find a presentation by exchange, control and
+discard with a universal property on all powers and maps. Separate the
+laboratory and coefficient variables. A comparison of finite sets, an
+isometry of Hilbert spaces and a homomorphism of scalar rings are three
+different inputs. Determine which are forced by which tests.
+
+**Inputs.** Conditionally take the copy, coherent comparison and discard
+protocols described in programme §§2–3. Supply arbitrary finite complex
+Hilbert carriers and finite controls for the physical model. Vary scalar
+rings separately for the algebraic one. No inherited claims are used.
+
+**Outputs sought.** P01 receives comparison and gauge laws. P04 receives
+all-ancilla positivity, normalization and discrimination tests. P07 receives
+exchange projectors with their scalar assumptions. P11 receives change of
+coefficients and an effective descent test. Adjust these adapters to the
+installed contracts.
+
+**First test.** Compare anonymous unitary covariance alone with the rule
+that an unused orthogonal summand has no observable effect on a supported
+input. Try to derive all isometries from the latter. Classify compatible
+positive Choi matrices after restricting outputs to the support of each
+input. Check how complex amplitudes, normalization and the Bell sector
+change if either rule is omitted.
+
+The first ledger commit was dfb612b. The current brief requests explicit
+file lists inside the lock. All subsequent commits list the relevant paths.
