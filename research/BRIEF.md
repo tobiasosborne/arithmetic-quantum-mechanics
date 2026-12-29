@@ -101,11 +101,16 @@ python3 -B -m unittest discover -s tests
     git add -- "$@"
     git diff --cached --check -- "$@"
     git commit --only -m 'P01 record first obligations' -- "$@"
+    git rev-parse HEAD
 ) 9>"$(git rev-parse --git-common-dir)/aqm-commits.lock"
+python3 -B scripts/check_workflow.py --complete
 ```
 
-Substitute your phase, milestone and explicit file list. Run the tests once
-available. Resolve your own failures. If another writer's work affects a check,
+Substitute your phase, milestone and explicit file list. Record the printed
+revision. If another commit has landed since the lock was released, also
+check your own revision with `--revision` as in the
+[snapshot guide](../README.md#check-one-revision).
+Resolve your own failures. If another writer's work affects a check,
 record it precisely and notify the coordinator without editing their files.
 The single lock covers staging through commit. Keep scratch out of Git.
 

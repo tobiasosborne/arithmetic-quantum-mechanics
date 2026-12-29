@@ -214,6 +214,7 @@ python3 -B scripts/check_contracts.py
 python3 -B scripts/check_contracts.py --assumptions J.cut
 python3 -B scripts/check_contracts.py --assumptions P12
 python3 -B -m unittest discover -s tests
+python3 -B scripts/check_workflow.py --complete
 ```
 
 The [validator](../scripts/check_contracts.py) reads the two
@@ -223,7 +224,8 @@ of the independent constructions, integration coverage, required card
 fields and local links. Use a phase ID, join name or full versioned
 ID with `--assumptions` to see direct and additional transitive imports
 and the fields used along each phase-to-phase path.
-All displayed inputs are conditional. Check the actual claim ledger,
-source and [register](README.md) for proof dependencies and review.
+All displayed inputs are conditional. The last command also checks the
+committed [register](README.md), its theorem dependencies and review
+records. Check the actual claim ledger and source for each use.
 The validator does not infer a theorem from prose, inspect remote sources
 or certify that two implementations of a type are equivalent.
