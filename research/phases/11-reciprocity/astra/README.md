@@ -74,6 +74,7 @@ Next write P11.2. Phase card and common tests pending at this checkpoint.
 | P11.11 | [All-level blindness v1](blindness.md#p1111--all-level-blindness-and-exact-replacement-v1--proposed), ⟨1⟩1–8. Exact one-wire algebra and indistinguishability for coherent controlled kernels at all levels | P11.10 at `297a524`, P11.9 at `086a822` for arithmetic only | Proposed. No noninvariant configuration markers or extra legs |
 | P11.12 | [Marked tower inverse v1](tower.md#p1112--recognition-of-a-marked-modification-tower-v1--proposed), ⟨1⟩1–7. Recover the discrete subgroup, phases and finite-index calculus | P11.10 at `297a524` | Proposed. Exposes configuration rays, relative positions and ambient group |
 | P11.13 | [Linear lattice transform v1](satake.md#p1113--linear-lattice-transform-v1--proposed), ⟨1⟩1–8. All nonarchimedean places and ranks, normalized constant term derived from flags | P11.10 at `297a524` | Proposed. Before global quotient. Does not assume dual group |
+| P11.14 | [Fusion and trace words v1](fusion.md#p1114--linear-fusion-and-the-trace-word-compiler-v1--proposed), ⟨1⟩1–8. Recover $GL(V)$ from opened flag cells with exchange and duality, all rational probes and contractions | P11.13 at `bd8fcf5` and P11.2 at `1efb873` | Proposed. The open vocabulary is a supplied resource, separate from counts |
 
 **16:49 UTC.** P11.2 also gives a failure test for fractional multiplicities,
 a lost extension and a two-loop diagnostic. Root tests absent at inspection.
@@ -179,3 +180,11 @@ calibrated amplitude differs from its heralded probability. Next derive
 all dual probes from open flag cells and invariant exchanges, check
 the tensor operations visible in the ordinary counts and recover the
 genuine multi-leg operators.
+
+**17:19 UTC.** P11.13 at `bd8fcf5`. P11.14 gives the all-rank algebraic
+wire calculus and a countertest to an inference from counts alone.
+The P05.11 permutation generator is used as vocabulary only, with
+new duality and cell access. Read the updated interface at `c5b5d92`:
+the eventual P12 object must be the invariant wire *before* traces.
+Next build cover transport on one common frame at all refinements
+and check source conventions for the arithmetic comparison.
