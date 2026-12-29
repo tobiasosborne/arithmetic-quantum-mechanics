@@ -172,3 +172,19 @@ The independent spectator requirement is essential.
 validation. Next combine the passive apparatus with the global atlas
 criterion, pay for coherent compilation and distinguish synchronized
 and unsynchronized joint devices.
+
+**P01.9 v1 · [Exchange implementation](compiler.md#exchange-compiler-theorem).**
+Proposed local proof using P01.7, with P01.1, P01.8 and P01.10 for
+the arithmetic application. Compiles every permutation on a finite
+set of interest using anonymous pointer and pair copies, controlled
+wire permutations and ancilla postselection. Common environment, exact
+success $2^{-N}/(|F|^2(N!)^2)$ and composition on a reference system.
+No basis-dependent effect on a laboratory wire.
+
+2026-12-29 17:19 UTC. [Exact diagnostic](check_compiler.py), runnable
+with `python3 -B research/phases/01-foundations/astra/check_compiler.py`,
+checked 784 routings and 5,824 input coefficients over sizes 3–9 with
+the predicted inventory and determinant signs. P01.11 was committed at
+`1be5fdc` with 27 discovery tests and complete workflow validation.
+Next combine the passive apparatus with the global atlas, accounting for
+synchronized and general links separately.
