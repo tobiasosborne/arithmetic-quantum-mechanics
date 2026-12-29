@@ -83,3 +83,18 @@ A shear is a failure witness. Next separate strict natural representatives
 from equivalence in the presence of a commuting update. Check the amplitude
 and normalization costs of cuts and give the labelled divisor comparison.
 No shared tests installed at this stretch.
+## 2026-12-29 16:55 UTC · Equivalence with an update
+
+P07.3 landed at `18ea20d`. The four initial shared tests and local
+link checks passed. The classification below allows intermediate complexes
+in integer cochain degrees. Its roofs are algebraic.
+
+| ID | Version and scope | Depends | Proof and status | Remaining obligation |
+| --- | --- | --- | --- | --- |
+| P07.4 | v1, localization for one commuting update and its cut-law extension | P07.2, P07.3 | [Objects and maps](equivalence.md#p074--comparing-objects-and-all-their-maps), Proposed | Distinguish higher diagram coherence and strictly physical maps. |
+
+Cohomology with update classifies objects at this equivalence. There is a
+square-zero ambiguity on arrows. The comparison of two diagrams cannot
+be assigned from their common character. Next check the independent
+support-labelled construction and the weighted closing laws. Keep this
+map ambiguity when proposing a geometric chain comparison.
