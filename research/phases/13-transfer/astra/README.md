@@ -233,3 +233,15 @@ Thus compact pulses admit exact reconstruction despite a scalar channel
 losing multiplicity. P13.22 at 5d9ccdd passed 27 tests and the snapshot
 check. Next use one bounded support window to characterize the entire
 intertwiner space intrinsically among calibrated operator maps.
+
+### Inverse theorem on open arrows
+
+2026-12-29 17:28 UTC. **P13.24–25 v1** [One-window comparison and
+instability](arrows.md). Uses P13.12–14 and P13.23 at 9d89827.
+Calibration covariance and preservation of one closed pulse window
+characterize all intertwiners contravariantly and isometrically, given
+the stated common channel markings. Uniform norm recovery is unstable
+on every fixed finite list of windows, even for calibrated unitaries.
+P13.23 passed 27 tests and the snapshot check. Next supply an
+independent positive comparison at the pole, including its limit and
+the linked observable it implements.
