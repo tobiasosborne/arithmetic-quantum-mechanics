@@ -51,3 +51,7 @@ The [card](../README.md), [interface v1](../../../INTERFACES.md), [register](../
 ### P04.7 · Exact obstruction and support
 
 **2026-12-29 17:00 UTC.** [Finite gauge theorem v1](obstruction.md#proof). For any finite site-group action reduction, exact support is a transversal number, bounded by one plus the sum of subgroup-chain lengths. For invertible gains keep joint based conjugacy, with a shortest-cycle formula in the abelian case. Every order on connected rings. Depends on none abstractly, on P04.5 `e70f9ff` and P04.6 `ceae3c1` for the measured interpretation. Next determine the exact number of linked loop constraints using the primitive idempotents of Boolean packets.
+
+### P04.8 · Joint arithmetic tests
+
+**2026-12-29 17:02 UTC.** [Boolean linked tests v1](marks.md#proof). For arbitrary connected diagrams of invertible Boolean packets, integer common fixed counts on primitive idempotents classify all transports. Exact finite extremum for the number of linked constraints. Arbitrarily long degree-four systems at dimension 64 with all single-walk cycle types identical yet a two-leg probability $1/3$ versus $0$. Depends on P04.6 `ceae3c1` and P04.7 `8db8f05`. The latter checkpoint passed 25 tests. Next bind fixed counts to arithmetic descent and a physically withheld observable.
