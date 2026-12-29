@@ -122,3 +122,14 @@ All 11 shared tests passed at e471c4f. The next proof should turn the
 common enlargement into a universal mapping property with an explicit
 target category and transformations. Include trace constraints, coherent
 conditioning and causal completion. No review yet.
+## 2026-12-29 16:58 UTC · Universal discard
+
+| Claim and proof | Dependencies | Proposed output | Boundary |
+| --- | --- | --- | --- |
+| [P05.7 v1](discard.md#p057--free-environment-extension-and-causal-reflection) | P05.2–6 at 523e0ea, fa9e531, 3199bfc, e471c4f, c4c06cd | Universal monoidal extension along environment discard for all, contractive and causal arrows. Natural transformations included. | Relies on complex CP dilation and common enlargement. |
+
+The full snapshot passed at 2a7f714 including P05.6. Updated shared
+instructions require all pre-commit unit tests and post-commit workflow
+checks, now applied systematically. Next give the finite normalization and
+implementation theorem, the Bell discriminator and the comparison using
+channels, then the universal coefficient theory.
