@@ -39,3 +39,7 @@ The [card](../README.md), [interface v1](../../../INTERFACES.md), [register](../
 ### P04.4 · Sharp orders in a shared register
 
 **2026-12-29 16:54 UTC.** [Ring bases v1](ring-bases.md#proof). Marked-order worst case $\Theta(D)$, lower family requiring $D$ simultaneous copies and $\Theta((4/\nu^2)^D\log(1/\delta))$ one-bit permutation shots with calibrated visibility $\nu^k$, including anonymous token selection. Systematic tolerance decays as $1/D$. Depends on P04.1 `a586a5f`, P04.3 `da86c98` and P04.2 `9f4f413` for the worst-case comparison alone. Next replace the shared register by a finite-dimensional network whose arithmetic can be inferred and tested at constant local precision.
+
+### P04.5 · Local inverse
+
+**2026-12-29 16:57 UTC.** [Additive diagram v1](local.md#proof). On known product ports with two marked site settings and one anonymous two-site setting per arrow, recognize all finite abelian groups and additive maps, their complete gauges and coherent restrictions. Constant local scalar tolerance at fixed site dimension. Depends on P04.1 `a586a5f`, P04.3 `da86c98` for concentration. These are preparation and comparison assumptions. No physical implementation of a reconstructed map is supplied. P04.4 `3dfb80f` passed the first four installed tests. Next infer regular rings, distinguish true comparison arrows from extra units, and compute the joint obstruction.
