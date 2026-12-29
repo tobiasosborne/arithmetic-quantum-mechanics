@@ -186,3 +186,13 @@ covariant diagram test preserves all compositions with matched frames.
 Tests passed 27 cases at 1a894b0. Next handle the genuinely stochastic
 interpretation of the doubled support, and compare it to the record
 channels and coherent amplitudes.
+### Stochastic and coherent supports
+
+**P02.18–19 v1** · [Stochastic supports](11-stochastic.md), proposed.
+P02.18 uses P02.10–11 at 0cfa29a, P02.2 at 158b519 and P02.12 at
+9229e75. P02.19 uses P02.18 and P02.14 at 1a894b0. All common weights,
+nonuniform fibre choices, failures and the obstruction to natural
+deterministic selectors are explicit. The split dual-number identity
+has probabilities 1/4 or 1/2 on the two doubled-wire conventions.
+Suite passed 27 tests at 369b34b. Next attack the channel obstruction
+even without a basis promise, using product compatibility.
