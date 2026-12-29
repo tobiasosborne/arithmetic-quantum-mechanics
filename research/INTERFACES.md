@@ -99,6 +99,29 @@ other output to prove the same identification. P12 can prove a comparison
 conditional on analytic facts but cannot use P13's positivity or a list of
 zeros to define its structural norm. P13 requires no output of P12.
 
+### What each consumer actually needs
+
+These are field names for referring to parts of the existing records.
+For each application state which fields suffice. A given local input may
+instantiate a field directly, leaving its recovery from anonymous data
+open. The third column is a conversion to be proved by the consumer or
+by a separate adapter. A field name carries no implicit implementation.
+
+| Consumer | Projection of the provider | Missing conversion for this application |
+| --- | --- | --- |
+| P03 | `P02.rings@1` · `RingModel.charts` | Turn finite charts and overlap arrows into compatible geometric probes, retaining nilpotent directions. |
+| P04 | `P02.rings@1` · `RingModel.instrument` | Realize a weighted transmission, failure outcome and environment on the allowed local network. |
+| P04 | `P03.geometry@1` · `Geometry.invariant` | Turn a reconstructed invariant into a prediction well defined on the whole fibre under role erasure. |
+| P04 | `P05.absolute@1` · `Apparatus.process` | Compile a natural process using the actual controls, support, calibration and precision budget. |
+| P06 | `P03.geometry@1` · `Geometry.presentations` | Convert chart changes and geometric maps to open gluing operations, without supplying their cohomological action. |
+| P07 | `P05.absolute@1` · `Apparatus.exchange` | Implement each permutation on histories, with its scalar and evaluation kernel. Derive statistics separately. |
+| P09 | `P02.rings@1` · `RingModel.quotients` | Assemble inverse systems of quotient maps, then recover the limit topology and place labels. |
+| P10 | `P09.adelic@1` · `GlobalField.localization` | Transport point data along recovered field embeddings and orient the local comparisons without supplying their invariants. |
+| P11 | `P03.geometry@1` · `Geometry.covers` | Lift the cover and refinement diagrams to simultaneous, coherently framed transport on several legs. |
+| P11 | `P09.adelic@1` · `GlobalField.places` | Identify local levels, completions and ramification on both sides of the comparison. |
+| P12 | `P09.adelic@1` · `GlobalField.measures` | Convert the oriented places, characters and measures to local delays and archimedean normalizations. |
+| P12 | `P11.reciprocity@1` · `Matching.local` | Convert the local modification action to the return operator on the required invariant wire before taking traces. |
+
 ## Integration schedule
 
 Joins are open comparison theorems for later human or advisor integration.
