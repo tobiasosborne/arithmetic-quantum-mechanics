@@ -307,3 +307,15 @@ direct nonisomorphism proof. No source assertion imported. The
 Iwasawa lead remains unverified. Next prove the absolute-value,
 finite-extension and adèle identifications needed before the collision
 can be used as a control test.
+
+## 2026-12-29 · 17:14 UTC · Local normalisations
+
+**P09.12 v1 · Proposed.** [Absolute values](absolute.md#rational-places)
+uses P09.8 `ad6e86e`, only the digit and lattice-basis arguments.
+Rational places, locally compact finite extensions, unique absolute
+values, $[E:F]=ef$ and composition of normalised moduli are proved
+including inseparable extensions. The complex modulus for Haar
+scaling is squared. The next step is P09.13, tensor splitting and
+integral tails including the purely inseparable part over a global
+field. P09.11 will then identify every factor of the globality theorem
+and its ramification tests.
