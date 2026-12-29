@@ -67,6 +67,7 @@ Next write P11.2. Phase card and common tests pending at this checkpoint.
 | P11.4 | [Orthogonal fibre v1](orientation.md#p114--exact-orthogonal-fibre-v1--proposed), ⟨1⟩1–6. Orientation ambiguity and minimal linked arity on finite images | P11.2 at `1efb873` | Proposed. Assumes fixed oriented orthogonal fusion |
 | P11.5 | [Unbounded arity v1](arity.md#p115--unbounded-arity-on-elliptic-finite-images-v1--proposed), ⟨1⟩1–6. On quotients $(\mathbb Z/4)^d\rtimes C_2$ a sharp $d+1$-leg interference threshold | P11.4 at `4716ee1` | Proposed. Marked transport, fixed orientation, rank grows |
 | P11.6 | [Unramified tower v1](covers.md#p116--a-uniform-tower-of-unramified-examples-v1--proposed), ⟨1⟩1–6. Genuine geometric quotients for every threshold, conjugate on every decomposition group | P11.5 at `fd4b3e1` | Proposed. No assertion here of cusp occurrence |
+| P11.7 | [Orthogonal Lie test v1](orthogonal-lie.md#p117--orthogonal-hypothesis-check-v1--proposed), ⟨1⟩1–6. Four characteristic checks and the dual involution for split $SO_{2r}$ at $p>r\ge4$ | BMR Lemma 2.4 in [audit](geometric-sources.md) `dad047c` | Proposed. Assumptions of F, no use of F's conclusion here |
 
 **16:49 UTC.** P11.2 also gives a failure test for fractional multiplicities,
 a lost extension and a two-loop diagnostic. Root tests absent at inspection.
@@ -115,3 +116,8 @@ Plan for the cusp collision without assuming their identity: count lines
 using the zero-orbit filtration and finite-dimensional Hecke action,
 then interchange the two possible genuine parameters by the pinned
 diagram involution in V, Proposition 12.5. Next check all four Lie conditions.
+
+**17:04 UTC.** Geometric source pins at `dad047c`. Checked F(i)–(iv)
+for the growing ranks by matrix invariant polynomials and a rational
+weight flag for each nilpotent. Next count the actual cusp lines.
+A concrete safeguard is to avoid using PF to infer their dimensions.
