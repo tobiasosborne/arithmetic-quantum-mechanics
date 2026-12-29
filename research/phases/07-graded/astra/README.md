@@ -224,3 +224,19 @@ proved exterior homotopies. The proof gives an actual natural isomorphism
 on survivor spaces with multiplicities. Next identify the one-slot
 cohomology, then match the labelled degree-zero and local-term
 descriptions of arithmetic closure in all dimensions.
+## 2026-12-29 17:19 UTC · One-slot modes on curves
+
+P07.11 landed at `16d988e` with 27 shared tests and 13 scoped link checks.
+[E8](sources.md#e8--local-lifts-and-kummer-comparison) adds the checked
+torsor convention, invertible sheaves and Kummer sequence.
+
+| ID | Version and scope | Depends | Proof and status | Remaining obligation |
+| --- | --- | --- | --- | --- |
+| P07.12 | v1, every smooth projective geometrically connected curve, arbitrary powers and finite locally free transfers | P07.6–8, E1–E4, E6–E8 | [Curve modes](curve.md#p0712--curve-modes-from-the-pointed-complex), Proposed | Geometric access and comparison to independently positive realizations. |
+
+The constant, middle and top classes follow from the pointed construction
+with the external curve calculation E6 for rank and vanishing. The local
+lift dictionary and top cycle representatives use no rational base point.
+The norm calculation identifies the middle-sector maps of finite legs.
+Next check the support-labelled local closure, then compare the covariant
+convention with P06 and the independent P08 law.

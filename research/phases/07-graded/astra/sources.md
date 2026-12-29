@@ -168,3 +168,23 @@ polynomials and complex absolute values $q^{i/2}$ in degree $i$ for
 smooth projective varieties over $\mathbb F_q$. This can check separation
 in P07.5 after construction. It neither gives semisimplicity nor a
 physical inner product. It is not an input to any local generating rule.
+### E8 · Local lifts and Kummer comparison
+
+Same Stacks revision and PDF hashes as [above](#stacks), read locally on
+29 December 2026. Chapter 21, Lemma 4.3, pp. 4–5
+([03AJ](https://stacks.math.columbia.edu/tag/03AJ)), uses the connecting
+image of one in the extension associated to a torsor, with the difference
+of two formal lifts sent to their translation. Its inverse verification
+is omitted there. P07 uses its convention and checks a table-level inverse
+directly. Lemma 6.1, pp. 6–7
+([040E](https://stacks.math.columbia.edu/tag/040E)), identifies the
+invertible-sheaf torsor as that of local generators. Chapter 59,
+Theorem 24.1, pp. 27–28
+([03P8](https://stacks.math.columbia.edu/tag/03P8)), identifies
+$H^1_{\rm et}(X,\mathbb G_m)$ with $\operatorname{Pic}(X)$ for schemes.
+Lemma 28.1 and the sequence immediately below Remark 28.2, p. 31
+([03PL](https://stacks.math.columbia.edu/tag/03PL)), give the étale
+Kummer sequence and its connecting maps when the exponent is invertible
+on the scheme. Used with $\ell^m$ on the geometric curve. Line bundles
+and the roots-of-unity sort are used for identification and cycle
+witnesses after the constant-coefficient construction.
