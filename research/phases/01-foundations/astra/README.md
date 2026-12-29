@@ -249,3 +249,29 @@ from the literal finite-linear quotient.
 2026-12-29 17:32 UTC. Next classify isomorphism of the original
 geometric objects in this completed trace theory and its relation
 to all finite point assignments and closed field spectra.
+
+## Stop handoff · 2026-12-29 17:33 UTC
+
+**Owner stop. All P01 work unreviewed.** The last checked draft is
+P01.14 through ⟨1⟩7 and QED at `de53ece`. The finite-probe completion
+there has a fixed-character criterion. The 27 discovery tests and complete
+workflow check passed at that checkpoint. The main anonymous duality is
+P01.12 at `6678821`, with P01.13 at `c899d88` for families. No signed
+review and no integration verdict are claimed.
+
+**Unfinished scratch, not a proof.** Restart at P01.15. Try recovering
+finite-residue local towers from all finite local test counts. First check
+whether finiteness of field and dual-number tests forces finite cotangent
+spaces, including the mixed-characteristic contribution of the prime.
+Try subtracting proper image subrings to isolate surjection counts, then
+descending in ring size at fixed residue size and nilpotence depth.
+The missing step is a compatible matching through all truncations, over
+the base. Compare the doubled-origin line with the projective line, and
+dual numbers with the reduced point. None of this is an established claim.
+
+P01.16 and the signed numerical comparison also remain unfinished. Test
+whether a reverse span selecting one of two rationally equivalent sections
+would force the unit to vanish. For a separate signed theory investigate
+the ranks of permutation closure matrices, trace of nilpotents and
+multiplicities of the simple sectors. The P06 bridge remains conditional.
+No later proof was begun on disk. Resume only on fresh authorization.
