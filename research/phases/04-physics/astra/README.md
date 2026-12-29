@@ -31,3 +31,7 @@ The [card](../README.md), [interface v1](../../../INTERFACES.md), [register](../
 ### P04.2 · Shared-register support bound
 
 **2026-12-29 16:51 UTC.** [Linear support bound v1](arity.md#proof). For marked maximal measurements, no global match is witnessed by at most $2D+\ell(S_D)$ labs, robust residual controlled on at most $(D^2-1)^2$. Direct proof uses no phase result. [CST](sources.md#cst) sharpens a factorial index estimate to a linear term. The optional cycle adapter depends on P04.1 at `a586a5f`. Open issues include varying role correspondence and optimal constants. Next construct extent and sampling lower bounds on a compatible family.
+
+### P04.3 · Classical-memory cost adapter
+
+**2026-12-29 16:52 UTC.** [Adaptive repetition v1](shots.md#proof), depends on none. Affinity per cost gives matching fixed-budget scaling up to rounding for two specified memoryless alternatives. Conditional sign concentration allows composite thresholds. Coherent memory and stopping-time costs are not imported. P04.2 landed at `9f4f413`. The [programme](../../../PROGRAMME.md) is now read. It does not supply a phase claim. Next apply these two independent results to a sharp-order family.
