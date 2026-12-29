@@ -188,3 +188,18 @@ the predicted inventory and determinant signs. P01.11 was committed at
 `1be5fdc` with 27 discovery tests and complete workflow validation.
 Next combine the passive apparatus with the global atlas, accounting for
 synchronized and general links separately.
+
+**P01.12 v1 · [Anonymous duality theorem](anonymous.md#anonymous-duality-theorem).**
+Proposed local proof combining P01.1–8 and P01.10–11 with G0–G5.
+P01.9 at `17bae0f` is used for the physical implementation only.
+This is the principal raw-space export. The synchronized image uses
+anonymous joint preparations and exchange with no marked individual
+controls or supplied transitions. The general image retains extra
+joint annotations lost by the arithmetic quotient. A three-chart
+obstruction distinguishes the two.
+
+2026-12-29 17:23 UTC. The implementation and all 27 tests plus workflow
+validation passed at `17bae0f`. Next prove general base change and
+correspondence composition, then examine the full trace and spectrum
+fibres. Further apparatus reductions, resolution limits and robustness
+remain explicit follow-ups.
