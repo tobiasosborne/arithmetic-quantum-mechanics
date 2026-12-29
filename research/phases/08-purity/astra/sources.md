@@ -235,3 +235,25 @@ algebra and the stopping criterion. The source also discusses Weil
 numbers and prior theorems. No bound from that discussion enters
 P08.2–14, and no independence claim about proofs of the source's
 own inputs is needed.
+
+## Curve survivor comparison
+
+- **A3.** Same author text and local copy as A2, Milne,
+  [Abelian Varieties](https://www.jmilne.org/math/xnotes/AVs.pdf),
+  §12, degree convention and Proposition 12.4 p. 21, Proposition 12.9
+  and preceding polynomial definition pp. 23–24. For an abelian
+  variety of dimension $g$ and an integral endomorphism $\alpha$
+  the characteristic polynomial on the rational Tate module at
+  $\ell$ invertible in the field takes value $\deg(\alpha-n)$
+  at every integer $n$, with zero for a nonisogeny. P08.16 applies
+  it only to compare the P07 middle survivor with an independently
+  constructed complex representation. No semisimplicity, positivity
+  or Frobenius absolute-value assertion is taken from this result.
+  The source uses its Lemma 12.10 by reference. This is an import
+  of Proposition 12.9 as stated, not a local replay of that lemma.
+- **C4.** Stacks Project, C above, Lemmas 9.1–3
+  [0BYB](https://stacks.math.columbia.edu/tag/0BYB),
+  [0BYC](https://stacks.math.columbia.edu/tag/0BYC) and
+  [0BYD](https://stacks.math.columbia.edu/tag/0BYD), pp. 17–18.
+  An integral plane cubic has arithmetic genus one. Applied to
+  the smooth cubic in the failure test of P08.16.

@@ -292,3 +292,20 @@ and certificate enumeration. P08.2–14 retain their independent scope.
 Next document the exact joins, including the local function-field
 comparison, then attack higher-dimensional weights and families.
 No numerical RH input or pre-existing primitive space is being used.
+
+## 17:25 UTC · J.cut@1 direction and normalization
+
+P08.15 at `663cf5d00706f1674afbb133e750d387410ad668`
+passed 27 tests, scoped links and the complete workflow snapshot.
+[P08.16](joins.md#p0816--a-conditional-adapter-for-jcut1--v1--proposed)
+v1 is **Proposed**, using P08.8, P08.10, P08.14, A3/J1/C4 and
+the separately named **hypotheses** H06 or H07 in that note, with
+all their pinned promises. It compares all survivor maps before
+closing. **Interface request for J.cut@1.** P07 pullback time and
+P08 forward time require a contragredient conversion if both names
+are retained. The direct same-span convention fails already on a
+smooth plane cubic by ⟨1⟩6. For exact cut/merge dagger use the
+group-order metric of ⟨1⟩5. No microscopic identification or
+continuous adic embedding follows. Next compare the independent
+function-field local formula on the actual continuous test space,
+retaining periodic pole families.
