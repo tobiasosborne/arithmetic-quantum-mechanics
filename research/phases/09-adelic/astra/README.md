@@ -386,3 +386,17 @@ maps including the one at $2$ are proved in the note. No
 class-number computation. The conclusion about one joint family is
 at the level of comparison types. Next supply normalisable preparations
 and the exact difference between continuous and sharp point tests.
+
+## 2026-12-29 · 17:26 UTC · Additive character torsor
+
+**P09.17 v1 · Proposed.** [Self-duality](characters.md#statement-and-choices).
+Uses P09.4 `c021705`, P09.9 `c813add`, P09.11 `2c57a1b`,
+P09.12 `e941c55` and P09.13 `7754df1`. A nonzero rational-base
+linear functional and the explicit rational characters give an
+additive self-duality with $K^\perp=K$ in every characteristic.
+All perfect choices trivial on the diagonal form a $K^\times$-torsor.
+For a general idèle coefficient $c$, the line dual to $bK$ is
+$(cb)^{-1}K$. Reversing only one local sign in characteristic other
+than two preserves local perfection and spoils global triviality.
+Next fix self-dual Haar measures and prove the Fourier and Poisson
+identities with their full domains and limits.
