@@ -297,3 +297,20 @@ construction still uses pullback time. Keep that variance in `J.cut@1`
 and ask for an explicit contragredient adapter, including the two
 even labels. Next prove the determinant and obstruction statements and
 supply an independent comparison through the actual primitive characters.
+## 2026-12-29 17:29 UTC · Actual denominator cancellation
+
+P07.15 landed at `6c2b747`. Twenty-seven shared tests and 17 scoped
+link checks passed. There are now two additional local operations
+cancelling the two extremal modes of the original curve complex.
+
+| ID | Version and scope | Depends | Proof and status | Remaining obligation |
+| --- | --- | --- | --- | --- |
+| P07.16 | v1, natural cycle filtration for arbitrary complexes and direct truncation on curves | P07.2–3, P07.11–12 | [Even cancellation](determinant.md#p0716--even-cancellation-and-the-polynomial-of-odd-modes), Proposed | Distinguish the filtered comparison from a strict splitting in higher dimensions. |
+
+Adjoin the shifted kernel in degree zero by inclusion and the shifted
+top quotient by projection. The resulting word differential leaves the
+actual exterior power of the middle survivor in each charge, vanishing
+above twice the genus. The general construction uses the canonical
+filtration and contraction on paired colours. Next record the combined
+trace formula, its independent assumptions and sharp obstructions to
+forgetting the open and support records.
