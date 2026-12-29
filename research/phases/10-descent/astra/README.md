@@ -423,3 +423,22 @@ proper construction by invariant complete intersections. First finish
 the general finite-stage protocol, bounding or exhausting candidate
 fields without a Selmer oracle, then compare the unavoidable residual
 obstruction with stronger arithmetic comparisons.
+
+## 2026-12-29 · 17:30 UTC · Candidate bound to prove
+
+P10.12 and P10.21 pinned at `696b717`. New target **P10.22
+(Open)**. Avoid a supplied finite list of global twists altogether.
+For a torsor of rank $n$, any possible global fibre is a finite
+separable algebra of rank $n[K:k]$ over $k=\mathbb Q$ or
+$\mathbb F_p(t)$, with $K/k$ separable. Bound its discriminants by
+integral bases of the *observed* local fibre algebras at finitely
+many exceptional base places and by zero at good places. Seek a
+small integral vector basis by counting in a lattice over $\mathbb Z$
+or $\mathbb F_p[t]$. Pair and triple traces of that basis should
+give a finite list of multiplication tables. Use mixed traces to
+enumerate all base and group-action maps as well. This would give
+a finite upper list before imposing local matching or Brauer tests.
+The first missing estimates are the integral lattice covolume and
+the existence of sufficiently many independent short vectors.
+No conclusion yet. Next derive both estimates and then compile the
+resulting finite local constraints.
