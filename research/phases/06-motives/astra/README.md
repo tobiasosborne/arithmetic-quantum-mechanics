@@ -46,6 +46,7 @@ Each note specifies its hypotheses, references, failures and adapter.
 | P06.7 | v1 · All-context quotient equals the covariant numerical category | P06.6 at `8653fff`, C, K, I | [Correspondence theorem](numerical.md#correspondence-theorem). Signed rigid category on G charts, all shifts. No positive realization asserted. |
 | P06.8 | v1 · Finite field descent, equivariant updates and all signed geometric traces | P06.7 at `7182838`, I, F, A | [Field and update theorem](frobenius.md#field-and-update-theorem). Extension preserves nullity. Full-wire unchanged-label positive transpose obstructed. |
 | P06.9 | v1 · Natural curve splitting, trace and transpose | P06.7 at `7182838`, P06.8 at `84bdb19`, D | [Splitting theorem](curve-split.md#splitting-theorem). Signed trace only until positivity and realization. |
+| P06.10 | v1 · Sign from growth of finite relation ranks and torsion equality criterion | P06.9 at `28928fb`, P06.6, P06.5, C, D, F, K | [Growth theorem](growth.md#growth-theorem). Positive trace on every normalized curve-pair space. Integrality still needed. |
 
 ## 2026-12-29 · 16:47 UTC
 
@@ -187,3 +188,15 @@ records the supporting curve and divisor facts. Next prove negativity
 of the intersection quadratic form with equality *only at torsion*
 on normalized rational divisors, using growth of local section ranks
 and finiteness of bounded divisors. No index inequality is an input.
+
+## 2026-12-29 · 17:12 UTC
+
+P06.9 at `28928fb` passed 27 tests. P06.10 derives a nonnegative
+rank limit with explicit inverse-square error, without a surface
+index inequality. At equality a repeated bounded-degree effective
+divisor forces torsion. This proves P of P06.2 on all middle arrows.
+Next attack E by pulling a line from two Jacobians *in a verification
+only*, using actual vanishing of the top symmetric power. Need the
+Jacobian adapter including the polarization sign and Galois descent.
+Review finite-field finiteness in P06.10 step 6 and the order of the
+three limits in step 5. All these conclusions remain proposed.
