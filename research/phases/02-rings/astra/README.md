@@ -80,9 +80,17 @@ proposed. Depends only on P02.2 at 158b519. This gives the full, affine
 and generating signatures. Test a nonunit determinant and a composite
 on a product in ⟨1⟩2,6.
 
-**2026-12-29 16:49 UTC.** Read the live [phase card](../README.md) and
+**2026-12-29 16:48 UTC.** Read the live [phase card](../README.md) and
 programme p. 17. Add uncalibrated readings, module data, success and
 environment bounds to the explicit obligations. The immediate inverse
 test uses a regular isotropic summand and an isotropic complement to rule
 out incorrect hyperbolic representations. Next recover the ring
 intrinsically and classify all projective symmetries.
+### Recognition
+
+**P02.4 v1** · [Intrinsic image and inverse](03-recognition.md), proposed.
+Depends on P02.1–2 at 158b519 and P02.3 at 9e0b952. Tests order failure
+and a composite chart change, ⟨1⟩1,6. The proof checks a hyperbolic
+splitting, full residual directions and generating subsets. There is no
+ring catalogue. Next replace the chart-dependent copy by an intrinsic
+centre and compute the whole symmetry kernel.
