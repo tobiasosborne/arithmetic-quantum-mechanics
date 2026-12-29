@@ -295,3 +295,23 @@ including the blind complex places, and then the explicit P10.12
 separation. Comparison to stronger homotopy or algebraic descent
 results still needs primary source checks. The exact point,
 probability and operational inverse questions remain.
+
+## 2026-12-29 · 17:17 UTC · Disconnected correction
+
+P10.11 and P10.15 pinned at `f62365b`.
+**P10.16 v1 · Proposed.** [The complex-place exception](components.md#p1016--the-complex-place-exception).
+Depends on P10.8 (2ea9ba4), P10.10 (b88d53f), P10.11 and P10.15
+(f62365b) and the component and field sources in that note. On all
+separated finite-type inputs, finite étale descent with or without
+Brauer tests is idempotent. Noncomplex places must select the same
+connected component, but complex places can switch components
+undetected. A common functor needs equality of the component tag at
+*all* places. The two copies over an imaginary quadratic field expose
+the missing condition. This extends the connected results without
+asserting literal equality at complex places in the weaker test.
+
+**Restart.** Next attack P10.12 with a perfect ambient permutation
+group. Need a verified comparison of a geometric Brauer class with
+central extensions of the deck group and an operational construction
+of the prescribed torsor fibres. Review the quadratic character
+argument of P10.16 ⟨1⟩2 and idempotence in ⟨1⟩5. No signed review.
