@@ -70,6 +70,7 @@ Next write P11.2. Phase card and common tests pending at this checkpoint.
 | P11.7 | [Orthogonal Lie test v1](orthogonal-lie.md#p117--orthogonal-hypothesis-check-v1--proposed), ⟨1⟩1–6. Four characteristic checks and the dual involution for split $SO_{2r}$ at $p>r\ge4$ | BMR Lemma 2.4 in [audit](geometric-sources.md) `dad047c` | Proposed. Assumptions of F, no use of F's conclusion here |
 | P11.8 | [Zero-orbit inverse v1](elliptic.md#p118--zero-orbit-inverse-and-its-finite-image-part-v1--proposed), ⟨1⟩1–7. Geometric cusp lines and faithful linear lifting fibre | P11.2, P11.3 and BMR, V, E, AR, F in `dad047c` | Proposed conditional. Full support F for existence. No PF identification assumed |
 | P11.9 | [Oriented correspondence v1](spherical-pair.md#p119--the-oriented-unramified-correspondence-v1--proposed), ⟨1⟩1–8. Exact V lines for the zero-orbit split even-rank SO sector and sharp all-rank obstruction | P11.4–8, BMR, V, E, AR and F for existence | Proposed conditional. Additional shtuka operators. No embedded-line equality via PF |
+| P11.10 | [Full-level compilation v1](modifications.md#p1110--full-level-compilation-v1--proposed), ⟨1⟩1–8. Locally compact weighted Hecke systems, base change and normalized branches | none | Proposed. Supplied group, subgroup, Haar and coherent refinement controls |
 
 **16:49 UTC.** P11.2 also gives a failure test for fractional multiplicities,
 a lost extension and a two-loop diagnostic. Root tests absent at inspection.
@@ -142,3 +143,10 @@ normalizations and the use of the tower involution before integration.
 Next determine whether allowing *all* intermediate levels and coherent
 control can bypass this obstruction, and construct the positive part
 of the modification law directly.
+
+**17:10 UTC.** P11.9 at `086a822` passed 27 tests and the complete
+workflow checker. P11.10 builds the weighted modification law on arbitrary
+compact open levels and names the coherent-control cost. In particular
+the adjacency transpose needs the ratio of level volumes. Next derive
+the all-level symmetry obstruction and a full recognition test for
+the marked configuration tower.
