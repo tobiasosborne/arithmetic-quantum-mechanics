@@ -85,3 +85,17 @@ dual numbers. These are necessary tests. Remaining ambiguity includes
 unidentified copies and lower phases. Next use adjoint and idealizer rings
 to recover the unamplified product and classify the remaining gauge.
 16:51 UTC.
+
+**P03.3 · proposed.** [Cancellation and gauges](corners.md#proof),
+steps 1–10. Depends on P03.2 `9b4ad57` and P03.1 `dee9d84`. Finite
+recognition including lower phases, recovery of the symmetric product
+up to isomorphism, and all actual matches over each product class.
+Uses (E), (S), (U), proved for multiplication of all sections of a
+globally generated line when the groups are finite. The new
+[programme](../../../PROGRAMME.md) has been read. Next justify the
+projective image and converse. Need source checks for high-degree sections
+and projective embeddings, then a direct comparison proof for all maps.
+16:53 UTC.
+The shared tests directory first appeared empty at 16:53 UTC.
+`python3 -B -m unittest discover -s tests` returned 5 with no tests.
+The programme, P06, P07 and P11 cards are now available and read.
