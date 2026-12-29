@@ -99,3 +99,7 @@ The [card](../README.md), [interface v1](../../../INTERFACES.md), [register](../
 ### P04.18 · Binary CSS image and converse
 
 **2026-12-29 17:24 UTC.** [Arithmetic incidence v1](css.md#proof). Every binary CSS check presentation arises from a fixed two-atom anonymous measurement rule with bounded local resources at bounded weights. The matrix commutation equation is exactly the descent requirement for the parity checks. Every gauge-invariant parity is a two-atom arithmetic comparison. Depends on P04.5 `e70f9ff`, P04.6 `ceae3c1`, P04.8 `5b2b203` and P04.16–17 `da6cf05`, `bdf6494`, optionally P04.10 `8922bc7`. Next realize the block isometry by exchange with explicitly priced control and failure branches.
+
+### P04.19 · Exchange writer
+
+**2026-12-29 17:28 UTC.** [Deterministic writing v1](writer.md#proof). With a second unbiased readout and visible feed-forward, one bank coherently copies a visible basis index to an anonymous physical register. A visible Hadamard measurement transfers its unknown state with a recorded sign frame. This realizes P04.18 blocks up to local frames, with full erasure performance. Depends on P04.5 `e70f9ff`, P04.12 `de35bd0` and P04.18 `f33f540`. [P02.8](../../02-rings/astra/05-process.md) `f10cf81` is credited for the related bank construction. Next implement a fixed-frame interface in both directions with exact heralded weights.
