@@ -127,3 +127,15 @@ References to P13.4 and P13.6 are comparisons. P13.6–8 at dd28ac7
 passed 27 unit tests and the committed workflow check. Next fix induction
 and tower normalizations, then compare the associated prime windows,
 marked trace and positive interpolants.
+
+### Summability and twists
+
+2026-12-29 17:10 UTC. **P13.10–11 v1** [Global growth and induction](growth.md).
+P13.10 uses P13.1–2, P13.4, S.T, S.K and internal S declarations on
+the truncated theta integral and Euler products. It obtains a global
+order count and summable repeated weights without importing the paper's
+unit-height estimate. P13.11 carries this to Dirichlet, finite-order
+Hecke and their norm twists via the explicit A character correspondence.
+P13.9 at 30f5539 passed 27 tests and the workflow check. Next construct
+the absolute Galois representation and its natural maps, and test the
+tempting but stronger tensor-pair Gram law against the conductor term.
