@@ -145,3 +145,17 @@ as P01.10.
 2026-12-29 17:10 UTC. P01.7 passed 27 tests and the complete workflow
 check. Next prove the intrinsic arrow test and show why the observed
 arrow fibre can exceed the orbit of a change of frames.
+
+**P01.10 v1 · [Unmarked transmission theorem](transmission.md#test-and-theorem).**
+Proposed local proof using P01.7, P01.8 at `299d031`, and P01.4
+only to identify the resulting comparisons. All unital ring maps,
+explicit raw fibres and composition. Generation of the target centre
+as a centroid module is the sharp domain for a unique scalar response
+stable under all quotient links. A shear from characteristic four to
+characteristic two proves that the scalar quotient is strictly coarser
+than raw endpoint recalibration.
+
+2026-12-29 17:12 UTC. P01.8 passed 27 tests. Next combine the
+preparation tests with P01.2–3, preserving the distinction between
+a raw calibration and the scalar response. Derive a finite coherent
+implementation and state the actual resource cost.
