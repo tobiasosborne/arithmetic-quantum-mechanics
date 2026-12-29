@@ -78,3 +78,14 @@ positive-real-part zeros on the critical line. A.T alone cannot give this.
 Paper D supplies additional analytic and interpolation results. Next
 pin the bridge to A's conventions, exploit S's actual positivity argument
 and give the wider family extension. P13.3 committed at 324ab3b.
+
+### Local factors
+
+**P13.4 v1** [P11 and P12 Euler adapter](euler.md), uses the named
+fields of A.H, A.T, C.D and S.T in the source ledger at 4ee6c4e.
+It identifies the two Artin signatures at inertia and carries the stronger
+conclusion to all finite omissions. Fusion requires the diagonal inertia
+action. No zero count enters this proof. 2026-12-29 16:59 UTC. The last
+source check passed 20 unit tests. Next prove an exact criterion for
+when imperfect positive experiments force every multiplicity block to
+be positive. Then match D's completion and prime formula to the quotient.
