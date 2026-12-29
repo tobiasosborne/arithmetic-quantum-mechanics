@@ -185,3 +185,15 @@ finite evaluation masks. A negative leading term forces infinite negative
 index. P13.16 passed 27 tests and the workflow check. Next handle degree
 zero even if this first test is inconclusive by reflecting each individual
 Euler delay across the two boundary lines.
+
+### Balanced comparisons
+
+2026-12-29 17:20 UTC. **P13.18 v1** [Degree-zero rigidity](rigidity.md),
+using P13.16 and P13.1–2. A reflected finite-order quotient of
+degree zero with finitely many poles has a reciprocal finite delay
+polynomial. For rationally independent bases and strictly contractive
+centered eigenvalues every grouped local factor must cancel. Otherwise
+both indices are infinite, even after finite masks. P13.17 at 97f98c0
+passed 27 tests and the workflow check. Next use this obstruction to
+classify the proposed tensor-pair Gram and exhibit an actual
+three-field failure of inclusion–exclusion.
