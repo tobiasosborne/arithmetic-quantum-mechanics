@@ -40,3 +40,20 @@ P13.transfer@1 has no programme imports. P12 can compare independently
 at J.transfer@1. Next prove the signed classification on a separating test
 ideal, then construct the operator and prime-window transfers. The finite
 character cone and the one-sided estimate need separate arguments.
+
+## Proposed results and active gaps
+
+All entries use P13.transfer@1, v1, GPT-6.3 Astra, pending signed review.
+IDs refer to numbered sections at the linked file version.
+
+| ID | Proof and scope | Depends | Missing |
+| --- | --- | --- | --- |
+| P13.1 | [Signed block inertia and minimal dynamics](divisor.md), any translation-stable smooth test subspace, locally finite bounded strip | none | Divisor, paired coefficients and growth supplied |
+| P13.2 | [Sharp evaluation growth and masked visibility](divisor.md#p132-v1--sharp-growth-and-polar-masks), includes opening target | P13.1 | Full tests up to finite vanishing masks |
+
+2026-12-29 16:52 UTC. Source supplements at 7e94ae8. Live programme,
+interfaces at 9039a7b and proposal pp. 7–13 read. The Laplace transform
+of an orthogonality identity separates every visible block without
+assuming interpolation. Scalar multiplicities collapse to rank one.
+Next give the Mellin adapter, arithmetic prime windows, and exact
+multiplicity-sensitive comparison maps. No tests directory yet.
