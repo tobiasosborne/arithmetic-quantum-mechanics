@@ -192,3 +192,19 @@ nonmaximal integral tails and nilpotents have not yet been ruled out.
 The positive-characteristic proof separates bounded powers using
 eventual projections on finite quotients. The next step is a common
 dimension and integral-tail theorem using the additive lattice.
+
+## 2026-12-29 · 17:04 UTC · Rational lattice theorem
+
+**P09.9 v1 · Proposed.** [Rank equality](rank.md#proof-of-rank-equality)
+and [multipliers](rank.md#multipliers-without-a-simplicity-assumption).
+On the type of P09.8 at `ad6e86e`, using its digit unit test, every
+discrete cocompact subgroup stable under the rational field has a
+single basis spanning all the integral lattices and the infinity
+space. Reduction of integral responses modulo each prime is injective.
+This supplies the lower rank bound without a product formula.
+Multiplier dimension is bounded by the common rank. Equality is
+equivalent to one generator over the multipliers and forces that
+generator to be a unit even when the multiplier algebra is not a field.
+The previous complete snapshot check at `ad6e86e` passed.
+Next assemble P09.4 and prove the identification with **all** places
+of the reconstructed field, including inseparable rational base changes.
