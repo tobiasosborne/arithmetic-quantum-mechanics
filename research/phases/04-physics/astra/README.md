@@ -35,3 +35,7 @@ The [card](../README.md), [interface v1](../../../INTERFACES.md), [register](../
 ### P04.3 · Classical-memory cost adapter
 
 **2026-12-29 16:52 UTC.** [Adaptive repetition v1](shots.md#proof), depends on none. Affinity per cost gives matching fixed-budget scaling up to rounding for two specified memoryless alternatives. Conditional sign concentration allows composite thresholds. Coherent memory and stopping-time costs are not imported. P04.2 landed at `9f4f413`. The [programme](../../../PROGRAMME.md) is now read. It does not supply a phase claim. Next apply these two independent results to a sharp-order family.
+
+### P04.4 · Sharp orders in a shared register
+
+**2026-12-29 16:54 UTC.** [Ring bases v1](ring-bases.md#proof). Marked-order worst case $\Theta(D)$, lower family requiring $D$ simultaneous copies and $\Theta((4/\nu^2)^D\log(1/\delta))$ one-bit permutation shots with calibrated visibility $\nu^k$, including anonymous token selection. Systematic tolerance decays as $1/D$. Depends on P04.1 `a586a5f`, P04.3 `da86c98` and P04.2 `9f4f413` for the worst-case comparison alone. Next replace the shared register by a finite-dimensional network whose arithmetic can be inferred and tested at constant local precision.
