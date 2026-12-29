@@ -106,3 +106,15 @@ conjugation of the displacement systems through an unknown nonzero
 linear map. Stabilizing its transmission subgroup by a pair of the
 intrinsic centres should recover the graph without first choosing a
 shared coordinate labelling. Prove the converse and the exact gauge cost.
+### Testing physical devices
+
+**2026-12-29 16:54 UTC.** Read the installed programme and opening
+adapters. P02.5–6 were committed at fa689bc. The [process study](05-process.md)
+adds P02.7 v1 (branch tomography, image and all Kraus freedoms) and
+P02.8 v1 (one-bank exchange compiler with its exact success weight).
+Both are proposed local results using P02.1 at 158b519. The tests include
+a nonpositive branch and a composite with its adjoint. The compiler
+requires only control of permutations and named preparations and
+readouts, with no arbitrary gate on a ring register. Its optimality
+is limited to the specified bank. Stronger calibrated hardware is
+declared separately. Next read out ring maps from these observed branches.
