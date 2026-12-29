@@ -345,3 +345,17 @@ global field and unit multiple of its diagonal give these ring and
 response hypotheses. P09.10 and P09.3 are alternative adapters to
 this result. Next implement a sufficient local control pair on all
 models and identify all directed field comparisons.
+
+## 2026-12-29 · 17:21 UTC · One or two reversible controls
+
+**P09.14 v1 · Proposed.** [Scalar normalisers](normalisers.md#statement).
+Uses P09.1 `f08e495`, P09.4 `c021705` (character separation),
+P09.8 `ad6e86e`, P09.11 `2c57a1b`, P09.12 `e941c55`,
+P09.13 `7754df1`. One reversible scalar box suffices in
+characteristic zero. Two suffice for every function field. One
+fails for the full commutant protocol on any field with more than
+$p+1$ degree-one places over the prime field. The forward choices
+use only local data. They are auxiliary markings. Keeping their
+readings restricts the allowed arrow groupoid. Next prove directed
+comparisons without requiring the markings to be preserved, and
+test the resulting inverse on the S1 family.
