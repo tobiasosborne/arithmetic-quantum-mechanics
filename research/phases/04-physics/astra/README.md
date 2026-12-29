@@ -107,3 +107,11 @@ The [card](../README.md), [interface v1](../../../INTERFACES.md), [register](../
 ### P04.20 · Near-deterministic exact-success compiler
 
 **2026-12-29 17:30 UTC.** [Partial swap pulses v1](pulses.md#proof). Exchange access and finite visible controls convert an unknown state both ways in a fixed frame, with exact success probability $\cos^{2T(q-1)}(\pi/(2T))$ per transfer. Every specified finite instrument compiles including failures. Sharp balanced-sign cost within the named pulse class. Depends on P04.19 `55043f6` and P04.12 `de35bd0`. Next test an inferred section followed by its retraction, then the thermodynamic code family and blind controls.
+
+## 2026-12-29 17:33 UTC · Owner stop
+
+**Stopped. Incomplete and unreviewed.** P04.1–20 are proposed only. Last committed step is [P04.20 ⟨1⟩6](pulses.md#proof) at `d2cf8d0`. That snapshot passed 27 shared tests and the complete workflow. No proof has a signed verdict.
+
+**Restart at P04.21, unfinished scratch only.** Compare [P02.10](../../02-rings/astra/07-composition.md) at `0cfa29a` with P04.20 on a section $f$ of $g$. In matched doubled frames set $A=N_g^*$, $J=P_f$, $a=1/|\ker g|<1$, $Z=(J-aA)/\sqrt{1-a^2}$. Candidate five calibration inputs use a maximally entangled vector $u$, $Au$, and $(Zu\pm Au_j)/\sqrt2$ for two orthogonal maximally entangled targets $u_0=u,u_1$, with identities on the reference implicit. Test good success on the first input and wrong successful outputs on the other four. Missing proof of the predicted interval around $a^2$, conditional state error and sharpness by rotating one column. Do not rely on this sketch.
+
+**Remaining gaps.** The instrument join with P02/P05 and the P03 fibre comparison remain open. No completed thermodynamic perturbation or threshold argument. The dimension-49 collision and anonymous fifth-ray controls still require proofs and diagnostics. Preliminary source leads only for stability are arXiv:2411.02384v3 §§2.2–2.4 and arXiv:2612.17294v1 §§6,11. No import or checked application. No further work authorized at this stop.
