@@ -82,3 +82,21 @@ tables, coherent permutations and a fixed Fourier convention. Recovery
 from anonymous readings and a P01 adapter remain to be shown. No tests
 directory available yet. Review both operative assumptions and
 ⟨1⟩2 of P10.3.
+
+## 2026-12-29 · 16:55 UTC · Matrix sign
+
+P10.3–4 are pinned at `5084b4e`. **P10.5 v1 · Proposed.**
+[Semilinear lift adapter](lifts.md#p105--semilinear-lift-adapter),
+external [M3 and S1](sources.md), no internal dependencies. Under the
+stated trivialization the scalar from multiplying semilinear lifts
+gives the *opposite* algebra by the commuting actions in ⟨1⟩3. Its
+inverse agrees with Stacks 59.61.5.1. A quaternion-only check cannot
+diagnose this order-three error. Splitting data remain supplied.
+
+**Restart.** Combine P10.2–5 with Milne's unramified normalization and
+Poonen's global-field sequence. Distinguish the eventual value of a net
+over finite sets of places from an effective certificate of its tail.
+The first installed suite passed four tests. Run the growing suite and
+check links with each next proof. Source checks are local readings,
+including theorem statements in the cited books. No formal replay or
+independent review has taken place.
