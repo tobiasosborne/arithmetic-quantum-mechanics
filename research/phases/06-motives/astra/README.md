@@ -40,6 +40,7 @@ Each note specifies its hypotheses, references, failures and adapter.
 | P06.1 | v1 · Null gluing, saturation and descent | none | [Descent and saturation](null.md#p061--descent-and-saturation). Positive state form only under its sign hypothesis. No geometric compiler yet. |
 | P06.2 | v1 · Finite dagger realization iff positivity and termination | none | [Column construction](columns.md#the-criterion). Additive only. Establish P and E on the intended category. |
 | P06.3 | v1 · Centralizer, sharp power-test kernel and completeness certificate | P06.2 at `2f44064` | [Central updates](detectors.md#central-updates). Finite certificate conditional on independent dimension and equality tests. |
+| P06.4 | v1 · Effective finite local matrix comparisons | P06.matrix@1 at `8ee1108`, source A | [Finite local calculus](finite.md#finite-local-calculus). Every fixed stage, no general stopping claim. |
 
 ## 2026-12-29 · 16:47 UTC
 
@@ -104,3 +105,13 @@ separate open quotient by ruling interfaces and test whether the
 two-generic-fibre method eliminates every trace query in reconstruction.
 This is a proposed new input calculus for P03 charts. Bare cycle access
 does not give its controls by declaration.
+
+## 2026-12-29 · 16:58 UTC
+
+P06.matrix@1 at `8ee1108` passed the 20 tests then installed. P06.4
+provides the finite relation compiler, including the support budget.
+No list of admissible subvarieties is an input. Next prove convergence
+of the two limits and remove them on projective charts. Verify that
+the total signed reading is the degree of the leading support product.
+Review should check elimination orders, unbounded searches versus
+individual flags, and any change in the promise on geometry.

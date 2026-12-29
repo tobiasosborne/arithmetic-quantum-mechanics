@@ -34,3 +34,13 @@ absolute values, or root is taken from the paper to build a cut.
 Checked the scanned pages visually as the OCR loses equation (2).
 The original 1966 paper timed out at one mirror. No dependence on that
 unretrieved copy or a secondary quotation.
+## A · Finite type dimension
+
+[The Stacks Project, Algebra](https://stacks.math.columbia.edu/download/algebra.pdf),
+586f51c0, compiled 24 December 2026, digest
+505a6a9af56d29be53dc2544ef6fd049338f42d21304d53c7dbd3b3c9e527b00.
+[Lemma 116.1, tag 00P0](https://stacks.math.columbia.edu/tag/00P0),
+p. 276. Dimension of a finite type integral domain over a field equals
+the transcendence degree of its fraction field. Read the lemma and
+argument. In P06.4 ⟨1⟩3 / ⟨2⟩2 the quotients are by primes in a
+finite polynomial algebra over the input field.
