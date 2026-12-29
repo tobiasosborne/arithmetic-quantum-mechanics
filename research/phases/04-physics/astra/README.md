@@ -43,3 +43,7 @@ The [card](../README.md), [interface v1](../../../INTERFACES.md), [register](../
 ### P04.5 · Local inverse
 
 **2026-12-29 16:57 UTC.** [Additive diagram v1](local.md#proof). On known product ports with two marked site settings and one anonymous two-site setting per arrow, recognize all finite abelian groups and additive maps, their complete gauges and coherent restrictions. Constant local scalar tolerance at fixed site dimension. Depends on P04.1 `a586a5f`, P04.3 `da86c98` for concentration. These are preparation and comparison assumptions. No physical implementation of a reconstructed map is supplied. P04.4 `3dfb80f` passed the first four installed tests. Next infer regular rings, distinguish true comparison arrows from extra units, and compute the joint obstruction.
+
+### P04.6 · Arithmetic gauges
+
+**2026-12-29 16:58 UTC.** [Regular packets v1](regular.md#proof). From a local anonymous loop catalogue infer every finite commutative unital ring, its regular module, and unital edge maps with precisely computed unit decoration. Depends on P04.5 `e70f9ff`. A missing unit factor can spoil simultaneous matching on a circuit. The loop catalogue is an extra measurement resource. Next classify cycle obstructions and their arithmetic section counts. The previous checkpoint passed 20 shared tests.
