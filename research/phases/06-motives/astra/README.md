@@ -50,6 +50,7 @@ Each note specifies its hypotheses, references, failures and adapter.
 | P06.11 | v1 · Open symmetric vanishing, Hilbert dimension and all curve traces | P06.9 at `28928fb`, P06.10 at `f58c6f9`, P06.2, J | [Symmetric vanishing](symmetry.md#symmetric-vanishing-and-primitive-realization). Additive positive functor. Tate and tensor coherence separate. |
 | P06.12 | v1 · All curve arrows, composition, adjoint, descent and generic test | P06.7–10, J at `2319112`, D, I | [Covariant comparison](jacobian.md#covariant-correspondence-theorem). Integral point differences before rationalization. |
 | P06.13 | v1 · Full Tate comparison and coherent extension towers | P06.11 at `2319112`, P06.12 at `ad38377`, P06.2–3, P06.8, T, J | [Fullness theorem](tate.md#fullness-theorem). One column per simple. Chosen field inclusions. |
+| P06.14 | v1 · Finite locally free spans, products and open equality algorithm | P06.4–5, P06.7, P06.9, P06.12 at `ad38377`, S | [Finite span theorem](spans.md#finite-span-and-comparison-theorem). Projective curve charts, exact coefficient input. |
 
 ## 2026-12-29 · 16:47 UTC
 
@@ -251,3 +252,20 @@ embedding fixes the base inclusion yet can move newly admitted maps.
 Treat the need to retain the Frobenius transport as a potential
 obstruction. Tensor coherence with arbitrary higher cycles, families
 and the joins remain separate.
+
+## 2026-12-29 · 17:25 UTC
+
+P06.13 at `46c99bd` passed 27 tests and the complete workflow
+check. A trailing space in an equation was caught and removed before
+that commit. P06.14 and [source S](sources.md#s--finite-covers-as-interface-generators)
+replace the equality oracle on all generated curve spans by a finite
+generic-fibre test. Use the inverse ideal of presentation minors,
+then a large twist of independently known dimension, then restriction
+to a finite subscheme. No $K_C$ or Jacobian basis enters the algorithm.
+The verifier should check the graph-ideal gluing of step 3 and the
+valuation-to-line passage of step 4.
+
+Next enumerate exact coefficients and verify rank-one matrix witnesses.
+Separate the first synthesis of the space from completion checks and
+from amplitude normalization. An arbitrary higher-dimensional interior
+can then be read by the established finite reverse tests when projective.

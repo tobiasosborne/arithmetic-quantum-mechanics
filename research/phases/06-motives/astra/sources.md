@@ -313,3 +313,28 @@ Read the following statements. Some proofs in this source are sketches.
 
 These are comparison inputs. None provides a state, projector, form,
 multiplicity or update to the grammar.
+## S · Finite covers as interface generators
+
+The Stacks Project at the revisions and digests of C, D and K.
+[Algebraic Curves, Lemmas 2.3–4](https://stacks.math.columbia.edu/tag/0CCK),
+p. 2. A nonconstant map of integral curves into a normal curve is flat.
+A proper source of dimension at most one mapping to a separated scheme
+is finite over that target if no curve component is contracted.
+[Morphisms, Lemma 45.14](https://stacks.math.columbia.edu/tag/035D),
+pp. 108–109, and [Lemmas 49.2–4](https://stacks.math.columbia.edu/tag/02KB),
+p. 121. Finiteness of a composite through a separated map implies
+finiteness of the first map. Finite flat over a locally Noetherian scheme
+is finite locally free. This property survives composition and base
+change. [Chow Homology, Lemma 12.4](https://stacks.math.columbia.edu/tag/02R6),
+pp. 21–22, and [Lemma 26.4](https://stacks.math.columbia.edu/tag/02SU),
+p. 48. Proper push of a coherent top cycle is the top cycle of the
+ordinary direct image. The projection formula for first Chern classes
+holds also on nonsmooth sources. Read these statements and the given
+local proofs. Morphisms 49.3–4 omit the proofs. In P06.14 the
+finite locally free maps have explicit module presentations, and
+the product computation also verifies the two ranks.
+
+Same Chow chapter, [Lemma 26.2](https://stacks.math.columbia.edu/tag/02SS),
+p. 47. Read the flat formula for first Chern class and pullback.
+In P06.14 ⟨1⟩2 / ⟨2⟩1 the span projection is flat of relative
+dimension zero, including the case of a nonreduced cover.
