@@ -226,3 +226,36 @@ One finite quotient suffices for all words at precision $\ell^{-a}$,
 with an explicit matrix-frame correction. Next give a finite polynomial
 recipe for a large enough quotient, and audit the classical comparisons
 that supply the degree and break bounds.
+
+## 2026-12-29 · 17:33 UTC · Owner stop handoff
+
+**STOPPED. P11.1 Open. All local proofs Proposed, unreviewed.** Last
+checked step P11.18 [precision.md](precision.md) ⟨1⟩6 at `ee643de`
+(27 tests and complete workflow passed). P11.9 `086a822` and P11.11
+`e11aee3` give the conditional arithmetic obstruction and all-level
+symmetry. Existence uses the full-support manuscript F. P11.13–18
+are separate building blocks, not an assembled reciprocity theorem.
+
+**Unfinished scratch, no proof.** Next question P11.19 is how to list
+all kernels required by P11.18. Planned route: for an order-$m$ cover,
+try EK Proposition 3.5 on its regular permutation module to bound the
+sum of geometric genera by compactly supported cohomology. First
+unchecked bridge is the comparison with the compactification's ordinary
+cohomology, including constants and inverse limits. Then try to find
+a primitive function in a bounded pole space by excluding the union
+of the fixed subfields, and list monic equations by bounding their
+coefficient poles. Local leads only, Stacks version `586f51c0`,
+Étale Cohomology Proposition 55.2 and Lemma 69.1, Algebraic Curves
+Lemmas 2.3–4, Theorem 2.6 and Lemma 2.8, Varieties Lemma 26.2.
+Private source copies under `/tmp/aqm-p11-FwBxpm` are outside Git.
+
+**Further gaps.** The actual all-rank linear Hecke-to-excursion step,
+depth cap and companion application are unwritten. Leads are V §4.4,
+Proposition 10.8 and Definition-Proposition 11.3, L. Lafforgue VI.9–10,
+VII.5–6 and Aubert–Baum–Plymen–Solleveld §2.4, Theorem 2.9. Explicitly
+check Frobenius direction, normalized convolution and wild ramification.
+Do not pass an abstract coefficient embedding through an analytic limit.
+P05/P06/P09/P10 comparisons, P12 invariant-wire export, P13 finite
+Artin adapter (arithmetic Frobenius, signed orders), general positive
+levels and number-field extension remain open. No signed reviews.
+No new work requested under the stop.
