@@ -354,3 +354,23 @@ every twist. A finite-candidate closedness argument is still needed
 for the reverse inclusion of the rational closure. Audit the
 geometric faithfulness step and the low-degree exact sequence in
 P10.18 ⟨1⟩1 and ⟨1⟩5.
+
+## 2026-12-29 · 17:24 UTC · Integral tails on punctured projective space
+
+P10.18 pinned at `5679894`. **P10.19 v1 · Proposed.**
+[Projective complements](lines.md#p1019--projective-complements-and-strong-approximation).
+Uses P10.16 (2e392a0), E1–2 (b88d53f), F1 (5679894), L1–4 in
+the note. For complements of finite unions of geometric linear
+subspaces of codimension at least two, a generic line yields
+geometric simple connectedness and constant Brauer group in any
+characteristic. Over every global field the rational points are
+dense in the full restricted product. The second endpoint must
+cover the finitely many places of nonintegrality of the first,
+then a single rational parameter handles all remaining exceptions.
+This argument needs no claim about purity at the characteristic prime.
+
+**Next.** Check the quotient and all twists by explicit descent of the
+linear representation. Prove the closure inclusion for arbitrary
+étale–Brauer tests. Use P10.18–19 to identify the resulting image and
+prove the strong separation planned for P10.12. Audit the generic-line
+and extra-place steps ⟨1⟩1 and ⟨1⟩7.
