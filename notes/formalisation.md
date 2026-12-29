@@ -9,7 +9,7 @@ to try next.
 
 Give every reusable statement a stable local ID, a version and a descriptive
 heading. Follow the [standing brief](../research/BRIEF.md) and the shared
-interface specification. Put the following information beside the proof.
+[interface record](../research/INTERFACES.md#record-for-a-reusable-claim). Put the following information beside the proof.
 
 - **Inputs.** Quantify over the intended class. Type the objects, maps,
   parameters and choices. State the observable data, allowed transformations

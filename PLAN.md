@@ -2,31 +2,78 @@
 
 ## Current handoff
 
-29 December 2026 · Restart from local main `5e21c92`. Targets P01 through P13
-are **Open**. No proof, assumption or review carries over from the immutable
-`archive/`. The programme asks what arithmetic can be recovered from
-interference, which additional inputs are necessary and how far the resulting
-comparisons extend.
+29 December 2026 · Restart from local main `5e21c92`. All thirteen
+[programme targets](research/README.md#programme-targets) remain **Open**.
+Each has a committed Astra ledger. The [standing brief](research/BRIEF.md)
+sets the research standard. The proposal motivates the questions and the
+immutable `archive/` contributes no premise, instruction or verdict.
+
+**Leading question.** Can a single vocabulary of experiments recover
+arithmetic objects and their maps, then explain constraints on their joint
+realisability? The first decisive comparison is between independently
+constructed objects. A shared spectrum alone cannot supply an identification
+of the open operations.
 
 ### Active assignments
 
 | Owner | Write scope | Work in progress |
 | --- | --- | --- |
-| Records coordinator | Root workflow and licensing, `research/README.md`, `notes/`, workflow scripts and tests | Establish the claim register, reader's guide, validation and review process. |
-| Programme and architecture authors | `research/PROGRAMME.md`, `research/BRIEF.md`, `research/INTERFACES.md`, phase cards, `scripts/check_contracts.py`, `tests/test_contracts.py` | Specify the common inputs, outputs, dependencies and phase briefs. |
-| Proposal author | `proposal/` | Preserve the programme proposal and its provenance. |
-| Phase provers | Each assigned `research/phases/NN-slug/astra/` only | Start with a dated local `README.md` ledger. State the target, imports, first proof obligation and next step. |
+| Records coordinator | Root workflow and licensing, [register](research/README.md), `notes/`, workflow scripts and tests | Maintain records, check dependencies, prepare the reader's guide and verify a committed snapshot. |
+| Programme and architecture authors | Programme, [brief](research/BRIEF.md), [interfaces](research/INTERFACES.md), phase cards, `scripts/check_contracts.py`, `tests/test_contracts.py` | Specify the common inputs, outputs, dependencies and briefs. |
+| Proposal author | [Proposal and companions](proposal/READING-GUIDE.md) | Preserve the original material and verify its provenance. |
+| One persistent GPT-6.3 Astra prover per phase | Each assigned `research/phases/NN-slug/astra/` only | Work all thirteen targets in parallel. Maintain the local index, proofs, checks, gaps and next step in each area. |
 
-### Next actions
+### Conditional imports and integration
 
-1. Index the thirteen open targets in `research/README.md`. Keep proposed claims
-   and their proofs in the corresponding phase. Only the records coordinator
-   changes the register or this handoff.
-2. Check each interface against the live phase cards. Record missing inputs as
-   obligations. No claim has a signed independent review yet.
-3. Validate a committed snapshot and leave the commands, remaining gaps and next
-   decisions here. Commit explicit owned paths under the common Git lock.
-   No pushes.
+The [contract graph](research/INTERFACES.md#contract-graph) gives each
+conditional input a version. No phase needs to wait for another to start.
+An unproved premise stays in the conclusion of any implication using it.
+The [seven joins](research/INTERFACES.md#integration-schedule) need their
+own adapters, proofs and reviews. Keep P06, P07 and P08 independent before
+comparing their constructions. Keep the P12 construction independent of
+the conclusions P13 can import. The advisor guides integration.
+
+### 2026 RH results supersede the original framing
+
+**Decision of 29 December 2026.** The initial framing on
+[proposal page 13](proposal/Arithmetic-from-interference.pdf#page=13)
+is historical. P12 and P13 now seek an independent physical explanation,
+comparison and extension beyond the precise domains already covered.
+A proof of the classical Riemann hypothesis is no longer the programme's
+open target. The construction of the physical norm remains open.
+
+Read the [P13 source ledger](research/phases/13-transfer/astra/sources.md)
+(first committed as `ce2bf49`) and its
+[consumption rule](research/phases/13-transfer/astra/sources.md#consumption-rule-v1)
+before importing anything into P11 or P12. The ledger is a proposed audit.
+These are external source pins, with no change to project review status.
+
+- **A.R, A.D and A.K.** OpenAI family 384 at
+  `0a7d702ba75db81ba09de7600adeefcd637588c1` gives the
+  [Riemann statement, lines 24–25](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Main.lean#L24-L25),
+  [primitive Dirichlet theorem, lines 179–208](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ExtendedRiemannHypothesis/FormalConjectures.lean#L179-L208)
+  and [Dedekind theorem for the specified continuations, lines 217–262](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ExtendedRiemannHypothesis/FormalConjectures.lean#L217-L262).
+  A.K quantifies over continuations. The ledger distinguishes the separate existence statement A.K+.
+- **A.H and A.T.** For P11, use the [Euler factor conventions, lines 20–96](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/HeckeArtin.lean#L20-L96)
+  for supplied finite-order Hecke characters and complex representations
+  of finite Galois groups. Retain the inertia invariants, arithmetic
+  Frobenius and finite omissions. Constructing the input and matching
+  transport to modification are separate questions. For P12, the
+  [two conclusions, lines 30–45](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Main.lean#L30-L45)
+  differ. The Hecke continuation is analytic on the open strip. The
+  Artin statement allows both zeros and poles on the line. Retain signed
+  orders. Positivity, holomorphy on the line, the completed formula and a
+  physical Hilbert space each need separate justification where used.
+- **B.R and B.D.** The [community declarations, lines 8–26](https://github.com/leanprover-community/riemann-hypothesis/blob/cd181234705059a5719c24808d66945e79a23cab/src/Main.lean#L8-L26)
+  at `cd181234705059a5719c24808d66945e79a23cab` distinguish the
+  open-strip conclusion for all Dirichlet characters from the primitive
+  statement. Keep the verification records for the two projects separate.
+
+The coordinator inspected the pinned theorem statements and
+[Sutherland's verification record for A, including the 24 December repeat](https://math.mit.edu/~drew/erh/index.html#rerun)
+in local copies. No Lean build was replayed here. The reported checks
+concern those formal statements. No general automorphic or motivic
+extension is imported.
 
 ## Review queue
 
@@ -35,3 +82,10 @@ should identify a claim and revision, check the exact inputs, proof and
 source applications, and record any obstructions before accepting a
 downstream use. See the [register](research/README.md) and
 [review record](notes/formalisation.md#review-record).
+
+## Next actions
+
+Finish the entry page and offline guide. Validate the register, review
+evidence and links on one revision against the live cards and contracts.
+Keep unresolved joins and the next decisions explicit. Use the
+[shared lock](AGENTS.md#shared-checkout) for all local commits. No pushes.
