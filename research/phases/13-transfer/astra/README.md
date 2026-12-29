@@ -116,3 +116,14 @@ real cone. Finite total reciprocal cost can hide even a negative identity.
 The shared suite passed 27 tests at the previous commit. No signed
 review. Next apply the criterion to the labeled Artin intervals, then
 prove the tower construction and local formula.
+
+### From actual Frobenius intervals
+
+2026-12-29 17:06 UTC. **P13.9 v1** [The two estimate tests for D](intervals.md)
+uses P13.5 at a95b4ea and D §2.1, Lemma 2.1 and Corollary 3.5. It yields
+localization and positivity of all matrix directions from the paper's
+interval inequality. It does not import S.T or D's final theorem.
+References to P13.4 and P13.6 are comparisons. P13.6–8 at dd28ac7
+passed 27 unit tests and the committed workflow check. Next fix induction
+and tower normalizations, then compare the associated prime windows,
+marked trace and positive interpolants.
