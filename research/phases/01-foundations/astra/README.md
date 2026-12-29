@@ -159,3 +159,16 @@ than raw endpoint recalibration.
 preparation tests with P01.2–3, preserving the distinction between
 a raw calibration and the scalar response. Derive a finite coherent
 implementation and state the actual resource cost.
+
+**P01.11 v1 · [Uniform comparison groupoid](uniform.md#uniform-comparison-theorem).**
+Proposed local proof using P01.7–8, P01.10 at `307acf3` and P01.4.
+A stronger family test replaces equality of scalar responses by a
+unique coherent projective recalibration over every unital map.
+Classifies exactly the polynomial vertical ambiguity in all
+characteristics. A fixed frame at one resolution need not extend.
+The independent spectator requirement is essential.
+
+2026-12-29 17:15 UTC. P01.10 passed 27 tests and complete workflow
+validation. Next combine the passive apparatus with the global atlas
+criterion, pay for coherent compilation and distinguish synchronized
+and unsynchronized joint devices.
