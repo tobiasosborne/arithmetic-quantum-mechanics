@@ -192,3 +192,17 @@ in the current [interfaces](../../../INTERFACES.md) at `c5b5d92`.
 Our marked inputs directly instantiate them. The controller also
 uses Gaussian and complex amplitude access, copy variation and the
 arithmetic overlap bound beyond those names.
+
+### 17:15 UTC · sign detector
+
+- **P12.9 v1 · Proposed.** [Fixed schedule](sign.md), ⟨1⟩1–5.
+  No phase dependencies. For absolutely summable real signed
+  character readings with absent invariant constant, a deterministic
+  schedule and randomized dyadic positive weights measure each order
+  times a strictly positive factor. An $o(\log^2 N)$ list error
+  suffices. No control time depends on an ordinate list.
+
+P12.8 at `abe3adb` passed 27 tests. Next prove that S3.D's raw prime
+lists give these readings with that cost, keeping the enlarged early
+intervals until localization. A premature replacement of their
+profiles need not have uniformly small error.
