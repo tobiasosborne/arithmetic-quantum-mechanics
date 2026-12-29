@@ -98,3 +98,19 @@ square-zero ambiguity on arrows. The comparison of two diagrams cannot
 be assigned from their common character. Next check the independent
 support-labelled construction and the weighted closing laws. Keep this
 map ambiguity when proposing a geometric chain comparison.
+## 2026-12-29 16:56 UTC · Coherence test
+
+P07.4 landed at `3d63d6a`. Eleven shared tests and the local links passed
+at that commit. The square-zero defect on maps vanishes under a test on
+different cohomological degrees. Repeated eigenvalues in a given degree
+are allowed.
+
+| ID | Version and scope | Depends | Proof and status | Remaining obligation |
+| --- | --- | --- | --- | --- |
+| P07.5 | v1, small diagrams with separated updates, cubical comparisons in the pair complexes | P07.4, P07.3 | [Separated degrees](coherence.md#p075--separated-cohomological-degrees), Proposed | Obtain the complexes without using purity. Check separation only afterward. |
+
+This gives relative coherent lifts of comparison diagrams over a supplied
+cohomology isomorphism, with higher comparison boundaries fillable. It
+does not supply the isomorphism or the pure weights. Next treat labelled
+divisors and geometric cochains as independent constructions, with exact
+information loss at closure. Check the installed snapshot validator.
