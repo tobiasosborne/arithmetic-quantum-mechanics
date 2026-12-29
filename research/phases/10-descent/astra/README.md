@@ -169,3 +169,24 @@ witnesses for all finite étale torsors, including maps and nested
 covers. Distinguish genuinely noncommuting transport from the scalar
 overlap reporting a successful constraint. An independent review and
 recognition from measured operational records remain outstanding.
+
+## 2026-12-29 · 17:07 UTC · Finite fibres of local descent
+
+P10.7 and the first diagnostics are pinned at `67046af`, with
+26 repository tests and complete workflow passing. A preliminary
+private Markdown check omitted Python link targets. Including the
+script as a target repaired that check without changing the links.
+**P10.8 v1 · Proposed.** [Conjugacy density and the common kernel](density.md#p108--conjugacy-density-and-the-common-kernel),
+T1 at 65f2520 and D1–3 there. For either kind of global field any two
+finite nonabelian cocycles matching the same prescribed local classes
+have the same graph kernel. The fixed fibre of *actual* cocycles is
+finite. The proof follows Harari–Stix's group strategy (D4) but uses
+a separate equal-characteristic argument. Review the constant-field
+twist in ⟨1⟩3. This does not yet provide a computable candidate list.
+
+**Next.** Use finite constant torsors to get a global homomorphism
+matching every finite quotient. Correct its action on the base, then
+use relative torsors for simultaneous Brauer-compatible lifts of all
+finite diagrams. Avoid assuming that a separately chosen twist at each
+stage is coherent or that a group quotient bound identifies the field
+of definition. Stronger diagonal and marginal criteria still to come.
