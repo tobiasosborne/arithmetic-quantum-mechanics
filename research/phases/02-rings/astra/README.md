@@ -146,3 +146,18 @@ can turn a split identity into rank one. The compatibility test includes
 loops, shared frame choices and coherent phases. Suite passed 20 tests
 at 5b308ec. Next classify deterministic channels and shared memory
 without assuming a single Kraus term.
+### Deterministic diagrams
+
+**P02.12–13 v1** · [All record channels and a discrete existence test](08-channels.md),
+proposed. P02.12 uses P02.10 at 0cfa29a and P02.7 at f10cf81.
+P02.13 uses P02.12. Covers literal, normalized, record and classical
+implementations. The minimum pure environment for a record channel is
+the largest record fibre. Horn closure of pairs classifies exactly
+which small diagrams admit strict channels, also with prescribed
+tensor products. Two distinct sections force a forbidden pair. Suite
+passed 20 tests at 0cfa29a.
+
+The updated phase card adds an associative and nonunital extension.
+Keep it in a separate proposed port. Next quantify common recovery of
+arbitrary sections, identify shared memory costs and test channel
+recognition without assuming input and output frames.
