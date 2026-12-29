@@ -324,3 +324,31 @@ including the sign, retaining work errors. The floating checks compare
 the tested vectors only and have no standing as general proofs.
 Next verify the characteristic-three example and the automorphism
 obstruction using an integral argument.
+
+## 2026-12-29 · 17:33 UTC · Owner stop handoff
+
+**Stopped. All work Proposed, incomplete and unreviewed.** Last completed
+proof step [P06.17 ⟨1⟩6 and QED](approximation.md#finite-gate-theorem)
+at `f1ac4d0`. Last diagnostic `4a60ef9` passed four exchange checks
+and 27 shared tests. The strongest curve claims are P06.11–15 under
+the matrix-history controls, including external Tate for fullness.
+P06.7–8 give a signed smooth proper category and trace, with no
+general positive realization asserted.
+
+**First unfinished question.** Do the chosen inclusion comparisons
+of P06.13 ⟨1⟩6 extend coherently to all field embeddings with trivial
+Hilbert target action? Restart with the unproved characteristic-three
+test of 17:31. Scratch idea only. For $y^2=x^3-x+c$, compare the two
+translations $x\mapsto x\pm1$ using the line through a translated
+point and the negative of the other. Test whether their difference
+represents $(x,y)\mapsto(x^3+c,y^3)$ up to sign. At $c=0$ compare the
+quarter-turn $(-x,iy)$ over the quadratic field with its conjugate.
+No proof or diagnostic for this lead has been completed.
+
+**Other gaps.** The active P01/P03 comparison and the independent P07,
+P08 and P11 joins have not been proved here. Keep the extra chart,
+symbolic and coherent controls, the ordered limits for nonprojective
+interiors and the physical herald factors visible. Still open are
+a compatible positive tensor realization on arbitrary higher cycles,
+all weights, variation in families, and open or singular spaces.
+Independent different-model review is required throughout. No push.
