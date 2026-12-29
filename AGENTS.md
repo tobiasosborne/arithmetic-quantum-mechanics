@@ -116,10 +116,13 @@ flock "$(git rev-parse --git-common-dir)/aqm-commits.lock" sh -ec '
   git add -- "$@"
   git diff --cached --check -- "$@"
   git commit --only -m "$message" -- "$@"
+  git rev-parse HEAD
 ' aqm-commit 'P01 record the next proof obligation' research/phases/01-foundations/astra/README.md
 ```
 
 Never stage globally, reset, stash, clean, switch branches, amend someone
-else's commit or push. Verify the committed snapshot. Report the exact
+else's commit or push. Verify the printed revision with
+`python3 -B scripts/check_workflow.py --revision REV --complete` if main
+has advanced. Report the exact
 revision, paths, checks, unresolved failures and next step. See the
 [workflow attribution](NOTICE.md).

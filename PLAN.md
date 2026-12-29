@@ -96,6 +96,15 @@ These are external source pins, with no change to project review status.
   at `cd181234705059a5719c24808d66945e79a23cab` distinguish the
   open-strip conclusion for all Dirichlet characters from the primitive
   statement. Keep the verification records for the two projects separate.
+- **C.D is the all-character input of P13.4.** For the readable edition at
+  `72fead102f663d5c7a407964a13dc0cf9d977207`, see the
+  [Dirichlet predicates, lines 6–16](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Statements.lean#L6-L16),
+  [proof entries, lines 13–22](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Main.lean#L13-L22)
+  and [external verification, including the 24 December repeat](https://math.mit.edu/~drew/shortgrh/#rerun).
+  The open-strip assertion covers every Dirichlet character of nonzero
+  modulus. It gives no location claim on the left boundary for an
+  imprimitive character. Keep the exception at one for the trivial
+  character in the separate right-half-plane statement.
 - **S.T is a separate, stronger input.** See the
   [P13 addition at `4ee6c4e`](research/phases/13-transfer/astra/sources.md#s-a-separate-verified-strengthening-for-artin)
   and Sernau's [statements, lines 667–682](https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/Statements.lean#L667-L682)
@@ -147,6 +156,15 @@ changes none of it.
    queue until the repair itself has a verdict.
 
 ## Operational handoff
+
+**Verified on 29 December 2026 at 17:05 UTC.** A clean export of
+`b38499c4f3c2d99934645d93fffb3902174b3937` passed 27 tests, all thirteen
+cards, seven joins, the registered dependency and link checks, and an exact
+rebuild of the [offline overview](notes/overview.html) with `fmd 0.4.2`.
+The supplementary print layout check returned two pages without findings.
+The Git check confirmed the archive tree at `5e21c92` was unchanged.
+All thirteen ledger pins and five proposal pins matched the checkpoint.
+These checks validate records. They confer no mathematical status.
 
 The [entry page](README.md) gives the [snapshot commands](README.md#check-one-revision).
 The shared work continues on local main. Use the
