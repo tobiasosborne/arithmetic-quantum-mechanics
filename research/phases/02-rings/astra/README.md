@@ -118,3 +118,18 @@ requires only control of permutations and named preparations and
 readouts, with no arbitrary gate on a ring register. Its optimality
 is limited to the specified bank. Stronger calibrated hardware is
 declared separately. Next read out ring maps from these observed branches.
+### Ring maps without a supplied graph
+
+**P02.9 v1** · [Intrinsic transmission theorem](06-transmission.md),
+proposed. Uses P02.5–6 at fa689bc with their pinned dependencies and
+P02.7–8 at f10cf81. Tests one unknown branch by forward translations,
+backward phases and measured direction incidence. A passing branch
+determines one ring map by two centre actions on its measured
+transmission relation. Every map occurs. The double orbit and finite
+stabilizer are specified. The zero map to a nonzero ring and a
+nonmultiplicative additive label map fail separate tests. Endpoint
+isomorphisms conjugate the result.
+
+The first installed suite passed four tests at f10cf81. Next establish
+the composition law with intermediate calibration, including the
+countertest for unmatched frames and the exact success factor.
