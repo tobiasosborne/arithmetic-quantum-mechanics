@@ -245,3 +245,18 @@ on every fixed finite list of windows, even for calibrated unitaries.
 P13.23 passed 27 tests and the snapshot check. Next supply an
 independent positive comparison at the pole, including its limit and
 the linked observable it implements.
+
+### Independent projection by primes
+
+2026-12-29 17:31 UTC. **P13.26–28 v1** [Prime projections and
+simultaneous transport](endpoint.md). P13.26 uses only the explicit
+permutation-product identities and the Dedekind simple pole. It obtains
+a dimension-independent gap at a fixed finite cover, for arbitrary
+individual choices of Frobenius lifts, by two permutation moments.
+P13.27 realizes invariant and intertwiner projections with a controlled
+amplitude cost. Its additional endpoint identity uses the separately
+named endpoint fact. P13.28 shows incompatible lifts on different legs
+can kill every intertwiner without changing a single one-leg conjugacy
+record. P13.24–25 at 5ea2d27 passed 27 tests and the snapshot check.
+Next trace multiplicities back to delayed prime measurements, then
+handle exact half-line interpolation and omitted factors.
