@@ -63,7 +63,18 @@ Next write P11.2. Phase card and common tests pending at this checkpoint.
 | --- | --- | --- | --- |
 | P11.1 | Opening goal above, all ranks and both constructions | P03 and P09 fields as hypotheses for arithmetic reconstruction | Open |
 | P11.2 | [Trace inverse v1](trace.md#p112--trace-inverse-v1--proposed), ⟨1⟩1–7. All marked word traces determine exactly the semisimplification, its full multiplicity group and invariant contractions | none | Proposed. Trace access and topology still to supply |
+| P11.3 | [Finite-image boundary v1](positivity.md#p113--the-finite-image-boundary-v1--proposed), ⟨1⟩1–8. Profinite transport, any rank, any single coefficient embedding | P11.2 at `1efb873` | Proposed. Full loop inverse-adjoint convention only |
 
 **16:49 UTC.** P11.2 also gives a failure test for fractional multiplicities,
 a lost extension and a two-loop diagnostic. Root tests absent at inspection.
 Next prove P11.3 including discontinuous changes of coefficient field.
+
+**16:51 UTC.** Card `b60c807` and programme read. For continuous
+$\ell$-adic transport over any profinite group, Hermitian inverse traces
+alone imply finite image after semisimplification. Requiring open unitaries
+tests the whole image. The proof uses real images of analytic arcs and
+never takes a complex limit of algebraic readings. A finite quotient
+gives normalized cups with all tensor links. Check in review especially
+P11.3 ⟨1⟩2 / ⟨2⟩2 and ⟨1⟩4, where no topology on the complex embedding
+is available. Tests absent, whitespace checked. Next audit exact classical
+hypotheses and define independent inverse constructions at every level.
