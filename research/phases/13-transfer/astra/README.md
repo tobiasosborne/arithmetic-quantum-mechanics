@@ -222,3 +222,14 @@ subtracts the entire standard multiplicity space from the true sign
 survivor and has infinitely many negative directions. P13.19–21 at
 519e85e passed 27 tests and the complete workflow check. Next identify
 the full comparison algebra and the independent positive endpoint law.
+
+### Short-window faithfulness
+
+2026-12-29 17:27 UTC. **P13.23 v1** [Compact pulse sampling](sampling.md).
+Uses P13.16, P13.18's gamma estimate and P13.19 for Artin.
+The scalar test norm is locally equivalent to the log-weighted Fourier
+norm. The distinct frequencies in both tails have gaps tending to zero.
+Thus compact pulses admit exact reconstruction despite a scalar channel
+losing multiplicity. P13.22 at 5d9ccdd passed 27 tests and the snapshot
+check. Next use one bounded support window to characterize the entire
+intertwiner space intrinsically among calibrated operator maps.
