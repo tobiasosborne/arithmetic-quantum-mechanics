@@ -73,3 +73,16 @@ superseded below. No arithmetic theorem is an external input.
 [register](../../../README.md) and [proof requirements](../../../../notes/formalisation.md).
 Tests not installed at the last check. Next prove the full ring image
 criterion and chart independence.
+### Forward construction
+
+**P02.3 v1** · [Direction and displacement laws](02-directions.md),
+proposed. Depends only on P02.2 at 158b519. This gives the full, affine
+and generating signatures. Test a nonunit determinant and a composite
+on a product in ⟨1⟩2,6.
+
+**2026-12-29 16:49 UTC.** Read the live [phase card](../README.md) and
+programme p. 17. Add uncalibrated readings, module data, success and
+environment bounds to the explicit obligations. The immediate inverse
+test uses a regular isotropic summand and an isotropic complement to rule
+out incorrect hyperbolic representations. Next recover the ring
+intrinsically and classify all projective symmetries.
