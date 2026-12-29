@@ -69,6 +69,7 @@ Next write P11.2. Phase card and common tests pending at this checkpoint.
 | P11.6 | [Unramified tower v1](covers.md#p116--a-uniform-tower-of-unramified-examples-v1--proposed), ⟨1⟩1–6. Genuine geometric quotients for every threshold, conjugate on every decomposition group | P11.5 at `fd4b3e1` | Proposed. No assertion here of cusp occurrence |
 | P11.7 | [Orthogonal Lie test v1](orthogonal-lie.md#p117--orthogonal-hypothesis-check-v1--proposed), ⟨1⟩1–6. Four characteristic checks and the dual involution for split $SO_{2r}$ at $p>r\ge4$ | BMR Lemma 2.4 in [audit](geometric-sources.md) `dad047c` | Proposed. Assumptions of F, no use of F's conclusion here |
 | P11.8 | [Zero-orbit inverse v1](elliptic.md#p118--zero-orbit-inverse-and-its-finite-image-part-v1--proposed), ⟨1⟩1–7. Geometric cusp lines and faithful linear lifting fibre | P11.2, P11.3 and BMR, V, E, AR, F in `dad047c` | Proposed conditional. Full support F for existence. No PF identification assumed |
+| P11.9 | [Oriented correspondence v1](spherical-pair.md#p119--the-oriented-unramified-correspondence-v1--proposed), ⟨1⟩1–8. Exact V lines for the zero-orbit split even-rank SO sector and sharp all-rank obstruction | P11.4–8, BMR, V, E, AR and F for existence | Proposed conditional. Additional shtuka operators. No embedded-line equality via PF |
 
 **16:49 UTC.** P11.2 also gives a failure test for fractional multiplicities,
 a lost extension and a two-loop diagnostic. Root tests absent at inspection.
@@ -130,3 +131,14 @@ quotient under the listed source hypotheses. This argument uses the
 bounded-ramification arithmetic excursion algebra E for the vector
 representation, avoiding a false appeal to profinite density on a general
 Weil system. Next compare the individual V characters via the involution.
+
+**17:08 UTC.** P11.8 at `66fb8b8`. Strong current statement is P11.9:
+for split $SO_{2r}$ at even $r\ge4$, $p>r$, the unramified zero-orbit
+V summands are precisely lines indexed by the elliptic Weil parameters
+(assuming full support F for existence). Two such lines can share every
+local class and differ only at unbounded linked arity, in the sharp
+sense of ⟨1⟩8. Review the identification of the ordinary spherical
+normalizations and the use of the tower involution before integration.
+Next determine whether allowing *all* intermediate levels and coherent
+control can bypass this obstruction, and construct the positive part
+of the modification law directly.
