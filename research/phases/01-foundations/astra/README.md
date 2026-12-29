@@ -40,3 +40,17 @@ Next attack the obstruction for strict arrows by deriving all positive
 coarsenings from this **one** local law. Seek an indexed reading preserving
 every closure under pullback with no list of maps. Then prove descent of
 laws and comparisons by an intrinsic local criterion.
+
+### Affine arrows and the obstruction
+
+| ID | Version, proof and scope | Depends | Remaining boundary |
+| --- | --- | --- | --- |
+| P01.4 | [v1, indexed comparison](comparison.md#affine-comparison-theorem). All unital homomorphisms, with tensor, adjoints, contextual open equations and complex closure by pullback. | P01.1 v1 at `28371cc` | Free controls and derived collapses change the type of the readings. They are mathematical contexts. |
+| P01.5 | [v1, flat obstruction](obstruction.md#flat-readings-and-physical-collapses). Strict scalar law keeps injections. Finite strict operator law keeps isomorphisms. Exact physical collapses iff the ideal is finite. Uniform finite-list approximations and heralding cost. | P01.1, P01.4 v1 | Costs are for the specified coherent sums. No assertion of a channel for every arrow. |
+
+2026-12-29 16:54 UTC. Read the installed [programme](../../../PROGRAMME.md)
+and P06 card. None of the analytic claims are needed. The first proposed
+proof P01.1 is at `28371cc`. Tests directory has appeared. Next
+establish an experimental atlas criterion without named open sets or a map
+oracle, prove its effectiveness and derive P01.2 and P01.3. All local claims
+remain proposed pending signed different-model review.
