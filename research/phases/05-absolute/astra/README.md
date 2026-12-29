@@ -81,3 +81,13 @@ and read. P05.2 gives the first decisive result, including a zero-versus-one
 instrument on a split tail. Next classify all compatible amplitudes and
 positive maps including coherent superpositions of different wire counts.
 Tests are run during commits when present. No claim has been reviewed.
+## 2026-12-29 16:52 UTC · Stable amplitudes
+
+| Claim and proof | Dependencies | Proposed output | Boundary |
+| --- | --- | --- | --- |
+| [P05.3 v1](amplitudes.md#p053--stable-pairing-lemma-and-amplitude-presentation) | P05.2 definitions, or its theorem for linked sites at 523e0ea | All finite graded amplitudes, stable pairing lemma and finite rank kernel equations. | Complex, linear and referenced. Physical normalization remains separate. |
+
+The full programme and P11 contract have appeared and are read. Next
+rearrange the four groups of indices of a linear process, isolate the
+pairings that violate support, and test the surviving coefficient arrays
+for CP. Research comparisons downloaded to scratch carry no proof step.
