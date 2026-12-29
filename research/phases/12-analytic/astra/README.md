@@ -51,3 +51,21 @@ amplitudes to split repeated modes. The decisive gap is to force unitary
 translations by an independent arithmetic comparison. No zero list
 is used in these proposed experiments. Next work out the comparison
 and its regulator limits before making a claim.
+
+## Live claim index · 2026-12-29 16:53 UTC
+
+All proposed claims below await signed different-model review. A link
+pins the respective version of the argument in this directory. The broad
+opening P12.1 goal is split into parts, with P12 itself remaining Open.
+
+| ID | Status and scope | Depends, proof and first missing implication |
+| --- | --- | --- |
+| P12.1 v1 | Proposed. Local polarized functional, support and cutoff bounds, log adapter and boundary integral for data L. | None. [Local terms](local.md), steps 1–9. Gluing, recovery of boundary data and positivity are separate. |
+
+Read the installed [card](../README.md) at `b60c807`, [programme](../../../PROGRAMME.md)
+at `9039a7b`, adjacent P08, P09 and P11 cards, proposal p. 8 and
+updated handoff. Current proposal uses two real degrees of control
+(the two quadratures of a centered complex shift) and a reference arm.
+This is extra access to be justified from the global comparisons.
+Next prove the two-dimensional response identity with a bound uniform
+in the vanishing reference strength. Sources committed at `689f825`.
