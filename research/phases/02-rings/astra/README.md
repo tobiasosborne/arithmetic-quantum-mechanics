@@ -268,3 +268,15 @@ numbers share a kernel module but have different extension corrections.
 Repeated lift composition is tested in P02.31. At bc61f5a the 27 tests
 and complete workflow passed. Next take inverse systems without a
 common nilpotence exponent.
+### RingModel.quotients · indexed systems and pro-objects
+
+**P02.32–33 v1** · [All refinements and continuous comparisons](19-systems.md),
+proposed. Uses P02.11 at 0cfa29a, P02.20 at c08d73e, P02.30–31 at
+47903b6 and P02.2 at 158b519. Finite satisfiability detects simultaneous
+calibrations and arbitrary compatible lifts, with choice for general
+small systems. Pro-comparisons give precisely continuous unital maps
+of the compact limits. The indexed systems and the limit topology
+carry different information. Tests include non-surjective stages and
+composition through finite representatives. The 27 tests and pinned
+workflow passed at 47903b6. Next recover primitive compact factors and
+their discrete valuation ring towers.
