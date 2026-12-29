@@ -323,3 +323,14 @@ on global models, archimedean controls and a joint lattice remain
 separate. At 4efafdb all 27 tests and the complete workflow passed.
 Next tackle uncalibrated readings and finite noise before the wider
 associative extension.
+### Uncalibrated phases
+
+**P02.40–41 v1** · [Real four-copy recognition and joint orientation](24-orientation.md),
+proposed. Uses P02.1–6 at 158b519, 9e0b952, 3483c97 and fa689bc,
+P02.7 at f10cf81, P02.9 at 5b308ec and P02.16 at 369b34b.
+Even real length-four data suffice for the object and leave at most
+one conjugation. Joint arm-swapped comparisons align process phases
+up to that same reversal. Independent sign flips and inconsistent
+joint Gram entries fail. At 4b99037 the 27 tests and pinned workflow
+passed. Read P04's stronger pulse design at d2cf8d0 for comparison.
+Next derive explicit rounding and sample costs with finite precision.
