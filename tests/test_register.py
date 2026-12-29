@@ -63,6 +63,8 @@ class ReviewTest(unittest.TestCase):
         self.pin = "1" * 40
         self.verdict = f"""# Review fixture
 - Claim ID · P01.1
+- Claim · Fixture
+- Proof location · {self.proof}#p011
 - Author model · GPT-6.3 Astra
 - Reviewer model · Independent fixture 1
 - Reviewed commit · {self.pin}
@@ -94,6 +96,8 @@ class ReviewTest(unittest.TestCase):
     def test_missing_stale_or_self_review(self):
         for old, new, error in (
             ("P01.1", "P01.2", "Claim ID"),
+            ("Fixture", "Broader statement", "Claim"),
+            ("#p011", "#p012", "Proof location"),
             ("Finite sets", "All sets", "Scope"),
             ("none", "P02.1", "Depends on"),
             ("Accept", "Revise", "Verdict"),

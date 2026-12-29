@@ -109,11 +109,15 @@ complete step path. List the hypotheses checked, source checks, unresolved
 points, changes since any previous verdict and the exact repairs rechecked.
 Include the following metadata with literal field names. Replace the angle
 brackets, including those around the chosen verdict. For an accepted
-claim, copy the exact **Scope** and **Depends on** text into the register
-row. The checker compares both fields verbatim.
+claim, use the same **Claim**, **Scope** and **Depends on** text in the
+register row. Keep the **Proof location** relative to the repository root.
+The checker compares the statement, assumptions, dependencies and linked
+section verbatim.
 
 ```text
 - Claim ID · <Pnn.k>
+- Claim · <exact statement in the register>
+- Proof location · <research/phases/NN-slug/astra/file.md#heading>
 - Author model · <name and version>
 - Reviewer model · <different name and version>
 - Reviewed commit · <full Git commit ID containing the proof>

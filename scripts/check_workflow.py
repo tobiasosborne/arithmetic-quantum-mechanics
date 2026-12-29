@@ -37,7 +37,7 @@ REQUIRED = {
 # neighbours can be pending. A misspelt or missing proof never qualifies.
 MODULES = {
     *CARD.values(), *LEDGER.values(), INTERFACES, "research/BRIEF.md",
-    "research/PROGRAMME.md", "research/phases/README.md",
+    "research/PROGRAMME.md", "research/phases/README.md", "research/contracts/joins.md",
     "research/phases/13-transfer/astra/sources.md", "proposal/README.md",
     "proposal/Arithmetic-from-interference.pdf", "proposal/READING-GUIDE.md",
 }
@@ -135,8 +135,8 @@ def check_targets(targets: dict, files: dict[str, bytes]) -> None:
                 raise ValueError(f"{phase}: wrong or empty ledger heading")
 
 
-def check_review(label: str, scope: str, deps: str, proof: str, report: str,
-                 files: dict[str, bytes], commit: str | None) -> None:
+def check_review(label: str, statement: str, scope: str, deps: str, location: str,
+                 report: str, files: dict[str, bytes], commit: str | None) -> None:
     """Check a verdict's evidence, never its mathematical validity or authorship."""
     fields = {}
     for key, value in re.findall(r"^- (.+?) · (.+)$", files[report].decode(), re.M):
@@ -146,8 +146,10 @@ def check_review(label: str, scope: str, deps: str, proof: str, report: str,
     for key in ("Author model", "Reviewer model", "Signed", "Date", "Reviewed commit"):
         if not fields.get(key) or fields[key].startswith("<"):
             raise ValueError(f"{label}: missing {key} in {report}")
+    proof = location.partition("#")[0]
     expected = {
-        "Claim ID": label, "Verdict": "Accept", "Scope": scope, "Depends on": deps,
+        "Claim ID": label, "Claim": statement, "Proof location": location,
+        "Verdict": "Accept", "Scope": scope, "Depends on": deps,
         "Proof SHA-256": hashlib.sha256(files[proof]).hexdigest(),
     }
     for key, value in expected.items():
@@ -157,7 +159,7 @@ def check_review(label: str, scope: str, deps: str, proof: str, report: str,
         raise ValueError(f"{label}: invalid review date")
     author, reviewer = (re.sub(r"[^a-z0-9]", "", fields[k].lower())
                         for k in ("Author model", "Reviewer model"))
-    if "astra" not in author or "astra" in reviewer or "gpt63" in reviewer or not reviewer:
+    if "astra" not in author or "astra" in reviewer or reviewer in {"", "gpt63"}:
         raise ValueError(f"{label}: independent review requires a different model from Astra")
     pin = fields["Reviewed commit"]
     if not re.fullmatch(r"[a-f0-9]{40}", pin):
@@ -173,7 +175,7 @@ def check_review(label: str, scope: str, deps: str, proof: str, report: str,
 
 def check_claims(claims: dict, files: dict[str, bytes], commit=None) -> None:
     graph = {}
-    for label, (_, scope, deps, status, evidence) in claims.items():
+    for label, (statement, scope, deps, status, evidence) in claims.items():
         phase = label[:3]
         if phase not in PHASES or not re.fullmatch(r"P\d\d\.[1-9]\d*", label):
             raise ValueError(f"invalid claim ID {label}")
@@ -193,10 +195,11 @@ def check_claims(claims: dict, files: dict[str, bytes], commit=None) -> None:
         if status == "Open":
             continue
         base = f"phases/{PHASES[phase]}/"
-        proofs = re.findall(r"\[proof\]\(([^)#]+)#[^\s)]+\)", evidence)
+        proofs = re.findall(r"\[proof\]\(([^)#]+#[^\s)]+)\)", evidence)
         if len(proofs) != 1 or not proofs[0].startswith(base + "astra/"):
             raise ValueError(f"{label}: link one phase proof including its section")
-        proof = "research/" + proofs[0]
+        location = "research/" + proofs[0]
+        proof = location.partition("#")[0]
         if proof not in files or not re.search(rf"\b{re.escape(label)}\b", files[proof].decode()):
             raise ValueError(f"{label}: missing proof or claim ID in {proof}")
         if status == "Reviewed":
@@ -206,7 +209,7 @@ def check_claims(claims: dict, files: dict[str, bytes], commit=None) -> None:
             report = "research/" + reports[0]
             if report not in files:
                 raise ValueError(f"{label}: missing review {report}")
-            check_review(label, scope, deps, proof, report, files, commit)
+            check_review(label, statement, scope, deps, location, report, files, commit)
     try:
         TopologicalSorter(graph).prepare()
     except CycleError as error:
